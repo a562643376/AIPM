@@ -1,1 +1,1 @@
-{% extends 'base.html' %}{% block content %}<section class="page-intro"><h1>{{ title }}</h1><p>{{ description }}</p></section><div class="prose page-body">{{ body|safe }}</div>{% endblock %}
+{% extends 'base.html' %}{% block content %}<section class="page-intro"><h1>{{ title }}</h1>{% if current_path not in ('about/','editorial/','sitemap/','articles/source-archive/') %}<p>{{ description }}</p>{% endif %}</section><div class="prose page-body">{{ body|safe }}</div>{% endblock %}

@@ -7,8 +7,8 @@ import json,gzip,hashlib,re,xml.etree.ElementTree as ET,csv,argparse
 ap=argparse.ArgumentParser();ap.add_argument('--release',action='store_true');args=ap.parse_args()
 R=Path(__file__).resolve().parents[1];D=R/'dist';P=R/'reports';P.mkdir(exist_ok=True)
 read=lambda p:json.loads((D/p).read_text());base=read('data/build.json')['base_url'];errors=[];warnings=[];counts=Counter();ext=defaultdict(set);sizes=[];old=json.loads((P/'v56-baseline.json').read_text());seen=set();indexable=set();share=set()
-# V6.1 intentionally revises the generated navigation and editorial pages, not content detail pages.
-copy_baseline=json.loads((P/'v61-copy-baseline.json').read_text()); content_pages={x['url'][len(base):]+'index.html' for x in read('data/index.json')}; copy_records={}
+# V6.2 intentionally revises the generated navigation and editorial pages, not content detail pages.
+copy_baseline=json.loads((P/'v62-copy-baseline.json').read_text()); content_pages={x['url'][len(base):]+'index.html' for x in read('data/index.json')}; copy_records={}
 def check(ok,msg):
  if not ok:errors.append(msg)
 for f in sorted(D.rglob('*.html')):
@@ -43,7 +43,7 @@ for f in sorted(D.rglob('*.html')):
   copy_records[path]=rec if not args.release else {k:v for k,v in rec.items() if k in ('prose_text','heading_anchors','media_count','table_count') and not (path=='about/index.html' and k=='prose_text')}
   if args.release and path=='about/index.html':
    operator=read('data/site.json').get('operator'); text=prose.get_text(' ',strip=True) if prose else ''
-   check(bool(operator) and ('网站运营主体：'+operator+'。') in text and '本站已完成发布审核。' in text and '网站运营主体尚待正式确认' not in text,path+' approved operator disclosure')
+   check(bool(operator) and ('网站运营主体：'+operator+'。') in text and '文章经授权转载自言e实验室' in text and '网站运营主体尚待正式确认' not in text,path+' approved operator disclosure')
  elif not args.release:
   for k,v in rec.items():check(json.dumps(v,ensure_ascii=False)==json.dumps(old.get(path,{}).get(k),ensure_ascii=False),path+' regression '+k)
  else:
@@ -51,13 +51,13 @@ for f in sorted(D.rglob('*.html')):
    if path=='about/index.html' and k=='prose_text':
     operator=read('data/site.json').get('operator')
     text=prose.get_text(' ',strip=True) if prose else ''
-    check(bool(operator) and ('网站运营主体：'+operator+'。') in text and '本站已完成发布审核。' in text and '网站运营主体尚待正式确认' not in text,path+' approved operator disclosure')
+    check(bool(operator) and ('网站运营主体：'+operator+'。') in text and '文章经授权转载自言e实验室' in text and '网站运营主体尚待正式确认' not in text,path+' approved operator disclosure')
    else:check(json.dumps(rec[k],ensure_ascii=False)==json.dumps(old.get(path,{}).get(k),ensure_ascii=False),path+' regression '+k)
  raw=f.read_bytes();sizes.append((len(raw),len(gzip.compress(raw)),path));check(len(raw)<=150000,path+' HTML exceeds 150 KB budget')
 check(seen==set(old),'URL inventory changed')
 check(len(copy_records)==copy_baseline['page_count'],'public copy page count')
 copy_digest=hashlib.sha256(json.dumps(copy_records,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
-check(copy_digest==copy_baseline['release_sha256' if args.release else 'candidate_sha256'],'V6.1 public copy regression')
+check(copy_digest==copy_baseline['release_sha256' if args.release else 'candidate_sha256'],'V6.2 public copy regression')
 manifest=read('data/index-manifest.json');check(set(manifest['urls'])==indexable,'manifest URL coverage')
 for u,digest in manifest['urls'].items():
  path=u[len(base):];f=D/(path+'index.html' if path.endswith('/') or not path else path);check(hashlib.sha256(f.read_bytes()).hexdigest()==digest,'manifest digest '+path)
