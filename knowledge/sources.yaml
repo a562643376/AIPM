@@ -3407,3 +3407,9 @@
   origin_group: yane-provider
   version: 2026-11-26 capture
   note: 言e学堂知识库切片；历史学习手册，正文与OCR分开。
+- id: source-ai-product-manager-role-and-learning-path
+  title: AI产品经理岗位深度解读与AI产品经理学习成长路径探析
+  kind: editorial_article
+  origin_group: aipm-editorial
+  note: AI产品经理说文章。
+  url: https://a562643376.github.io/AIPM/articles/ai-product-manager-role-and-learning-path/

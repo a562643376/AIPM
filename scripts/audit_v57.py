@@ -58,7 +58,7 @@ for f in sorted(D.rglob('*.html')):
    else:check(json.dumps(rec[k],ensure_ascii=False)==json.dumps(old.get(path,{}).get(k),ensure_ascii=False),path+' regression '+k)
  raw=f.read_bytes();sizes.append((len(raw),len(gzip.compress(raw)),path));check(len(raw)<=150000,path+' HTML exceeds 150 KB budget')
 check(seen==set(old),'URL inventory changed')
-if not args.release:check(len(word_schema)==29 and hashlib.sha256(json.dumps(word_schema,sort_keys=True,separators=(',',':')).encode()).hexdigest()==copy_baseline['word_schema_sha256'],'Word article schema regression')
+if not args.release:check(len(word_schema)==copy_baseline.get('editorial_article_count',29) and hashlib.sha256(json.dumps(word_schema,sort_keys=True,separators=(',',':')).encode()).hexdigest()==copy_baseline['word_schema_sha256'],'Word article schema regression')
 check(len(copy_records)==copy_baseline['page_count'],'public copy page count')
 copy_digest=hashlib.sha256(json.dumps(copy_records,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
 check(copy_digest==copy_baseline['release_sha256' if args.release else 'candidate_sha256'],'V6.4 public copy regression')

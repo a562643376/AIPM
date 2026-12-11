@@ -5104,5 +5104,122 @@
     ],
     "media_count": 0,
     "table_count": 2
+  },
+  "articles/ai-product-manager-role-and-learning-path/index.html": {
+    "schema": "dc8fa659981a5918bea1b48fd1cfed918e73a17190dcda4ffe4e764e64bde345",
+    "tdk": "0c2148e060bf95993932628d572b17d95fd24d448c356746f40079c157c35041",
+    "prose_text": "fc1282830f67da11da1f23923eba68f28eba7329e8fb66ec6cf838a4c94d4f67",
+    "heading_anchors": [
+      [
+        "section-c9d554f71de1",
+        "一、AI产品经理岗位为什么值得重新理解？——技术供给与业务需求之间的距离"
+      ],
+      [
+        "section-d87db899f036",
+        "企业需要怎样的AI产品经理？"
+      ],
+      [
+        "section-19b990d97480",
+        "如何正确理解岗位样本与薪酬指标？"
+      ],
+      [
+        "section-00f78424bfb2",
+        "从薪资结构看AI产品经理的专业责任"
+      ],
+      [
+        "section-7c7c6722babe",
+        "AI产品经理如何理解Agent与智能系统？"
+      ],
+      [
+        "section-f70777b1e139",
+        "京沪深杭AI产品经理岗位画像"
+      ],
+      [
+        "section-552a98793db6",
+        "二、AI产品经理学习成长路径如何建立？——从职业定位到个人产品"
+      ],
+      [
+        "section-4ff5f1a74117",
+        "场景一：零基础AI产品经理如何建立产品工作基础？"
+      ],
+      [
+        "section-84299158cd30",
+        "场景二：跨行业转型AI产品经理，如何开发职业资产？"
+      ],
+      [
+        "section-05b5bf5b4fc5",
+        "场景三：在职AI产品经理如何深化系统设计能力？"
+      ],
+      [
+        "section-07be1678653c",
+        "三、AI产品经理从学习到产品创新——三个实践场景"
+      ],
+      [
+        "section-12fa3735ca7a",
+        "场景四：垂直AI产品创新，行业知识如何创造价值？"
+      ],
+      [
+        "section-ddb9a259a708",
+        "场景五：AI产品经理向Product Builder发展"
+      ],
+      [
+        "section-73f41f685ae0",
+        "场景六：AI产品经理如何验证产品商业价值？"
+      ],
+      [
+        "section-c8255682c781",
+        "四、AI产品经理项目实践与专业协作"
+      ],
+      [
+        "section-ba24715e3666",
+        "从选题到作品集：三个实践阶段。"
+      ],
+      [
+        "section-03c133dc9c28",
+        "产品与技术协作：如何开展一次有效的方案评审？"
+      ],
+      [
+        "section-f0be0eb7e3b4",
+        "场景七：AI产品经理求职与入职阶段的实践反馈。"
+      ],
+      [
+        "section-bb91b0aeb168",
+        "五、企业AI能力建设：从人才成长走向组织实践"
+      ],
+      [
+        "section-450f573ed88f",
+        "场景八：企业AI培训如何建立团队共同认知？"
+      ],
+      [
+        "section-f1a758243b4f",
+        "场景九：企业AI项目如何从方案走向验证？"
+      ],
+      [
+        "section-dc4bca4f3d1d",
+        "企业AI人才培养，怎样与具体经营问题建立联系？"
+      ],
+      [
+        "section-e4e6d4d52451",
+        "六、AI产品经理学习成长路径与职业资产"
+      ],
+      [
+        "section-2179cb92b21d",
+        "个人能力与企业能力的共同基础。"
+      ],
+      [
+        "section-aecba7a0e90f",
+        "AI产品经理学习成长路径：为职业发展配置资源"
+      ],
+      [
+        "section-e561e7e3cbe4",
+        "把AI产品经理的成长放进更长的职业时间里。"
+      ],
+      [
+        "section-d544608b4f3e",
+        "结语：让专业成长成为创造未来的力量"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 5
   }
 }

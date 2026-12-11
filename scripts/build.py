@@ -7,7 +7,7 @@ from bs4 import BeautifulSoup
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from PIL import Image,ImageDraw,ImageFont
 from public_copy import public_body, source_note, public_reference, public_source, public_handbook, public_description
-from editorial_v64 import editorial_author, is_word, brand_context, brand_markdown, SITE_DESCRIPTION
+from editorial_v64 import editorial_author, is_word, is_editorial, brand_context, brand_markdown, SITE_DESCRIPTION
 R=Path(__file__).resolve().parents[1]
 P=argparse.ArgumentParser();P.add_argument('--base',default='https://a562643376.github.io/AIPM/');P.add_argument('--out',default='dist');P.add_argument('--release',action='store_true');args=P.parse_args();BASE=args.base.rstrip('/')+'/';OUT=R/args.out
 if OUT.resolve() in (R.resolve(),R.parent.resolve()):raise ValueError('unsafe output')
@@ -109,7 +109,7 @@ def page(path,title,desc,template,section='',crumbs=None,item=None,listing=None,
             obj.update({'@type':'Article','headline':x['title'],'inLanguage':'zh-CN','mainEntityOfPage':{'@id':key},'isPartOf':{'@id':siteid},'keywords':x['keywords']})
             if args.release:obj['publisher']={'@id':BASE+'#site-operator'}
             if x['author'] and x.get('author_kind') in ('Person','Organization'):obj['author']={'@type':x['author_kind'],'name':x['author'],**({'@id':enturi(x['author_entity'])} if x.get('author_entity') else {})}
-            if is_word(x):
+            if is_editorial(x):
                 obj['author']['@id']=BASE+'#editorial-team'
                 schema.append({'@type':'Organization','@id':BASE+'#editorial-team','name':'AI产品经理说','url':BASE+'about/'})
             if x.get('attribution'):obj['creditText']=x['attribution']
@@ -209,7 +209,7 @@ def related(x):
         if c.get('archive_only') and not x.get('archive_only'):continue
         if score:scores.append((score,c['id'],c))
     return [v[2] for v in sorted(scores,key=lambda z:(-z[0],z[1]))[:6]]
-articles=sorted([x for x in items if x['type']=='article'],key=lambda x:(x.get('source_file','').endswith('.docx'),str(x.get('published_at') or x.get('scheduled_at') or ''),x['id']),reverse=True);wiki=[x for x in items if x['type']=='wiki'];topics=[x for x in items if x['type']=='topic']
+articles=sorted([x for x in items if x['type']=='article'],key=lambda x:(x.get('author')=='AI产品经理说',str(x.get('published_at') or x.get('scheduled_at') or ''),x['id']),reverse=True);wiki=[x for x in items if x['type']=='wiki'];topics=[x for x in items if x['type']=='topic']
 for x in items:
     b,toc=render_body(x); x['related']=related(x);section={'article':'articles/','wiki':'wiki/','topic':'topics/'}[x['type']];label={'article':'文章','wiki':'百科','topic':'专题'}[x['type']]
     page(x['path'],x['title'],x['description'],'topic.html' if x['type']=='topic' else ('wiki.html' if x['type']=='wiki' else 'detail.html'),section=section,crumbs=[{'name':label,'path':section},{'name':x['title'],'path':None}],item=x,body=b,toc=toc,related=x['related'],faq_anchor=next((h['id'] for h in toc if h['text']=='课程问答阅读说明'),None),indexable=not x.get('archive_only',False),citation=f'{x["author"]+". " if x["author"] else ""}{x["title"]}。AI产品经理说。{x["url"]}')

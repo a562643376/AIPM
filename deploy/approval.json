@@ -1,7 +1,7 @@
 {
   "operator": "悦增长",
   "public_republication_authorized": true,
-  "scope": "V6.0 本批拟公开内容、知识数据及媒体资源；运营方已确认继续公开部署。",
+  "scope": "V6.0 本批拟公开内容、知识数据及媒体资源；运营方已确认继续公开部署。 新增文章：AI产品经理岗位深度解读与AI产品经理学习成长路径探析，由运营方要求发布。",
   "approval_basis": "运营方明确确认本批公开转载及部署。",
   "historical_original_dates": 308,
   "editorial_schedules_without_verified_original_date": 34,
@@ -357,8 +357,8 @@
     "knowledge/facts.yaml": "4ae9eaf224514b6d31546c1ef1958a21fa5a7d4f0c24fef7017df09c724e4b05",
     "knowledge/handbook.yaml": "9b24a5f125d37d2744cdb1bbbfabb81fecef707fe9cc3f911b336d6ab58c1a90",
     "knowledge/intents.yaml": "b5ed84e7cdd4edf000c673b896fde10220a2ccc2545dbbbfd359749cec737799",
-    "knowledge/revisions.yaml": "5b69779464b5ad57c7ad1ffe62e78cb008c01b06c7abd502995976bdf4528a84",
-    "knowledge/sources.yaml": "e71b8b26f90dd22f3b285fcdfca8ffc85adfbe9b2c12e669d289ad0f726fdd99",
+    "knowledge/revisions.yaml": "d669d8d17b7ac505aa52d24e1373a7c9255553b83061a3f1c8454f5ee7ff79c7",
+    "knowledge/sources.yaml": "cd0fc00d5d20e6b9b6078439f9685303cdd668d2b79b04a41665a73f0e6ce112",
     "knowledge/taxonomy.yaml": "6fc4b477bf342ba0e3599ecf74368f02917535dc824166fb357866dde807a1de",
     "knowledge/wechat-source-only.yaml": "64fcb3d08ea604422b9adfd4c111e67bc67e6c06ab95d5ea3c8e38a3889742ed",
     "assets/css/site.css": "68eeeeb15ff96684b432fc81f24425ac320e2ef70dae37c42a0175c551613978",
@@ -400,6 +400,7 @@
     "assets/images/articles/independent-ai-product-development-06.webp": "13ba6d63eab670498c3ceb6fc959804a0b5d46181ad92e1c4a445c270b84dd07",
     "assets/js/site.js": "2213a294b4804450b2e21f199aee25205910a6f3ac03cda4c8712b2b1cd4f662",
     "assets/js/webmcp.js": "fea8fb5c9751ef996724f568215d2baac8bf83579d8dc55fa8c8f5a8fce31e86",
-    "assets/logo.svg": "07bd1d29f768841a611d39c58522d7113cf8362921aee43a7aa47287f5be9848"
+    "assets/logo.svg": "07bd1d29f768841a611d39c58522d7113cf8362921aee43a7aa47287f5be9848",
+    "content/articles/ai-product-manager-role-and-learning-path.md": "fdb91c1a06a99688c51ce089dd01f4611ee0d6f4fae572fc47b631e959e87bf6"
   }
 }

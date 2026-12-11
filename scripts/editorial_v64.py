@@ -13,8 +13,11 @@ def clean_article(body):
     return CREDIT.sub('',body).strip()
 def is_word(item):
     return item.get('type')=='article' and str(item.get('source_file','')).lower().endswith(('.docx','.doc'))
+def is_editorial(item):
+    return is_word(item) or (item.get('type')=='article' and item.get('author')=='AI产品经理说')
+
 def editorial_author(item):
-    if is_word(item):
+    if is_editorial(item):
         item.update(author='AI产品经理说',author_kind='Organization',author_entity=None,attribution='AI产品经理说')
     return item
 

@@ -10,7 +10,7 @@ async function main(){const x=setup(),tools=x.tools;await test('18 registered',(
  const good=async(n,i={},check=()=>{})=>{const r=await call(n,i);assert.equal(r.ok,true,JSON.stringify(r));check(r.data);return r.data};
  const bad=async(n,i,code,signal)=>{const r=await call(n,i,signal);assert.equal(r.ok,false);assert.equal(r.error.code,code)};
  const idx=read('index.json'),entities=read('entities.json'),domains=read('taxonomy.json'),facts=read('facts.json'),sources=read('sources.json');
- await test('site',()=>good('get_site_info',{},d=>assert.equal(d.counts.article,337)));
+ await test('site',()=>good('get_site_info',{},d=>assert.equal(d.counts.article,idx.filter(x=>x.type==='article').length)));
  await test('domains',()=>good('get_knowledge_domains',{},d=>assert.equal(d.length,domains.length)));
  for(const d of domains)await test('domain '+d.id,()=>good('get_domain',{id:d.id},v=>assert.equal(v.id,d.id)));
  await test('list entities / filter',()=>good('list_entities',{category:'course',limit:30},d=>assert.ok(d.items.every(v=>v.type==='course')&&d.total===entities.filter(v=>v.type==='course').length)));

@@ -148,3 +148,8 @@
   note: V5.5：依据正文复核知识分类（正文不变）。
   body_sha256: a4fe998b816961e10e3a76f8df7db013f2f2b37ff622a72febcc390fb36ec2ca
   previous_body_sha256: a4fe998b816961e10e3a76f8df7db013f2f2b37ff622a72febcc390fb36ec2ca
+- content_id: article-ai-product-manager-role-and-learning-path
+  revision: 1
+  date: '2026-12-12'
+  note: 首次发布。
+  body_sha256: deef391963dc917606cf40cb44f0636dc2d276c5d8b36b0029dfcfcccd692e7f

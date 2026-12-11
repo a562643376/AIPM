@@ -4,7 +4,7 @@ Original professional content is not subjected to a blanket technical-word ban.
 from pathlib import Path
 import json,re,hashlib,yaml
 from bs4 import BeautifulSoup
-from editorial_v64 import clean_article, is_word, BRAND_INTRO, BRAND_HISTORY, BRAND_STATS, BRAND_SERVICES, BRAND_NOTE
+from editorial_v64 import clean_article, is_word, is_editorial, BRAND_INTRO, BRAND_HISTORY, BRAND_STATS, BRAND_SERVICES, BRAND_NOTE
 R=Path(__file__).resolve().parents[1];D=R/'dist';P=R/'reports';errors=[]
 pattern=re.compile(r'据用户提供|用户提供的(?:微信|课程|正文|供稿|原始)|用户确认(?:供稿|署名|转载)|知识库切片|正文切片|图片OCR|OCR记录|OCR切片|现存切片|本轮未|原图未|原始图片及HTML|供稿原件|来源台账|12月1日采集|2026-12-01采集|可恢复的文字|当前知识库仅保存|用户提供课程知识库|原文未随资料提供')
 editorial=re.compile(r'用户提供|用户确认|采集|OCR|切片|供稿原件|来源台账|本轮未|原图未|原始图片及HTML')
@@ -32,7 +32,7 @@ for p in (D/'data/content').glob('*.json'):
   expected=clean_article(raw[x['id']]);removed_credits+=int(expected!=raw[x['id']])
   if expected!=x['body_markdown']:errors.append({'location':x['id'],'term':'unexpected article body change'})
   word=is_word(raw_meta[x['id']]);word_count+=int(word)
-  if x['author']!=('AI产品经理说' if word else '言e实验室') or x['attribution']!=('AI产品经理说' if word else '转载自言e实验室'):errors.append({'location':x['id'],'term':'wrong author/source'})
+  if x['author']!=('AI产品经理说' if is_editorial(raw_meta[x['id']]) else '言e实验室') or x['attribution']!=('AI产品经理说' if is_editorial(raw_meta[x['id']]) else '转载自言e实验室'):errors.append({'location':x['id'],'term':'wrong author/source'})
   base=json.loads((D/'data/build.json').read_text())['base_url'];path=D/(x['url'][len(base):]+'index.html');s=BeautifulSoup(path.read_text(),'html.parser');modules=s.select('.brand-profile');brand_count+=len(modules)
   if len(modules)!=1 or any(t not in modules[0].get_text(' ',strip=True) for t in [BRAND_INTRO,BRAND_HISTORY,BRAND_NOTE]+[v for row in BRAND_STATS+BRAND_SERVICES for v in row]):errors.append({'location':x['id'],'term':'brand profile incomplete'})
   if BRAND_INTRO not in (path.parent/'index.md').read_text():errors.append({'location':x['id'],'term':'brand profile missing in Markdown'})
