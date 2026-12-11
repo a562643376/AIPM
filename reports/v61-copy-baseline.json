@@ -1,0 +1,6 @@
+{
+  "page_count": 79,
+  "candidate_sha256": "c3ddf339a515164b72704cec68c20409d622dd805c6c7d4fef94e83659991078",
+  "release_sha256": "df5b3f8ad1b08b028060affbbc9ddddd9cf30caeeb271717b60d549c6633bd49",
+  "scope": "Intentional V6.1 front-end copy changes only; original content detail pages retain V5.6 regression records. Actual operator disclosure separately verified."
+}

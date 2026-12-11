@@ -222,8 +222,8 @@ for x in items:
     if x.get('provider'):full['provider']=x['provider']
     full.update({'scheduled_at':x.get('scheduled_at'),'date_kind':x.get('date_kind'),'source_published_at':x.get('source_published_at'),'attribution':x.get('attribution'),'author_kind':x.get('author_kind'),'author_entity':x.get('author_entity'),'seo_title':x.get('seo_title'),'canonical_strategy':x.get('canonical_strategy'),'original_publisher':x.get('original_publisher'),'source_ids':x.get('source_ids',[]),'about_entities':x.get('about_entities',[]),'mention_entities':x.get('mention_entities',[]),'index_policy':'archive_noindex' if x.get('archive_only') else 'self_canonical','publication_review':x.get('publication_review','pending'),'body_html_sha256':hashlib.sha256(b.encode()).hexdigest()})
     dump('data/content/'+x['id']+'.json',full)
-page('', 'AI产品经理行业知识库','AI产品经理说提供行业职业认知、AI产品方法、技术知识、项目实践与职业成长等专业百科、文章及课程专题。','home.html',domains=DOM,counts=Counter(x['type'] for x in items),wiki=wiki,articles=articles,topics=topics)
-for path,title,desc,listing in [('wiki/','百科知识','AI产品经理相关职业、品牌、专业概念及知识实体的百科入口。',wiki),('articles/','专业文章','汇集AI产品经理岗位、产品方法、技术理解、工程实践及职业成长的专业文章。',articles),('topics/','课程与知识专题','围绕AI产品经理学习和实践的课程介绍、知识专题与解决方案，明确内容来源及适用边界。',topics)]:
+page('', 'AI产品经理说','关注AI产品、技术与职业成长，分享行业观察、产品方法、项目实践、百科与课程专题。','home.html',domains=DOM,counts=Counter(x['type'] for x in items),wiki=wiki,articles=articles,topics=topics)
+for path,title,desc,listing in [('wiki/','百科','了解产品经理相关职业、品牌与专业概念。',wiki),('articles/','文章','阅读AI产品、技术、行业趋势、项目实践与职业成长的相关文章。',articles),('topics/','课程与专题','了解AI产品经理相关课程、学习方向与实践方法。',topics)]:
     chunks=[listing[i:i+12] for i in range(0,len(listing),12)] or [[]]
     pages=[{'label':str(j+1),'path':path if j==0 else path+'page/'+str(j+1)+'/','current':False} for j in range(len(chunks))]
     for i,chunk in enumerate(chunks):
@@ -232,31 +232,31 @@ for path,title,desc,listing in [('wiki/','百科知识','AI产品经理相关职
 archive_file=R/'knowledge/wechat-source-only.yaml'
 if archive_file.exists():
     archived=load(archive_file)
-    archive_body='## 原始资料入口\n\n以下历史公众号文章在现有知识库中只有图片OCR，没有可还原的正文和原始配图。为避免将不完整识别文字误作全文，本站仅保留原文入口。\n\n'+'\n'.join(f'- [{v["title"]}]({v["url"]})（{v["published_at"][:10]}）' for v in archived)
-    page('articles/source-archive/','历史公众号原文入口','保留缺少原始正文的历史公众号来源记录，方便查阅原始页面。','page.html',section='articles/',crumbs=[{'name':'文章','path':'articles/'},{'name':'历史公众号原文入口','path':None}],body=md(archive_body),indexable=False)
-page('knowledge/','行业知识体系','按八大知识领域组织AI产品经理相关百科、文章及专题，提供知识分类及专业内容导航。','archive.html',crumbs=[{'name':'行业知识体系','path':None}],children=DOM)
+    archive_body='## 往期文章\n\n以下往期公众号文章暂未收录完整正文和配图，可点击标题前往原文阅读。\n\n'+'\n'.join(f'- [{v["title"]}]({v["url"]})（{v["published_at"][:10]}）' for v in archived)
+    page('articles/source-archive/','往期公众号文章','部分往期文章未收录全文，可通过这里查看原文。','page.html',section='articles/',crumbs=[{'name':'文章','path':'articles/'},{'name':'往期公众号文章','path':None}],body=md(archive_body),indexable=False)
+page('knowledge/','主题分类','按主题浏览文章、百科和专题，从你感兴趣的方向开始阅读。','archive.html',crumbs=[{'name':'主题分类','path':None}],children=DOM)
 for d in DOM:
     ls=[x for x in items if x['category']==d['id']]
-    page(d['path'],d['name'],d['description']+'。本领域内容包括相关百科、专业文章及专题。','archive.html',crumbs=[{'name':'行业知识体系','path':'knowledge/'},{'name':d['name'],'path':None}],listing=ls,indexable=bool(d['indexable_count']),domains=DOM,children=d['children'])
+    page(d['path'],d['name'],d['description']+'。浏览相关百科、文章和专题。','archive.html',crumbs=[{'name':'主题分类','path':'knowledge/'},{'name':d['name'],'path':None}],listing=ls,indexable=bool(d['indexable_count']),domains=DOM,children=d['children'])
     for c in d['children']:
         if not c['path']:continue
         child=[x for x in ls if x['subcategory']==c['id']]
-        page(c['path'],d['name']+' · '+c['name'],c['description']+'。汇集'+d['name']+'领域的相关知识资源。','archive.html',crumbs=[{'name':'行业知识体系','path':'knowledge/'},{'name':d['name'],'path':d['path']},{'name':c['name'],'path':None}],listing=child,indexable=bool(c['indexable_count']))
+        page(c['path'],d['name']+' · '+c['name'],c['description']+'。浏览'+d['name']+'方向的相关内容。','archive.html',crumbs=[{'name':'主题分类','path':'knowledge/'},{'name':d['name'],'path':d['path']},{'name':c['name'],'path':None}],listing=child,indexable=bool(c['indexable_count']))
 # Standalone editorial knowledge navigation, not an additional content model or inflated article count.
-hand_body='## 阅读顺序与研究边界\n\n本导读基于言e实验室学习手册的13份来源记录。行业研究为2026年7月18日的四城公开招聘快照，不代表当前市场；2199条去重样本与主表1704条薪资有效样本须分开。月薪为挂牌区间中点统计，非实际收入。资料中的历史学员成绩不视为普遍结果。\n'
+hand_body='## 阅读说明\n\n本手册整理自言e实验室的13份资料。岗位研究基于2026年7月18日北上深杭公开招聘信息，仅反映当时情况。2199条为去重岗位样本，其中主表有1704条有效薪资样本；月薪采用招聘薪资区间中点统计，并非实际收入。文中学员经历仅供参考。\n'
 for h in HAND:
-    c=byid[h['content_id']];hand_body+='\n\n## '+h['title']+'\n\n'+h['summary']+'\n\n[来源文档]('+h['url']+') · [关联知识：'+c['title']+']('+BASE+c['path']+')。'
-page('knowledge/handbook/','AI产品经理学习手册导读','依据言e实验室历史学习手册组织行业观察、四城画像、岗位方向、转行路径及课程资料，保留来源和统计时点。','page.html',crumbs=[{'name':'行业知识体系','path':'knowledge/'},{'name':'学习手册导读','path':None}],body=md(hand_body))
-write(OUT/'knowledge/handbook/index.md','# AI产品经理学习手册导读\n\n'+hand_body+'\n')
-intent_body='## 按专业问题浏览知识\n\n以下为编辑整理的知识阅读路径，不是搜索量或AI推荐结果。\n'
+    c=byid[h['content_id']];hand_body+='\n\n## '+h['title']+'\n\n'+h['summary']+'\n\n[来源文档]('+h['url']+') · [相关阅读：'+c['title']+']('+BASE+c['path']+')。'
+page('knowledge/handbook/','AI产品经理学习手册','从行业观察、城市岗位画像到转行与学习，了解AI产品经理的职业发展方向。','page.html',crumbs=[{'name':'主题分类','path':'knowledge/'},{'name':'学习手册','path':None}],body=md(hand_body))
+write(OUT/'knowledge/handbook/index.md','# AI产品经理学习手册\n\n'+hand_body+'\n')
+intent_body='## 从常见问题开始\n\n以下阅读建议按常见问题整理，方便你找到感兴趣的文章，并非推荐排名。\n'
 for i in INTENTS:
     intent_body+='\n\n## '+i['question']+'\n\n'+'\n'.join('- ['+byid[c]['title']+']('+BASE+byid[c]['path']+')' for c in i['content_ids'])
-page('knowledge/guide/','行业知识阅读路径','按照职业认知、专业能力、技术选型、项目实践及课程选择等问题组织现有知识资源。','page.html',crumbs=[{'name':'行业知识体系','path':'knowledge/'},{'name':'知识阅读路径','path':None}],body=md(intent_body))
-write(OUT/'knowledge/guide/index.md','# 行业知识阅读路径\n\n'+intent_body+'\n')
-page('about/','关于AI产品经理说','介绍AIPM行业知识库的定位、内容模型与来源说明。','page.html',section='about/',crumbs=[{'name':'关于','path':None}],body=md('## 网站定位\n\nAI产品经理说（AIPM）是围绕AI产品经理专业知识、行业研究、产品实践与职业成长组织的知识库。\n\n## 内容组织\n\n百科提供知识定义，专业文章深化问题，专题整合学习及应用信息。网站不提供搜索、登录、付费交易或报名功能。\n\n## 运营与内容归属\n\n'+('网站运营主体：'+operator+'。' if args.release else '网站运营主体尚待正式确认。')+'品牌及课程介绍以对应提供方资料为依据，不表示AIPM是课程提供方或独立认证机构。文章统一署名言e实验室，来源标明转载自言e实验室；历史原发布账号及日期保留，新供稿排期与实际公开日期分开。'+('本站已完成发布审核。' if args.release else '公开转载授权及网站运营主体仍须确认。')))
-page('editorial/','编辑与引用规范','介绍AIPM的内容来源、事实核对、引用及版本管理原则。','page.html',crumbs=[{'name':'编辑与引用规范','path':None}],body=md('## 内容原则\n\n保留原稿主线、知识结构及来源。概念、品牌、课程等实体使用稳定标识；品牌自述与独立证据区分。\n\n## 引用方式\n\n引用时保留文章标题、明确作者、规范链接及已知发布日期。没有准确日期时不推定。\n\n## 修订机制\n\n通过Git维护内容版本；已变更的事实在新版本中注明适用范围。未核实的价格、成绩、时间、资质不作为确定事实。\n\n## 版权与隐私\n\n仅发布已获授权的内容。不公开内部资料、私人联系方式及非公开客户信息。'))
-page('sitemap/','网站地图','提供AIPM知识领域及全部百科、文章、专题的可访问链接。','page.html',crumbs=[{'name':'网站地图','path':None}],body=md('## 知识导航\n\n'+'\n'.join(f'- [{d["name"]}](../knowledge/{d["id"]}/)' for d in DOM)+'\n\n## 全部内容\n\n'+'\n'.join(f'- [{x["title"]}](../{x["path"]})' for x in items)))
-page('404.html','页面未找到','请求的页面不存在，请返回首页或浏览知识栏目。','page.html',indexable=False,body=md(f'[返回首页]({BASE}) · [百科]({BASE}wiki/) · [文章]({BASE}articles/) · [专题]({BASE}topics/)'))
+page('knowledge/guide/','学习指南','从入行、能力提升、技术选型到项目实践，按你关心的问题查阅相关内容。','page.html',crumbs=[{'name':'主题分类','path':'knowledge/'},{'name':'学习指南','path':None}],body=md(intent_body))
+write(OUT/'knowledge/guide/index.md','# 学习指南\n\n'+intent_body+'\n')
+page('about/','关于AI产品经理说','了解AI产品经理说的内容方向、运营方及文章来源。','page.html',section='about/',crumbs=[{'name':'关于','path':None}],body=md('## 网站定位\n\nAI产品经理说（AIPM）关注AI产品、技术与职业成长，分享行业观察、产品方法和项目实践，为从业者与学习者提供阅读参考。\n\n## 内容组织\n\n你可以通过百科了解基本概念，通过文章深入阅读行业、技术与实践经验，也可以在专题中了解课程及学习方向。\n\n## 运营与内容归属\n\n'+('网站运营主体：'+operator+'。' if args.release else '网站运营主体尚待正式确认。')+'品牌与课程介绍来自相关提供方。本站不直接提供课程，也不进行独立认证。文章统一署名言e实验室，来源标明转载自言e实验室；历史原发布账号及日期保留，新稿的编辑排期与实际公开日期分别记录。'+('本站已完成发布审核。' if args.release else '公开转载授权及网站运营主体仍须确认。')))
+page('editorial/','内容与版权','了解本站的文章来源、引用方式、内容更新和版权说明。','page.html',crumbs=[{'name':'内容与版权','path':None}],body=md('## 内容原则\n\n本站保留文章的主要观点、原有内容和来源。涉及品牌、课程等信息时，区分提供方介绍与独立资料。\n\n## 引用方式\n\n引用本文内容时，请注明文章标题、作者、原文链接及已知发布日期。未确认的日期不作推定。\n\n## 修订机制\n\n本站持续更新和修订内容，注明相关信息的适用时间与范围。未核实的价格、成绩、时间和资质不作为确定信息发布。\n\n## 版权与隐私\n\n仅发布已获授权的内容。不公开内部资料、私人联系方式及非公开客户信息。'))
+page('sitemap/','网站地图','浏览本站全部分类、百科、文章及专题。','page.html',crumbs=[{'name':'网站地图','path':None}],body=md('## 主题分类\n\n'+'\n'.join(f'- [{d["name"]}](../knowledge/{d["id"]}/)' for d in DOM)+'\n\n## 全部内容\n\n'+'\n'.join(f'- [{x["title"]}](../{x["path"]})' for x in items)))
+page('404.html','页面未找到','请求的页面不存在，请返回首页或浏览其他栏目。','page.html',indexable=False,body=md(f'[返回首页]({BASE}) · [百科]({BASE}wiki/) · [文章]({BASE}articles/) · [专题]({BASE}topics/)'))
 # Public index and knowledge relations from published/candidate content only.
 idx=lambda x:{k:x[k] for k in ['id','type','title','description','category','subcategory','url','markdown_url','keywords','revision']} | {'index_policy':'archive_noindex' if x.get('archive_only') else 'self_canonical','status':'published' if args.release else 'candidate'}
 for name,ls in [('wiki',wiki),('articles',articles),('topics',topics)]:dump('data/'+name+'.json',[idx(x) for x in ls])
@@ -304,7 +304,7 @@ for a in articles:
     for k,v in [('title',a['title']),('link',a['url']),('guid',a['url']),('description',a['description'])]:ET.SubElement(i,k).text=v
 ET.ElementTree(rss).write(OUT/'rss.xml',encoding='utf-8',xml_declaration=True)
 def llm_lines(ls):return '\n'.join(f'- [{x["title"]}]({x["markdown_url"]}): {x["description"]}' for x in ls if not x.get('archive_only'))
-for path,title,ls in [('wiki/','百科知识',wiki),('articles/','专业文章',articles),('topics/','课程与知识专题',topics),('knowledge/','行业知识体系',items)]:
+for path,title,ls in [('wiki/','百科知识',wiki),('articles/','专业文章',articles),('topics/','课程与知识专题',topics),('knowledge/','主题分类',items)]:
     content=f'# {title} | AIPM\n\n> AI产品经理说知识导航。\n\n## 内容\n\n'+llm_lines(ls)+'\n';write(OUT/path/'llms.txt',content)
 for d in DOM:
     ls=[x for x in items if x['category']==d['id']]
@@ -312,7 +312,7 @@ for d in DOM:
     write(OUT/'knowledge'/d['id']/'llms.txt',f'# {d["name"]}\n\n> {d["description"]}\n\n## 二级知识领域\n\n'+child_links+'\n\n## 知识资源\n\n'+llm_lines(ls)+'\n')
     for c in d['children']:
         if c['indexable_count']:write(OUT/c['path']/'llms.txt',f'# {c["name"]}\n\n> {c["description"]}\n\n## 知识资源\n\n'+llm_lines([x for x in ls if x['subcategory']==c['id']])+'\n')
-write(OUT/'llms.txt','# AI产品经理说（AIPM）\n\n> AI产品经理领域的职业、产品方法、AI技术与实践知识库。\n\n## 知识领域\n\n'+'\n'.join(f'- [{d["name"]}]({BASE}knowledge/{d["id"]}/llms.txt): {d["description"]}' for d in DOM)+'\n\n## 百科\n\n'+llm_lines(wiki)+'\n\n## 专业文章\n\n'+llm_lines([x for x in articles if not x.get('archive_only')][:12])+'\n\n## 专题\n\n'+llm_lines(topics)+'\n\n## Optional\n\n'+ '\n'.join(f'- [{t}]({BASE}{p}): 分模型知识导航' for t,p in [('百科索引','wiki/llms.txt'),('文章索引','articles/llms.txt'),('专题索引','topics/llms.txt'),('完整精选知识','llms-full.txt'),('编辑与引用规范','editorial/'),('学习手册导读','knowledge/handbook/index.md'),('知识阅读路径','knowledge/guide/index.md')])+'\n')
+write(OUT/'llms.txt','# AI产品经理说（AIPM）\n\n> AI产品经理领域的职业、产品方法、AI技术与实践知识库。\n\n## 知识领域\n\n'+'\n'.join(f'- [{d["name"]}]({BASE}knowledge/{d["id"]}/llms.txt): {d["description"]}' for d in DOM)+'\n\n## 百科\n\n'+llm_lines(wiki)+'\n\n## 专业文章\n\n'+llm_lines([x for x in articles if not x.get('archive_only')][:12])+'\n\n## 专题\n\n'+llm_lines(topics)+'\n\n## Optional\n\n'+ '\n'.join(f'- [{t}]({BASE}{p}): 分模型知识导航' for t,p in [('百科索引','wiki/llms.txt'),('文章索引','articles/llms.txt'),('专题索引','topics/llms.txt'),('完整精选知识','llms-full.txt'),('内容与版权','editorial/'),('学习手册','knowledge/handbook/index.md'),('学习指南','knowledge/guide/index.md')])+'\n')
 write(OUT/'llms-full.txt','# AIPM 核心知识全文\n\n'+'\n\n---\n\n'.join(re.sub(r'\]\(([^)]+)\)',lambda m:']('+__import__('urllib.parse',fromlist=['urljoin']).urljoin(x['url'],m.group(1))+')',(OUT/x['path']/'index.md').read_text(encoding='utf8')) for x in wiki+topics))
 for name,p in [('wiki','wiki/llms.txt'),('articles','articles/llms.txt'),('topics','topics/llms.txt')]:write(OUT/f'llms-{name}.txt',(OUT/p).read_text(encoding='utf8'))
 dump('data/build.json',{'mode':'release' if args.release else 'candidate','base_url':BASE,'pages':len(registered),'indexable_pages':sum(x['indexable'] for x in registered),'content_counts':dict(Counter(x['type'] for x in items)),'domains':len(DOM),'subdomains':sum(len(x['children']) for x in DOM),'relations':len(relations),'scope':'root robots.txt requires root deployment or independent domain; GitHub project path robots file is not authoritative'})

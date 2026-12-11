@@ -1,1 +1,1 @@
-{% if toc %}<details class="mobile-toc"><summary>内容目录 <span>{{ toc|length }} 个章节</span></summary><nav aria-label="移动端内容目录">{% for h in toc %}<a href="#{{ h.id }}" class="level{{ h.level }}">{{ h.text }}</a>{% endfor %}</nav></details>{% endif %}
+{% if toc %}<details class="mobile-toc"><summary>目录 <span>{{ toc|length }} 个章节</span></summary><nav aria-label="移动端目录">{% for h in toc %}<a href="#{{ h.id }}" class="level{{ h.level }}">{{ h.text }}</a>{% endfor %}</nav></details>{% endif %}
