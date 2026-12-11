@@ -1,0 +1,1 @@
+{% if toc %}<nav class="toc" aria-label="内容目录"><div class="toc-heading">内容目录</div>{% for h in toc %}<a href="#{{ h.id }}" class="level{{ h.level }}">{{ h.text }}</a>{% endfor %}</nav>{% endif %}

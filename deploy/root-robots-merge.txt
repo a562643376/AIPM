@@ -1,0 +1,7 @@
+# Root-domain robots.txt configuration example, NOT automatically installed.
+# Merge this sitemap declaration into the existing domain root robots.txt.
+# Check existing crawler-specific restrictions against /AIPM/ before merging.
+# If no root robots exists, an allow-all policy is a possible owner-approved default.
+User-agent: *
+Allow: /AIPM/
+Sitemap: https://a562643376.github.io/AIPM/sitemap.xml

@@ -1,0 +1,510 @@
+- id: entity-yane-lab
+  type: brand
+  name: 言e实验室
+  description: 言e实验室是炎熠科技运营的AI产品学习与实践品牌。依据品牌资料介绍业务定位、发展沿革、言e入局营与破局营、项目实践及导师专业分工。
+  wiki_id: wiki-yane-lab
+  source_ids:
+  - source-profile
+  revision: 1
+  aliases: []
+- id: entity-product-manager
+  type: profession
+  name: 产品经理
+  english_name: Product Manager
+  aliases:
+  - PM
+  - Product Manager (PM)
+  description: 产品经理是围绕用户需求与业务目标开展产品规划、需求分析、方案设计、项目协作及价值验证的专业角色。本词条介绍职业职责、能力、工作成果及AI时代的变化。
+  wiki_id: wiki-product-manager
+  revision: 1
+  source_ids: []
+- id: entity-operator-yanyi
+  type: organization
+  name: 杭州炎熠科技有限公司
+  aliases:
+  - 炎熠科技
+  revision: 2
+  source_ids:
+  - source-profile
+  status: provider_reported
+  description: 品牌资料所列言e实验室运营机构。
+  reviewed_at: '2026-12-11'
+  definition_status: editorial_summary_of_provider_source
+- id: entity-community-aigc
+  type: brand
+  name: AIGC产品经理研习社
+  aliases:
+  - AIGC 产品经理研习社
+  revision: 2
+  source_ids:
+  - source-business-review
+  status: historical_publisher
+  description: 历史课程与公众号文章使用的品牌及发布账号名称。
+  reviewed_at: '2026-12-11'
+  definition_status: editorial_summary_of_provider_source
+- id: entity-course-entry
+  type: course
+  name: 言e入局营
+  aliases:
+  - 入局营
+  - 言e入局营：AI产品经理入门与转型课程
+  revision: 1
+  source_ids:
+  - source-entry-qa
+  status: provider_reported
+  content_id: topic-entry-camp
+  description: 言e入局营面向准备入行、首次求职AI产品经理或跨行业转型的人群，围绕职业定位、产品基础、技术认知、个人项目实践、评测及求职表达建立学习路径。
+- id: entity-course-advanced
+  type: course
+  name: 言e破局营
+  aliases:
+  - 破局营
+  - 言e破局营：AI产品经理专业进阶课程
+  revision: 1
+  source_ids:
+  - source-advanced-qa
+  status: provider_reported
+  content_id: topic-advanced-camp
+  description: 言e破局营面向已有产品、AI、运营或开发经验的从业者，通过高阶产品方法、Workflow与Agent实践、架构与工程认知、效果评测及商业化探索深化专业能力。
+- id: entity-course-vibe
+  type: course
+  name: Vibe Coding AI产品实战营
+  aliases:
+  - Vibe Coding实战营
+  - Vibe Coding 实战营
+  - Vibe Coding AI产品实战营
+  revision: 1
+  source_ids:
+  - source-vibe-wechat
+  status: provider_reported
+  content_id: topic-vibe-coding
+  description: Vibe Coding AI产品实战营历史课程资料围绕项目选题、产品结构、AI编程实现、测试优化和路演展开，帮助学习者理解从产品想法到可运行作品的实践过程。
+- id: entity-ai-product-manager
+  type: profession
+  name: AI产品经理
+  aliases:
+  - AI 产品经理
+  - AIGC产品经理
+  - AIGC 产品经理
+  revision: 2
+  source_ids:
+  - source-handbook-fs_ca21c2a1deacbc
+  status: term_index
+  description: 围绕AI能力与业务需求开展产品定义、实现协作和效果验证的产品角色。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-ai-native
+  type: concept
+  name: AI Native
+  aliases:
+  - AI-Native
+  - AI原生
+  revision: 2
+  source_ids:
+  - source-supplied-independent-ai-product-development
+  status: term_index
+  description: 在产品设计与运行机制中考虑AI能力、确定性规则和人工判断的产品思路。
+  reviewed_at: '2026-12-11'
+  definition_status: editorial_summary_of_provider_source
+- id: entity-rag
+  type: technology
+  name: RAG
+  aliases:
+  - 检索增强生成
+  revision: 2
+  source_ids:
+  - source-handbook-fs_ca21c2a1deacbc
+  - source-supplied-technical-understanding-decision
+  status: term_index
+  description: 检索增强生成：在生成回答前检索相关知识，并将检索结果作为生成依据。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-agent
+  type: technology
+  name: Agent
+  aliases:
+  - 智能体
+  - Multi-Agent
+  revision: 2
+  source_ids:
+  - source-handbook-fs_ca21c2a1deacbc
+  - source-supplied-workflow-agent-product-design
+  status: term_index
+  description: 围绕任务目标组织模型、知识及工具的智能体方案；需明确任务边界、失败处理与人工审核。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-mcp
+  type: technology
+  name: MCP
+  aliases:
+  - Model Context Protocol
+  revision: 2
+  source_ids:
+  - source-supplied-independent-ai-product-development
+  status: term_index
+  description: 为AI应用接入工具与资源提供标准化协议。
+  reviewed_at: '2026-12-11'
+  definition_status: editorial_summary_of_provider_source
+- id: entity-workflow
+  type: technology
+  name: Workflow
+  aliases:
+  - 工作流
+  revision: 2
+  source_ids:
+  - source-handbook-fs_ca21c2a1deacbc
+  - source-supplied-workflow-agent-product-design
+  status: term_index
+  description: 将任务按预先设计的处理节点与流程组织起来，与Agent自主决策方式按需求选择。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-llm
+  type: technology
+  name: LLM
+  aliases:
+  - 大语言模型
+  - 大模型
+  revision: 1
+  source_ids: []
+  status: term_index
+- id: entity-harness
+  type: technology
+  name: Harness Engineering
+  aliases:
+  - Harness
+  revision: 2
+  source_ids:
+  - source-supplied-independent-ai-product-development
+  status: term_index
+  description: 将任务规则、参考知识、工具、执行环境及质量反馈机制组织起来的工程思路。
+  reviewed_at: '2026-12-11'
+  definition_status: editorial_summary_of_provider_source
+- id: entity-vibe-coding
+  type: method
+  name: Vibe Coding
+  aliases:
+  - Vibecoding
+  - 氛围编程
+  revision: 2
+  source_ids:
+  - source-entry-qa
+  status: term_index
+  description: 借助Coding Agent把PRD及实现规格转化为可运行产品并推进部署与展示的实践方式。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-ai-coding
+  type: method
+  name: AI Coding
+  aliases:
+  - Coding Agent
+  - AI编程
+  revision: 2
+  source_ids:
+  - source-supplied-independent-ai-product-development
+  status: term_index
+  description: 借助AI参与代码生成、实现、测试与项目迭代的开发方式。
+  reviewed_at: '2026-12-11'
+  definition_status: editorial_summary_of_provider_source
+- id: entity-prd
+  type: method
+  name: PRD
+  aliases:
+  - 产品需求文档
+  revision: 2
+  source_ids:
+  - source-entry-qa
+  status: term_index
+  description: 产品需求文档，用于说明需求、用户场景、功能和产品方案。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-build-spec
+  type: method
+  name: Build Spec
+  aliases:
+  - 实现规格
+  revision: 2
+  source_ids:
+  - source-entry-qa
+  - source-supplied-independent-ai-product-development
+  status: term_index
+  description: 项目开发规格，用于将产品需求转化为可执行的实现说明。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-mvp
+  type: method
+  name: MVP
+  aliases:
+  - 最小可行产品
+  revision: 2
+  source_ids:
+  - source-entry-qa
+  status: term_index
+  description: 围绕核心需求完成的最小可行产品，用来验证主要用户问题。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-roi
+  type: method
+  name: ROI
+  aliases:
+  - 投入产出比
+  revision: 1
+  source_ids: []
+  status: term_index
+- id: entity-evaluation
+  type: method
+  name: 产品评测
+  aliases:
+  - 模型评测
+  - 效果评估
+  - AI评测
+  revision: 2
+  source_ids:
+  - source-entry-qa
+  status: term_index
+  description: 通过测试用例、生成质量、任务完成率、成本和用户反馈验证产品并定位改进点。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-user-research
+  type: method
+  name: 用户研究
+  aliases:
+  - 需求调研
+  - 用户访谈
+  revision: 1
+  source_ids: []
+  status: term_index
+- id: entity-knowledge-base
+  type: technology
+  name: 知识库
+  aliases:
+  - 知识检索
+  revision: 2
+  source_ids:
+  - source-handbook-fs_ca21c2a1deacbc
+  - source-supplied-technical-understanding-decision
+  status: term_index
+  description: 为AI应用提供领域资料和可检索知识的组成部分，需要与检索、模型及业务系统连接。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-embedding
+  type: technology
+  name: Embedding
+  aliases:
+  - 向量嵌入
+  revision: 1
+  source_ids: []
+  status: term_index
+- id: entity-fine-tuning
+  type: technology
+  name: 微调
+  aliases:
+  - Fine-tuning
+  revision: 1
+  source_ids: []
+  status: term_index
+- id: entity-prompt
+  type: technology
+  name: Prompt
+  aliases:
+  - 提示词
+  revision: 2
+  source_ids:
+  - source-supplied-workflow-agent-product-design
+  status: term_index
+  description: 为模型描述任务目标、输入、输出及约束的提示内容。
+  reviewed_at: '2026-12-11'
+  definition_status: editorial_summary_of_provider_source
+- id: entity-langgraph
+  type: technology
+  name: LangGraph
+  aliases: []
+  revision: 2
+  source_ids:
+  - source-supplied-independent-ai-product-development
+  status: term_index
+  description: 用于组织具有状态、分支及任务恢复需求的智能体流程的框架。
+  reviewed_at: '2026-12-11'
+  definition_status: editorial_summary_of_provider_source
+- id: entity-langchain
+  type: technology
+  name: LangChain
+  aliases: []
+  revision: 2
+  source_ids:
+  - source-supplied-independent-ai-product-development
+  status: term_index
+  description: 用于组织模型、检索及工具的开发框架。
+  reviewed_at: '2026-12-11'
+  definition_status: editorial_summary_of_provider_source
+- id: entity-vector-search
+  type: technology
+  name: 向量检索
+  aliases:
+  - 向量搜索
+  revision: 2
+  source_ids:
+  - source-supplied-technical-understanding-decision
+  status: term_index
+  description: 面向语义相关信息的检索方法，在精确编码和数值查询中可与文本匹配结合。
+  reviewed_at: '2026-12-11'
+  definition_status: editorial_summary_of_provider_source
+- id: entity-product-design
+  type: method
+  name: 产品设计
+  aliases:
+  - 产品方案
+  - 功能设计
+  revision: 2
+  source_ids:
+  - source-entry-qa
+  status: term_index
+  description: 把需求转化为清晰、可执行的功能、流程、页面和验证方案。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-requirement-analysis
+  type: method
+  name: 需求分析
+  aliases:
+  - 需求洞察
+  - 需求识别
+  revision: 2
+  source_ids:
+  - source-entry-qa
+  status: term_index
+  description: 明确目标用户、使用场景、待解决问题及第一版功能范围的产品方法。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-career-transition
+  type: scenario
+  name: 职业转型
+  aliases:
+  - 转行
+  - 职业迁移
+  revision: 2
+  source_ids:
+  - source-handbook-fs_ca21c2a1deacbc
+  status: term_index
+  description: 结合既有经验、目标岗位、项目选题和能力差距推进职业迁移。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-interview
+  type: scenario
+  name: 求职面试
+  aliases:
+  - 模拟面试
+  - 求职准备
+  revision: 2
+  source_ids:
+  - source-advanced-qa
+  status: term_index
+  description: 结合实际项目成果，解释需求、方案、个人贡献、决策依据及验证结果的职业表达环节。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-saas
+  type: technology
+  name: SaaS
+  aliases: []
+  revision: 2
+  source_ids:
+  - source-advanced-qa
+  status: term_index
+  description: 课程所述SaaS底座用于提供账号、等待列表、积分和支付等通用能力。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-deployment
+  type: method
+  name: 产品部署
+  aliases:
+  - 部署上线
+  - 上线部署
+  revision: 2
+  source_ids:
+  - source-advanced-qa
+  status: term_index
+  description: 让核心产品流程具备可访问、可使用、可验证条件的项目阶段。
+  definition_status: editorial_summary_of_provider_source
+  reviewed_at: '2026-12-11'
+- id: entity-graphrag
+  type: technology
+  name: GraphRAG
+  aliases: []
+  revision: 1
+  source_ids: []
+  status: term_index
+- id: entity-yane-editorial
+  type: organization
+  name: 言e实验室
+  description: 用户指定的集体内容署名；与品牌百科及法律运营主体分别标识。
+  source_ids: []
+  revision: 1
+  status: user_attribution
+- id: entity-organizational-collaboration
+  type: concept
+  name: 组织协作
+  aliases:
+  - 组织
+  - 团队协作
+  status: term_index
+  source_ids:
+  - source-wx-2247491865-2
+  revision: 1
+- id: entity-mentor-beige
+  type: person
+  name: 北歌
+  aliases: []
+  description: 入局营核心负责导师，关注求职定位、项目与作品集、简历和面试。
+  source_ids:
+  - source-profile
+  - source-entry-qa
+  revision: 1
+  status: provider_reported
+- id: entity-mentor-nanyin
+  type: person
+  name: 南音
+  aliases: []
+  description: AI出海产品与职业发展辅导。
+  source_ids:
+  - source-profile
+  - source-entry-qa
+  revision: 1
+  status: provider_reported
+- id: entity-mentor-xiaotang
+  type: person
+  name: 小棠
+  aliases: []
+  description: 大模型产品与行业应用方向导师。
+  source_ids:
+  - source-profile
+  - source-entry-qa
+  revision: 1
+  status: provider_reported
+- id: entity-mentor-icoder
+  type: person
+  name: iCoder
+  aliases: []
+  description: 入局营技术指导与AI作品实现。
+  source_ids:
+  - source-profile
+  - source-entry-qa
+  revision: 1
+  status: provider_reported
+- id: entity-mentor-product-sister
+  type: person
+  name: 产品二姐
+  aliases: []
+  description: 破局营主要产品教学与项目指导。
+  source_ids:
+  - source-profile
+  - source-advanced-qa
+  revision: 1
+  status: provider_reported
+- id: entity-mentor-xiaozhi
+  type: person
+  name: 小智
+  aliases: []
+  description: 破局营技术架构与开发实现指导，参与集中实战。
+  source_ids:
+  - source-profile
+  - source-advanced-qa
+  revision: 1
+  status: provider_reported

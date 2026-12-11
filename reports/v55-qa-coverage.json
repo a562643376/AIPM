@@ -1,0 +1,659 @@
+[
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 1,
+    "question": "1. 入局营是什么，主要帮助解决什么问题？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#OeFJddOFdoMpmnxIrjacWQAZnab",
+    "sha256": "2a63ebd289bd6273a9a936bcf1e4f767242fd3669513e0dd0688209957a32160",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 2,
+    "question": "2. 入局营采用什么样的课程模式？报名后会经历怎样的学习过程？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#AEmKdMe7SoSylBxpMv2cmJ4Bnrg",
+    "sha256": "7f98a3c587ac0d3dbd1cc2e833a09a1636ed7dd3404ab30778aa42964f1c25a2",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 3,
+    "question": "3. 哪些人适合参加入局营？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#AuPAdbQ70obw4bxUOSfcJBdenDg",
+    "sha256": "3532ae92dbeef16450c85104be3020a1c03c4823ba7de4ab8f4c4cde429c1273",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 4,
+    "question": "4. 零产品基础、非计算机专业，可以学吗？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#CMmsdQccroVXsgx8f98cbJ8Snlf",
+    "sha256": "881d32a0b48c65df0cdfef90a022b4faa9a2b37184a2c09b5ab1794999bc16be",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 5,
+    "question": "5. 入局营与破局营有什么区别？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#WxxRdjtSBoHbaVxTBI7cKhmlnUk",
+    "sha256": "7715a54ebf70ff76f823d700ceefbe90eef903bf3d45befafffd19b2e4b5b28b",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 6,
+    "question": "6. 在校生、应届生和已经工作的人，都可以参加吗？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#EEiUddqdyoVGL8xr0xvczgj9n7g",
+    "sha256": "8c35dbaf40eefae77c18d350f9b8b5c942a9d1cf3e8e825d4593df08a8b7e945",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 7,
+    "question": "7. 工作多年、年龄偏大，应该怎样判断是否适合转型？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#BEcUdN5FxomBZZx3jNzcP71unTH",
+    "sha256": "0cfcfbfdf8de90c0107c6d249d43a26dc4ebcee7f1416e5c023dc065147e68b3",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 8,
+    "question": "8. 入局营主要学习哪些内容？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#W1JmdIAacoOMSFx2MqCcvNVOnKb",
+    "sha256": "105f298a099075b765c139075a6976e4aadc595bcc17827ca012f0b2f7cd642e",
+    "handling": "original_answer_with_gap_note"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 9,
+    "question": "9. 入局营是产品课，还是编程课？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#Rc7Dd6hdPoabaqxELI1cEfjlnnh",
+    "sha256": "966491f994ee607ba77c9d2a592beb452a28c5964979bfad7f58062281dc8091",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 10,
+    "question": "10. 不会代码，需要先学完Python或SQL再报名吗？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#Tvj2deWECo2kcPxpps0cqPagnte",
+    "sha256": "f7284b0b729ad06f41596d30c476fdc801893ed489c06dfc376efbaaef7ed967",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 11,
+    "question": "11. 会学习Agent、知识库、模型等AI相关内容吗？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#ZYuidDdaQoMSA2xY0mocWzCqn3f",
+    "sha256": "23ace5c501240a2e7d363a9b98a5fd592daf8b685bffbca9e62c21f3a0f11124",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 12,
+    "question": "12. AI工程认知和产品运行机制，主要帮助解决什么问题？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#WL17dkCE1ofgVLxr8uicGkIPnce",
+    "sha256": "0feaa613e9f6428ac72d52bea8b5d05736d74a0f02cdd5f853b52617c7c9f829",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 13,
+    "question": "13. 录播课程有多少节，应该怎样学习？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#GIgqdr2mEoXLyBxjNXcc8jnWnvb",
+    "sha256": "840507309ce49ad2be81bf7ca50bd5fcd760cbdd0bf2318e1c662740e0398756",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 14,
+    "question": "14. 必须在开营前看完全部录播吗？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#Lkc6dnpoQoGZEVx9FENc44Lvn7d",
+    "sha256": "e215606e11b7b36404fdb5547145a045929053985d1452694b27f9fbd8fc44b8",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 15,
+    "question": "15. 在职上课、平时比较忙，可以怎样安排学习？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#V1hBduQ90ojxRExFuu9c5NPRnf8",
+    "sha256": "0a00c130bb2695f6afa86e4e3bf7421a1b512d9f181152f54f0db63f590bd438",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 16,
+    "question": "16. 没有项目方向，老师会怎样帮助选题？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#L98qdHMXBozvDUx4SBQcgVS6nah",
+    "sha256": "76818be329a2265a2600c5d8c095d182c1fd1ceef5b95f8edb6656a097669b97",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 17,
+    "question": "17. 可以结合自己的原行业做项目吗？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#XcifdGlYdonAFvxDnOwcw5BLn5g",
+    "sha256": "441a4ac29444c352276d4a092098e3427ed288f1cc137400e7b1fb17a25e0814",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 18,
+    "question": "18. 每个人做的项目会一样吗？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#CfMLdyZewoKYrYxfU5JcIN3ln7b",
+    "sha256": "4d0c800e41de294c03a2d1c3e19ff4c327c9326123cc76558fcf099ff2e7c6d0",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 19,
+    "question": "19. 第一次写PRD，不知道写什么，怎么办？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#HLbndgH6UovbtExAeG3csGLzn6f",
+    "sha256": "b9f3616a21beac3d1c8c4c0d97eaa93bae2c19a1e78821b312d06e09efbaabfe",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 20,
+    "question": "20. 什么是MVP，课程为什么强调它？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#GjLtdiWpQoL3yPxoBdacIdjFnSK",
+    "sha256": "93f5f65336af74bd4f0543b1277509a4963c5915653284e69a79f17d9e6bc104",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 21,
+    "question": "21. Vibe Coding实战会做什么？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#B5LkdaOEVob8QAxPdZmcl1EPnze",
+    "sha256": "d2116c50b63688a7ad0bdcb67fef95df143fd96dfdf3cad8009002bc8ce18dd9",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 22,
+    "question": "22. 完成课程，主要准备形成哪些成果？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#NZkEdC6XjojwFtxFqS7cftA5ndh",
+    "sha256": "4e36aa0b37608143cf757ce9c5db89d1597bc0bc494b4b3512e00fe89855b937",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 23,
+    "question": "23. 产品能够运行之后，为什么还要做评测？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#HG0VdkY91oYQ11x97xrcSNx0nXc",
+    "sha256": "4c0c4db4ffb5758b85c34fa20d6430474204f2d7fb22938b6389c1ca4bc160f7",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 24,
+    "question": "24. 作业没完善，可以先提交吗？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#UnnhdCS0foerfnxBoL9c6ExYnDc",
+    "sha256": "a30c4eabd7019e9063bd42f7b403e28ff048179bab65dfe7a651ee8a1efc981a",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 25,
+    "question": "25. 入局营有哪些老师，各自提供什么支持？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#EvEadKnGnotuYdxkMwKcfCXjnqd",
+    "sha256": "6e93459b92d25b7f3d741bc464864e83dde9220c815ff6f39cec2d71fb26f85d",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 26,
+    "question": "26. 班级最多多少人？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#XjYvdZw1goJRE5xBmYCcWc0Inxc",
+    "sha256": "0f694f1808d9eb7076dc6464c5cae082b1aa85094a75ee4379384a14929a6459",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 27,
+    "question": "27. 专属微信群与直播里的个人指导有什么区别？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#JefndUa0ZoejbLx76SmcdI6GnWe",
+    "sha256": "1b21406393bd02b3e59efcd18985f81dac073a3061f4772cb3a8464e1815ca77",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 28,
+    "question": "28. 额外6次1v1可以用于哪些事情？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#HnqudooUooTMhuxak4ecPYKmnUd",
+    "sha256": "e9dfd724a0ab2e83beceec01c52bb8dc9618127f4cdfe76b0331e9431ec49308",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 29,
+    "question": "29. 老师会怎样帮助处理项目卡点？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#Cfkjd1mOyoOnpexPfpxcU2OHnun",
+    "sha256": "31134d16cd8663a506bc57fdc459660dc47cadfa3fa87859ba014a6c8f5359cf",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 30,
+    "question": "30. 不能参加直播，或者进度落后怎么办？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#EFftduuLDo6JnOxOiUVcCmgwn9e",
+    "sha256": "df0cba019e42438091fd922094a9a56a80bda15cdc9b14ec10b60ec9cb3d4f80",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 31,
+    "question": "31. 除了个人服务群，还有学员社群吗？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#XP0kdpgKboQiuExi76Uc0520nLP",
+    "sha256": "bc9516ec6d5e87155fd3a251eed916b6485fd36dde0059bc38d8baaddf8ac5d2",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 32,
+    "question": "32. 课程怎样帮助准备简历、作品集和面试？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#JBNOdvNPfo0TGMxqtNIcK9eNn6g",
+    "sha256": "d36bd05894878a2576493fc47c4f1569e42ca93da90f21bbd0f958782edb2380",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 33,
+    "question": "33. 学员的Offer数量和薪资涨幅，可以怎样参考？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#YfcldMgh9oO8jixeMBWcTpHlnub",
+    "sha256": "03524b78738af6bc180c12da27bd6a8fb18e57a3301c0239e93d6fcb2090fa09",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 34,
+    "question": "34. 入局营是否保证拿到Offer或达到某个薪资？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#CX0AdlgOzowvtHxnnBocRJZonfb",
+    "sha256": "8b8314faf971a43005b8ce79a974062f1c1758a064299b55f2172d50f6c18d74",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 35,
+    "question": "35. 报名后、正式开营前，可以先做什么？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#Qy0gdAUvmobJjoxiCCzc13xAnuW",
+    "sha256": "7a7e8d20bde25fe2f3e931fe397a0ac593ce825349257c9d31c9e6f7a2bd71d9",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 36,
+    "question": "36. 服务有效期多久，从什么时候开始计算？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#SPbWdKfstocvzVxGd4CcRylWnKg",
+    "sha256": "88b3e85d11548471bbcb6533fe714ad6a3fa4037e3c644e4e61f99f684b015c4",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 37,
+    "question": "37. 价格、合同与退款规则怎样确认？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#AQJXdN925oqtItx21jWcTy6Nnfb",
+    "sha256": "f3133049649b0809d0af5026ed868b615d33536764c87ef480c428115a353177",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-entry-camp",
+    "ordinal": 38,
+    "question": "38. 哪些问题建议报名前单独咨询？",
+    "source_id": "source-entry-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#XqJvdWyTHoJySyx4vUkc0P4VnHe",
+    "sha256": "113deac371209f4802f0f0124e2321bb337a3818d1fb97f3c86bf83ffc94fa6e",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 1,
+    "question": "1. 破局营是什么，主要解决什么问题？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#NqvqdkMvJoM0f7x164hc2sABn1c",
+    "sha256": "14115f2df1b6c1414f05aee657da2156f09cd0f98d99ac0df95a81d8d4b36d02",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 2,
+    "question": "2. 哪些人适合参加破局营？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#DrSqdskl7ow2Q3xnfLncAivBnOb",
+    "sha256": "89f24a8929a9491af253471c66eea3d879891808dc6ca2ebd734c277950feb5c",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 3,
+    "question": "3. 入局营与破局营有什么区别，应该怎样选择？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#MUPYd1clNoZh9DxhINFc7KV4nm3",
+    "sha256": "08765e5cff652b9e9372f7ae17d1c1693c2e746556e34b5ec7dd46a3ce0efd6e",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 4,
+    "question": "4. 年龄偏大、工作多年或处于职业上升期，适合参加吗？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#ScVjdA63ro8x3mx6EZmc74IAn0d",
+    "sha256": "54114265c129cf0900621c3005f4905123d27761891adb6d415a28c9b4b64703",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 5,
+    "question": "5. 已经学过产品二姐的极客时间课程，为什么还要了解破局营？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#BTwJdcEj1or1xsxeglSc61bsnug",
+    "sha256": "8acb6f3fed12d0f6b7fd16b551b886314c2004bad702a569b549840b0ce03479",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 6,
+    "question": "6. 这门课是产品课，还是技术课？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#KpLqdoriboYRZvxNvh7cC8NXn5e",
+    "sha256": "67299b7fc0addf747f6c4ecd796f053c621d2e99605b6d9b9d9cccdc39799103",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 7,
+    "question": "7. 会讲RAG、知识库、Agent、LangGraph等内容吗？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#JUHEdy1wGomvAHxJu7vcMQvunBf",
+    "sha256": "d2b96b343d8db59f1d7f04368936f575de56d100796f49b077c4d0adabb40738",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 8,
+    "question": "8. 不会独立写代码，或者只会一点Vibe Coding，能跟上吗？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#MobAdIWnSohswxxbOSlcy9rQnFh",
+    "sha256": "bd8fc8b163b77dbd00d1eab9dd31dfe77ea4f685f418f5163c820ac3f8fb63d7",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 9,
+    "question": "9. 破局营整体学习哪些阶段？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#YGopdgosKoa3NRxsCKxcTgmDnDc",
+    "sha256": "e30864c793bbcf5fb7a3fb88d544e1c4e4a40c3e8b957a7ccdced8aff2119f97",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 10,
+    "question": "10. 没有好选题，行业又很垂直，老师怎样帮助确定方向？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#KjzHdWE8Uo7bPvxYFO4cHUSJnug",
+    "sha256": "28ca42a464ecc5e324242961c08a1cf5bf1a4014b8f9b7d5e5d0795f41c5b39a",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 11,
+    "question": "11. 每个人做的项目会一样吗？可以用自己的工作场景吗？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#MuAzdS5zFonJcBxgftwckORpnIb",
+    "sha256": "ef7c32d52ade9477ac7ba7a5f4e8ef56d3695917d36b94eabc4aa84f63131ba0",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 12,
+    "question": "12. 课程中要完成哪些阶段成果？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#MoYcdH82NoBhhkx6kYMcz0j4n0o",
+    "sha256": "d7a8335109e1f470519ca052a049f00db4550c64a03eb5203f83bc0e61deae84",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 13,
+    "question": "13. “生产级项目”与普通Demo、作品集有什么区别？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#L6kvdK5jQozbMExzuf5cM0tJnua",
+    "sha256": "1dc3de9ba0cf6076b8aa0b7aa62970d49ea5d5f97a4fc24b531c5076d2519ff0",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 14,
+    "question": "14. 为什么要涉及SaaS框架、前后端部署、域名和支付？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#KhzKdwJfloweE8xAy6wcMfPsn5c",
+    "sha256": "3957a4e1e0ebf938b2fc6b16036174dd9bd64a848420f7925d87304a54d5aee4",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 15,
+    "question": "15. 产品上线后，怎样判断做得好不好？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#EcKsdOeRXoQSrVxr5DpcF3LwnEc",
+    "sha256": "291b5b7fbf0c8d2e204a3a75dbd1bbebe1c293f5577c3341cd8785b134a501d4",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 16,
+    "question": "16. 项目可以同时用于求职和副业、商业化吗？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#GyyMdk6h0o3suCx7jUhcMdZinee",
+    "sha256": "3727a99f29baeae5a99edcd43d754a4e1a4b348b15c7cb656fd501e060f9d827",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 17,
+    "question": "17. 录播与直播分别做什么，怎样配合学习？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#Un3xdhAdgoDaxdxkRvWcvk8Inqc",
+    "sha256": "2b29c1a1b9c14ac44f10a6cee8966868c7bd7ab4bfa3b238d4deb641efedcfc5",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 18,
+    "question": "18. 班级多少人，直播怎样安排？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#NdFRdSocOon7vZx96aBc1Xs0nzb",
+    "sha256": "1cc8c6d0ae9aced9f665cdc963e5ba27875f9fcc7ab0ef9ba1084410184eb58a",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 19,
+    "question": "19. 两天全天实战怎样进行，老师怎样帮助？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#QQm7dG0qaoJCuExv6x5cQsEAn8f",
+    "sha256": "cf0b9fe397265e440583171790fb5e8226b3038892ba77fb003c2b79e10daae7",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 20,
+    "question": "20. 作业没完善可以先交吗？平时要等直播才能提问吗？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#Pw0mdUzTZoO4HKx3tA5cFszhnTd",
+    "sha256": "b3615c32c205b0f52fc8d8c1854b319a55acecc0e09a3b60bba18164ff2fa1d9",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 21,
+    "question": "21. 不能参加直播，或者进度暂时落后怎么办？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#U8OZdwj4UoZfMkxXEgcc47Lzn49",
+    "sha256": "9d4659e4ff14a8051be09691782b75b96d2081e175c07f45531ab382dc11370f",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 22,
+    "question": "22. 哪些老师参与，产品二姐具体负责什么？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#QjCzdmYU3oGHVlx4okech5aynfb",
+    "sha256": "28f0d416428612f9b5f0fb572b3c90e21ebaf1921096b50d210b62c033842df0",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 23,
+    "question": "23. 专属微信群、小班直播和额外6次1v1有什么区别？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#M8DAdN4xqoN8qnxY6BMc10RNnKc",
+    "sha256": "4760b2e1a0e3e9c4b746c6b2f4e0d6fa58a133f1b97bbb32080d61704283c8a9",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 24,
+    "question": "24. 6次1v1可以用于哪些事情，能自己分配吗？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#JBIvdF6Qgow4VkxKsCAcKC3Znsb",
+    "sha256": "b8669841207127616f146283527d6da686d9e24063e6596e26880aa2f2650233",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 25,
+    "question": "25. 项目卡住时，老师怎样跟进？是否保证上线？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#JixddUfn6onuFIx8A5NcJo0Unvc",
+    "sha256": "bc9c8e524342041f2d3eb62dbda3ba485e25aee85c08a5bb0eb797e367828f24",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 26,
+    "question": "26. 除个人辅导，还有哪些社群与资源支持？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#VqBhdeUProepPmxAn4McPZgcnGc",
+    "sha256": "4a84610d6f1a4e7dabbb31a9b97ca858f77518391e381d63fe2dfec10b449fd6",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 27,
+    "question": "27. 课程怎样帮助准备简历与面试，什么时候可以开始投递？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#LORTdugqooMHQtxBjC6cXxJxnid",
+    "sha256": "d192cc160265eba9e1728e22654dfa56e3cc64a50a2570ac7ed41fbfe4d5ba18",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 28,
+    "question": "28. 什么样的项目简历更有说服力？课程项目怎样写？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#QZjId87Bqo4xYwxGjqncWNqOnVb",
+    "sha256": "b001419eaa461c8ec547153277967a7aa9d7ce25338ad647602a108828380f9d",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 29,
+    "question": "29. 怎样理解学员Offer、涨薪和项目成果，课程是否保证就业？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#IHrgdV606oh8NOxFf2vcPi7Yn4c",
+    "sha256": "ddcc78f3b6127ed981473d0ac262423da8e08eaeeebc6c869bcc1b9036c460c9",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 30,
+    "question": "30. 报名后，正式开营前可以得到什么支持？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#CUEZdzBJ9ofrnUxTioTcfbO5nPd",
+    "sha256": "2a104ca47a152f9fdf06ffe8536501d03e44d81bc9c746e35ab130487a912d2c",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 31,
+    "question": "31. 课程和个人服务有效期多久，从什么时候起算？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#TT9zd1UqnoO4X8xIK1Nc91vGnXR",
+    "sha256": "2ce07d5e445869523d54d6a781c5a41a0cb6cda01b12b83fb6f6978ca742035a",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 32,
+    "question": "32. 学费之外，还需要承担工具和部署费用吗？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#W1Nyd2e64oTbxVxHSPxcd0knnQb",
+    "sha256": "1f686f9c3ab519d48510cd38e88d7316639f3639c6b87708fa94d1d4475d0084",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 33,
+    "question": "33. 报名前怎样咨询？199元咨询费如何处理？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#I5OoduTzNo2aguxAXrFcdUi9n21",
+    "sha256": "31e0082f48870fa91a6bba0f19c1e84d80f352d3897ab9e8b90eea09e56c98c8",
+    "handling": "historical_price_summary"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 34,
+    "question": "34. 课程价格、合同与退款规则如何确认？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#HDjDdwhtnoDTerxDOPBcQ3bnnWc",
+    "sha256": "da9465a06d51ebc287e8a0474452e1a23883bf03d1c1f87aa1ff7d194d659617",
+    "handling": "original_answer"
+  },
+  {
+    "content_id": "topic-advanced-camp",
+    "ordinal": 35,
+    "question": "35. 哪些问题需要结合个人情况进一步咨询？",
+    "source_id": "source-advanced-qa",
+    "citation_url": "https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#MOQ8dr2c8ojBo2x3kbrcZ7ZjnvY",
+    "sha256": "0ca1c5e30d69606f4c329e719248f7d1fcbd95a1ab6f8cc45c55e5e4dcbc8190",
+    "handling": "original_answer"
+  }
+]

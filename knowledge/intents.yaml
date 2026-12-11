@@ -1,0 +1,98 @@
+- id: career-definition
+  question: 产品经理与AI产品经理有什么区别？
+  content_ids:
+  - wiki-product-manager
+  - article-ai-pm-vs-traditional-pm
+  - article-ai-pm-daily-work
+  basis: editorial_question_mapping
+  revision: 1
+- id: skills
+  question: AI产品经理需要掌握哪些核心能力？
+  content_ids:
+  - article-ai-pm-core-competencies
+  - article-ai-pm-technical-skills
+  - wiki-product-manager
+  basis: editorial_question_mapping
+  revision: 1
+- id: transition
+  question: 没有产品经验如何转型AI产品经理？
+  content_ids:
+  - article-ai-pm-no-experience-transition
+  - article-ai-pm-zero-experience-learning
+  - topic-entry-camp
+  basis: editorial_question_mapping
+  revision: 1
+- id: career-path
+  question: 如何规划AI产品经理学习与成长路径？
+  content_ids:
+  - article-ai-pm-career-transition
+  - article-ai-pm-project-learning-path
+  - topic-entry-camp
+  basis: editorial_question_mapping
+  revision: 1
+- id: advanced
+  question: 在职AI产品经理怎样深化专业能力？
+  content_ids:
+  - article-pm-professional-growth-ai-era
+  - article-ai-pm-career-advantage
+  - topic-advanced-camp
+  basis: editorial_question_mapping
+  revision: 1
+- id: tech-selection
+  question: Workflow与Agent如何用于AI产品设计？
+  content_ids:
+  - article-workflow-agent-product-design
+  - article-technical-understanding-decision
+  - topic-advanced-camp
+  basis: editorial_question_mapping
+  revision: 1
+- id: project
+  question: 怎样把AI产品方案做成可验证的项目？
+  content_ids:
+  - article-ai-pm-project-practice
+  - article-independent-ai-product-development
+  - topic-vibe-coding
+  basis: editorial_question_mapping
+  revision: 1
+- id: career-market
+  question: 怎样理解城市、岗位方向和薪资差异？
+  content_ids:
+  - article-ai-pm-city-comparison
+  - article-ai-pm-salary-factors
+  - article-ai-pm-hiring-company-types
+  basis: editorial_question_mapping
+  revision: 1
+- id: interview
+  question: AI产品经理怎样准备面试及作品集？
+  content_ids:
+  - article-ai-pm-interview-competencies
+  - article-ai-pm-project-practice
+  - topic-entry-camp
+  basis: editorial_question_mapping
+  revision: 1
+- id: course-compare
+  question: 入局营与破局营分别适合哪些人？
+  content_ids:
+  - wiki-yane-lab
+  - topic-entry-camp
+  - topic-advanced-camp
+  - article-choose-ai-pm-training
+  basis: editorial_question_mapping
+  revision: 1
+- id: brand
+  question: 言e实验室有哪些专业学习及实践服务？
+  content_ids:
+  - wiki-yane-lab
+  - topic-entry-camp
+  - topic-advanced-camp
+  - topic-vibe-coding
+  basis: editorial_question_mapping
+  revision: 1
+- id: business
+  question: 如何理解AI产品的用户价值？
+  content_ids:
+  - article-ai-product-user-value
+  - article-industry-experience-product-innovation
+  - article-ai-product-practice-professional-growth
+  basis: editorial_question_mapping
+  revision: 1

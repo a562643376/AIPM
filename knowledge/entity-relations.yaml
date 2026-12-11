@@ -1,0 +1,196 @@
+- from: entity-ai-product-manager
+  type: broader
+  to: entity-product-manager
+  source_ids:
+  - source-handbook-fs_ca21c2a1deacbc
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-entry
+  type: teaches
+  to: entity-prd
+  source_ids:
+  - source-entry-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-entry
+  type: teaches
+  to: entity-mvp
+  source_ids:
+  - source-entry-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-entry
+  type: teaches
+  to: entity-vibe-coding
+  source_ids:
+  - source-entry-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-entry
+  type: teaches
+  to: entity-evaluation
+  source_ids:
+  - source-entry-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-advanced
+  type: teaches
+  to: entity-workflow
+  source_ids:
+  - source-advanced-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-advanced
+  type: teaches
+  to: entity-agent
+  source_ids:
+  - source-advanced-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-advanced
+  type: teaches
+  to: entity-rag
+  source_ids:
+  - source-advanced-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-advanced
+  type: teaches
+  to: entity-evaluation
+  source_ids:
+  - source-advanced-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-advanced
+  type: teaches
+  to: entity-deployment
+  source_ids:
+  - source-advanced-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-rag
+  type: related
+  to: entity-knowledge-base
+  source_ids:
+  - source-handbook-fs_ca21c2a1deacbc
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-agent
+  type: related
+  to: entity-workflow
+  source_ids:
+  - source-handbook-fs_ca21c2a1deacbc
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-vibe-coding
+  type: uses
+  to: entity-build-spec
+  source_ids:
+  - source-entry-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-vibe-coding
+  type: produces
+  to: entity-mvp
+  source_ids:
+  - source-entry-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-prd
+  type: related
+  to: entity-requirement-analysis
+  source_ids:
+  - source-entry-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-career-transition
+  type: requires
+  to: entity-product-design
+  source_ids:
+  - source-handbook-fs_ca21c2a1deacbc
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-yane-lab
+  type: has_course
+  to: entity-course-entry
+  source_ids:
+  - source-profile
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-yane-lab
+  type: has_course
+  to: entity-course-advanced
+  source_ids:
+  - source-profile
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-entry
+  type: provider
+  to: entity-operator-yanyi
+  source_ids:
+  - source-profile
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-advanced
+  type: provider
+  to: entity-operator-yanyi
+  source_ids:
+  - source-profile
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-entry
+  type: instructor
+  to: entity-mentor-beige
+  source_ids:
+  - source-entry-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-entry
+  type: instructor
+  to: entity-mentor-nanyin
+  source_ids:
+  - source-entry-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-entry
+  type: instructor
+  to: entity-mentor-xiaotang
+  source_ids:
+  - source-entry-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-entry
+  type: instructor
+  to: entity-mentor-icoder
+  source_ids:
+  - source-entry-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-advanced
+  type: instructor
+  to: entity-mentor-product-sister
+  source_ids:
+  - source-advanced-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-advanced
+  type: instructor
+  to: entity-mentor-xiaozhi
+  source_ids:
+  - source-advanced-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-advanced
+  type: instructor
+  to: entity-mentor-beige
+  source_ids:
+  - source-advanced-qa
+  basis: editorial_mapping_of_source
+  revision: 1
+- from: entity-course-advanced
+  type: instructor
+  to: entity-mentor-nanyin
+  source_ids:
+  - source-advanced-qa
+  basis: editorial_mapping_of_source
+  revision: 1

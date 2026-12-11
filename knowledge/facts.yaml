@@ -1,0 +1,563 @@
+- id: fact-yane-courses
+  entity_id: entity-yane-lab
+  predicate: course_system
+  value:
+  - 言e入局营
+  - 言e破局营
+  source_ids:
+  - source-profile
+  verification_status: provider_reported
+  source_version: 2026-11
+  reviewed_at: '2026-12-11'
+- id: fact-yane-method
+  entity_id: entity-yane-lab
+  predicate: teaching_process
+  value:
+  - 定位与选题
+  - 开发与评测
+  - 展示与复盘
+  source_ids:
+  - source-profile
+  verification_status: provider_reported
+  source_version: 2026-11
+  reviewed_at: '2026-12-11'
+- id: fact-entry-recorded_lessons_approx
+  entity_id: entity-course-entry
+  predicate: recorded_lessons_approx
+  value: 70
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 入局营约有70节录播课程，平均每节30分钟，用于系统讲解核心知识与方法，可以根据个人情况反复观看。
+  source_question: 13. 录播课程有多少节，应该怎样学习？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#GIgqdr2mEoXLyBxjNXcc8jnWnvb
+  reviewed_at: '2026-12-11'
+- id: fact-entry-max_class_size
+  entity_id: entity-course-entry
+  predicate: max_class_size
+  value: 15
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 入局营采用小班形式，每班最多15人。
+  source_question: 26. 班级最多多少人？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#XjYvdZw1goJRE5xBmYCcWc0Inxc
+  reviewed_at: '2026-12-11'
+- id: fact-entry-support_period
+  entity_id: entity-course-entry
+  predicate: support_period
+  value: 一年
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 入局营课程与个人辅导服务有效期为一年，从开始观看录播课程时起算。
+  source_question: 36. 服务有效期多久，从什么时候开始计算？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#SPbWdKfstocvzVxGd4CcRylWnKg
+  reviewed_at: '2026-12-11'
+- id: fact-entry-support_start
+  entity_id: entity-course-entry
+  predicate: support_start
+  value: 开始观看录播课程
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 入局营课程与个人辅导服务有效期为一年，从开始观看录播课程时起算。
+  source_question: 36. 服务有效期多久，从什么时候开始计算？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#SPbWdKfstocvzVxGd4CcRylWnKg
+  reviewed_at: '2026-12-11'
+- id: fact-entry-appointment_count
+  entity_id: entity-course-entry
+  predicate: appointment_count
+  value: 6
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 6次机会可以按个人需要调配，不要求固定平均分配。日常能够在微信群沟通的小问题，不按这6次计次。
+  source_question: 28. 额外6次1v1可以用于哪些事情？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#HnqudooUooTMhuxak4ecPYKmnUd
+  reviewed_at: '2026-12-11'
+- id: fact-entry-appointment_duration_minutes
+  entity_id: entity-course-entry
+  predicate: appointment_duration_minutes
+  value:
+  - 30
+  - 60
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 可以根据个人情况，用于求职方向、简历修改、模拟面试、面试复盘，以及入职和转正等需要较完整沟通的问题，单次电话沟通 30-60分钟左右。
+  source_question: 28. 额外6次1v1可以用于哪些事情？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#HnqudooUooTMhuxak4ecPYKmnUd
+  reviewed_at: '2026-12-11'
+- id: fact-entry-appointment_allocation
+  entity_id: entity-course-entry
+  predicate: appointment_allocation
+  value: 按个人需要调配
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 6次机会可以按个人需要调配，不要求固定平均分配。日常能够在微信群沟通的小问题，不按这6次计次。
+  source_question: 28. 额外6次1v1可以用于哪些事情？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#HnqudooUooTMhuxak4ecPYKmnUd
+  reviewed_at: '2026-12-11'
+- id: fact-entry-group_questions_consume_appointments
+  entity_id: entity-course-entry
+  predicate: group_questions_consume_appointments
+  value: false
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 6次机会可以按个人需要调配，不要求固定平均分配。日常能够在微信群沟通的小问题，不按这6次计次。
+  source_question: 28. 额外6次1v1可以用于哪些事情？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#HnqudooUooTMhuxak4ecPYKmnUd
+  reviewed_at: '2026-12-11'
+- id: fact-entry-free_deferral_count
+  entity_id: entity-course-entry
+  predicate: free_deferral_count
+  value: 1
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 如果暂时无法一次理解全部内容，可以先建立整体认识，在项目实践中再次回看。重点是让学习与当前任务衔接，逐步消化和应用。
+  source_question: 14. 必须在开营前看完全部录播吗？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#Lkc6dnpoQoGZEVx9FENc44Lvn7d
+  reviewed_at: '2026-12-11'
+- id: fact-entry-alumni_group
+  entity_id: entity-course-entry
+  predicate: alumni_group
+  value: 长期有效
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 招聘与内推信息根据实际资源分享，学员可以结合自己的目标关注。老学员群长期有效，与一年期个人课程及辅导服务分开。
+  source_question: 31. 除了个人服务群，还有学员社群吗？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#XP0kdpgKboQiuExi76Uc0520nLP
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-recorded_lessons_approx
+  entity_id: entity-course-advanced
+  predicate: recorded_lessons_approx
+  value: 50
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 破局营约有50节录播，系统讲解核心知识和方法，可结合学习手册反复观看。直播侧重案例拆解、共性问题解答、作业和项目方案点评，以及下一阶段任务安排。
+  source_question: 17. 录播与直播分别做什么，怎样配合学习？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#Un3xdhAdgoDaxdxkRvWcvk8Inqc
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-max_class_size
+  entity_id: entity-course-advanced
+  predicate: max_class_size
+  value: 10
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 每班最多10人。直播共7次：1次开营、3次日常直播、2次全天项目陪跑、1次闭营。
+  source_question: 18. 班级多少人，直播怎样安排？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#NdFRdSocOon7vZx96aBc1Xs0nzb
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-support_period
+  entity_id: entity-course-advanced
+  predicate: support_period
+  value: 一年
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 破局营课程与个人辅导服务有效期为一年，从开始观看录播课程时起算。服务期内可按课程安排学习，使用相应群内沟通与1v1权益。
+  source_question: 31. 课程和个人服务有效期多久，从什么时候起算？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#TT9zd1UqnoO4X8xIK1Nc91vGnXR
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-support_start
+  entity_id: entity-course-advanced
+  predicate: support_start
+  value: 开始观看录播课程
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 破局营课程与个人辅导服务有效期为一年，从开始观看录播课程时起算。服务期内可按课程安排学习，使用相应群内沟通与1v1权益。
+  source_question: 31. 课程和个人服务有效期多久，从什么时候起算？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#TT9zd1UqnoO4X8xIK1Nc91vGnXR
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-appointment_count
+  entity_id: entity-course-advanced
+  predicate: appointment_count
+  value: 6
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 极客时间课程侧重系统获取知识与方法；破局营进一步围绕个人目标提供项目实践与辅导，包括个性化方向讨论、小班直播、阶段作业反馈、两天集中实战、专属群沟通，以及额外6次一对一辅导。
+  source_question: 5. 已经学过产品二姐的极客时间课程，为什么还要了解破局营？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#BTwJdcEj1or1xsxeglSc61bsnug
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-appointment_duration_minutes
+  entity_id: entity-course-advanced
+  predicate: appointment_duration_minutes
+  value:
+  - 30
+  - 60
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 可以按个人需要分配，单次时常在30-60分钟左右，用于求职规划、简历修改、模拟面试、面试复盘、Offer选择与谈薪，以及入职、转正等问题。需要完整讨论的项目问题，也可与老师沟通安排。
+  source_question: 24. 6次1v1可以用于哪些事情，能自己分配吗？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#JBIvdF6Qgow4VkxKsCAcKC3Znsb
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-appointment_allocation
+  entity_id: entity-course-advanced
+  predicate: appointment_allocation
+  value: 按个人需要调配
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 可以按个人需要分配，单次时常在30-60分钟左右，用于求职规划、简历修改、模拟面试、面试复盘、Offer选择与谈薪，以及入职、转正等问题。需要完整讨论的项目问题，也可与老师沟通安排。
+  source_question: 24. 6次1v1可以用于哪些事情，能自己分配吗？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#JBIvdF6Qgow4VkxKsCAcKC3Znsb
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-group_questions_consume_appointments
+  entity_id: entity-course-advanced
+  predicate: group_questions_consume_appointments
+  value: false
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 日常群提问不按这6次计次。简历等较私人的内容，可在专属群或预约辅导中沟通。
+  source_question: 23. 专属微信群、小班直播和额外6次1v1有什么区别？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#M8DAdN4xqoN8qnxY6BMc10RNnKc
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-free_deferral_count
+  entity_id: entity-course-advanced
+  predicate: free_deferral_count
+  value: 1
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 如因个人时间安排无法继续本期学习，可申请免费跟随后续班期补学一次；每位学员仅有一次延期机会，具体衔接班期沟通安排。
+  source_question: 21. 不能参加直播，或者进度暂时落后怎么办？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#U8OZdwj4UoZfMkxXEgcc47Lzn49
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-alumni_group
+  entity_id: entity-course-advanced
+  predicate: alumni_group
+  value: 长期有效
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 老学员群提供长期连接，长期有效，与一年期个人课程和辅导服务分开。岗位、内推信息和活动按实际情况分享。
+  source_question: 26. 除个人辅导，还有哪些社群与资源支持？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#VqBhdeUProepPmxAn4McPZgcnGc
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-live_sessions
+  entity_id: entity-course-advanced
+  predicate: live_sessions
+  value: 7
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 每班最多10人。直播共7次：1次开营、3次日常直播、2次全天项目陪跑、1次闭营。
+  source_question: 18. 班级多少人，直播怎样安排？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#NdFRdSocOon7vZx96aBc1Xs0nzb
+  reviewed_at: '2026-12-11'
+- id: fact-brand-operator
+  entity_id: entity-yane-lab
+  predicate: operator
+  value: 杭州炎熠科技有限公司
+  source_ids:
+  - source-profile
+  verification_status: provider_reported
+  source_version: 2026-11
+  reviewed_at: '2026-12-11'
+- id: fact-entry-recorded_lesson_duration_minutes_approx
+  entity_id: entity-course-entry
+  predicate: recorded_lesson_duration_minutes_approx
+  value: 30
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 平均每节30分钟
+  source_question: 13. 录播课程有多少节，应该怎样学习？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#GIgqdr2mEoXLyBxjNXcc8jnWnvb
+  reviewed_at: '2026-12-11'
+- id: fact-entry-candidate_project_count
+  entity_id: entity-course-entry
+  predicate: candidate_project_count
+  value:
+  - 1
+  - 3
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 提出一至三个候选方向
+  source_question: 16. 没有项目方向，老师会怎样帮助选题？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#L98qdHMXBozvDUx4SBQcgVS6nah
+  reviewed_at: '2026-12-11'
+- id: fact-entry-project_individualized
+  entity_id: entity-course-entry
+  predicate: project_individualized
+  value: true
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 每个人的项目选题都是独一无二的
+  source_question: 18. 每个人做的项目会一样吗？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#CfMLdyZewoKYrYxfU5JcIN3ln7b
+  reviewed_at: '2026-12-11'
+- id: fact-entry-replay_available
+  entity_id: entity-course-entry
+  predicate: replay_available
+  value: true
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 不能参加直播时，可以观看回放
+  source_question: 30. 不能参加直播，或者进度落后怎么办？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#EFftduuLDo6JnOxOiUVcCmgwn9e
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-product_experience_years_reference
+  entity_id: entity-course-advanced
+  predicate: product_experience_years_reference
+  value: 3
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 三年以上产品经验
+  source_question: 2. 哪些人适合参加破局营？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#DrSqdskl7ow2Q3xnfLncAivBnOb
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-ai_experience_years_reference
+  entity_id: entity-course-advanced
+  predicate: ai_experience_years_reference
+  value: 1
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 一年以上AI产品、AI运营等AI相关经验
+  source_question: 2. 哪些人适合参加破局营？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#DrSqdskl7ow2Q3xnfLncAivBnOb
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-project_individualized
+  entity_id: entity-course-advanced
+  predicate: project_individualized
+  value: true
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 要求全班每个人结合自身垂直经验选择选题
+  source_question: 11. 每个人做的项目会一样吗？可以用自己的工作场景吗？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#MuAzdS5zFonJcBxgftwckORpnIb
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-replay_available
+  entity_id: entity-course-advanced
+  predicate: replay_available
+  value: true
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 不能参加直播时，可以看回放
+  source_question: 21. 不能参加直播，或者进度暂时落后怎么办？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#U8OZdwj4UoZfMkxXEgcc47Lzn49
+  reviewed_at: '2026-12-11'
+- id: fact-advanced-no_guaranteed_employment_or_income
+  entity_id: entity-course-advanced
+  predicate: no_guaranteed_employment_or_income
+  value: true
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 不承诺保证Offer、固定涨薪或商业收入
+  source_question: 29. 怎样理解学员Offer、涨薪和项目成果，课程是否保证就业？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#IHrgdV606oh8NOxFf2vcPi7Yn4c
+  reviewed_at: '2026-12-11'
+- id: fact-entry-curriculum_module_count
+  entity_id: entity-course-entry
+  predicate: curriculum_module_count
+  value: 8
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 课程分为八个模块
+  source_question: 8. 入局营主要学习哪些内容？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#W1JmdIAacoOMSFx2MqCcvNVOnKb
+  reviewed_at: '2026-12-11'
+- id: fact-entry-coding_practice_outputs
+  entity_id: entity-course-entry
+  predicate: coding_practice_outputs
+  value:
+  - PRD
+  - Build Spec
+  - 可运行的AI产品MVP
+  - 部署与展示
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_excerpt: 把前期形成的PRD和Build Spec逐步转化为可运行的AI产品MVP，并推进部署与展示
+  source_question: 21. Vibe Coding实战会做什么？
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#B5LkdaOEVob8QAxPdZmcl1EPnze
+  reviewed_at: '2026-12-11'
+- id: fact-v55-entry-mentor_names
+  entity_id: entity-course-entry
+  predicate: mentor_names
+  value:
+  - 北歌
+  - 南音
+  - 小棠
+  - icoder
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_question: 25. 入局营有哪些老师，各自提供什么支持？
+  source_excerpt: '入局营的产品老师为北歌、南音、小棠，技术老师为icoder。
+
+
+    - 北歌：入局营核心负责导师，关注AI产品求职定位、项目与作品集表达、简历和面试辅导。
+
+
+    - 南音：关注AI出海产品，参与求职节奏规划、学习陪跑与学员服务。
+
+
+    - 小棠：关注大模型产品、行业场景与项目落地，参与产品方案和项目指导。
+
+
+    - icoder：技术实战导师，提供AI Coding、Demo搭建、作品上线及相关技术指导。
+
+
+    老师会结合问题类型与个人项目情况分工跟进。'
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#EvEadKnGnotuYdxkMwKcfCXjnqd
+  reviewed_at: '2026-12-11'
+- id: fact-v55-breakthrough-mentor_names
+  entity_id: entity-course-advanced
+  predicate: mentor_names
+  value:
+  - 产品二姐
+  - 小智
+  - 北歌
+  - 南音
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_question: 22. 哪些老师参与，产品二姐具体负责什么？
+  source_excerpt: '产品二姐负责破局营主要产品教学与项目指导；小智老师提供技术架构与开发实现指导，参与集中实战；北歌老师提供职业规划及求职相关辅导；南音老师提供AIGC、出海相关视角，并参与学习沟通与辅导跟进。
+
+
+    录播主要由产品二姐讲授，部分开发视角内容由合作架构老师讲解，整体内容由产品二姐设计把关。项目直播由产品二姐主导，架构老师参与实战落地与相关问题解答。客服协助课程权限、合同和常见事务。'
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#QjCzdmYU3oGHVlx4okech5aynfb
+  reviewed_at: '2026-12-11'
+- id: fact-v55-breakthrough-live_session_structure
+  entity_id: entity-course-advanced
+  predicate: live_session_structure
+  value: 1次开营、3次日常直播、2次全天项目陪跑、1次闭营
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_question: 18. 班级多少人，直播怎样安排？
+  source_excerpt: '每班最多10人。直播共7次：1次开营、3次日常直播、2次全天项目陪跑、1次闭营。
+
+
+    常规直播主要在周六。开营约1.5小时，日常直播每次约2小时；两次全天陪跑每次约8小时；闭营约2小时，安排涉及周日晚。项目实战及周末时间安排以当期课表通知为准，特殊情况会调整。'
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#NdFRdSocOon7vZx96aBc1Xs0nzb
+  reviewed_at: '2026-12-11'
+- id: fact-v55-breakthrough-additional_project_costs
+  entity_id: entity-course-advanced
+  predicate: additional_project_costs
+  value: AI编程工具、模型调用、按项目需要的服务器和域名等由学员承担
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_question: 32. 学费之外，还需要承担工具和部署费用吗？
+  source_excerpt: '项目实践中使用的AI编程工具、模型调用，以及按项目需要使用的服务器、域名等费用，需要学员自行承担。具体使用哪些工具与服务，应结合项目方案和个人条件选择。
+
+
+    不同项目的使用量和部署方式不同，费用也会不同，可在确定方案时与老师讨论。'
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#W1Nyd2e64oTbxVxHSPxcd0knnQb
+  reviewed_at: '2026-12-11'
+- id: fact-v55-entry-expected_artifacts
+  entity_id: entity-course-entry
+  predicate: expected_artifacts
+  value: PRD、可运行的MVP、评测材料及求职表达材料
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_question: 22. 完成课程，主要准备形成哪些成果？
+  source_excerpt: '课程围绕以下成果推进：
+
+
+    - 一份完整的AI产品PRD，说明需求、用户场景、功能和方案。
+
+
+    - 一个可以运行、访问、操作和展示的AI产品MVP。
+
+
+    - 项目测试、模型评测或产品效果分析材料。
+
+
+    - 可用于作品集、Demo展示与面试讲述的项目材料。
+
+
+    - 结合个人目标整理的简历与求职表达。
+
+
+    成果需要通过学员持续实践和修改形成，具体完成程度与基础、项目范围及投入有关。'
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#NZkEdC6XjojwFtxFqS7cftA5ndh
+  reviewed_at: '2026-12-11'
+- id: fact-v55-entry-contract_terms
+  entity_id: entity-course-entry
+  predicate: contract_terms
+  value: 课程价格、服务约定及退款规则以正式合同为依据
+  source_ids:
+  - source-entry-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_question: 37. 价格、合同与退款规则怎样确认？
+  source_excerpt: '课程价格、服务约定及退款规则，以正式合同为依据。
+
+
+    报名前可以了解合同中的课程内容、服务权益、有效期和退款条款，并就不清楚的事项与客服或老师沟通。'
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/LvfbwwGKTiKIBCkWVq2cLsGsn5e#AQJXdN925oqtItx21jWcTy6Nnfb
+  reviewed_at: '2026-12-11'
+- id: fact-v55-breakthrough-contract_terms
+  entity_id: entity-course-advanced
+  predicate: contract_terms
+  value: 课程价格、服务约定及退款规则以正式合同为依据
+  source_ids:
+  - source-advanced-qa
+  verification_status: provider_reported
+  source_version: '2026-11-23'
+  source_question: 34. 课程价格、合同与退款规则如何确认？
+  source_excerpt: 课程价格、服务约定及退款规则，以正式合同为依据。报名前应了解合同中的课程与服务内容、有效期及退款条款，并就不清楚的事项与客服、老师沟通。
+  citation_url: https://oavpp7ehzn1.feishu.cn/wiki/Zm79w6BYdiUWzTk4kUJcQEvYnth#HDjDdwhtnoDTerxDOPBcQ3bnnWc
+  reviewed_at: '2026-12-11'

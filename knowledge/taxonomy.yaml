@@ -1,0 +1,131 @@
+- id: industry
+  name: 行业与职业认知
+  description: 行业发展、职业角色、岗位职责与组织协作
+  children:
+  - id: development
+    name: 行业发展
+    description: AI产业演进及行业应用背景
+  - id: roles
+    name: 职业体系
+    description: 职业定位与产品角色差异
+  - id: duties
+    name: 岗位职责
+    description: 从需求到交付、验证的职责
+  - id: organization
+    name: 组织协作
+    description: 跨团队协作与组织责任
+- id: product
+  name: AI产品专业方法
+  description: 需求洞察、产品设计、产品评估与商业价值
+  children:
+  - id: discovery
+    name: 需求洞察
+    description: 用户问题、场景识别与研究
+  - id: design
+    name: 产品设计
+    description: 产品定义、流程、原型及需求规格
+  - id: evaluation
+    name: 产品评估
+    description: 评测标准、实验与反馈
+  - id: value
+    name: 商业价值
+    description: 成本、收益、增长及商业模式
+- id: technology
+  name: AI技术知识
+  description: 模型基础、模型应用、知识检索、智能体与工程机制
+  children:
+  - id: models
+    name: 模型基础
+    description: 大语言模型及基础机制
+  - id: applications
+    name: 模型应用
+    description: 提示词、微调与模型应用
+  - id: retrieval
+    name: 知识技术
+    description: 知识库、RAG、检索及向量
+  - id: agents
+    name: 智能体技术
+    description: 智能体、工具调用及工作流
+  - id: engineering
+    name: 工程机制
+    description: 上下文、Harness与工程运行机制
+- id: architecture
+  name: AI产品架构
+  description: 应用、知识与Agent架构及工程治理
+  children:
+  - id: application
+    name: 应用架构
+    description: AI应用的系统模块及协作
+  - id: knowledge
+    name: 知识架构
+    description: 知识组织、索引、数据与元数据
+  - id: agent
+    name: Agent架构
+    description: Agent编排、状态与工具架构
+  - id: governance
+    name: 工程治理
+    description: 权限、安全、可靠性及工程治理
+- id: scenarios
+  name: 业务场景与应用
+  description: 企业应用、营销增长、服务场景及垂直行业
+  children:
+  - id: enterprise
+    name: 企业应用
+    description: 企业内部流程及知识应用
+  - id: marketing
+    name: 营销增长
+    description: 营销、电商、内容及增长场景
+  - id: service
+    name: 服务场景
+    description: 客服、销售及服务效率
+  - id: vertical
+    name: 垂直行业
+    description: 金融、教育、制造等垂直业务
+- id: practice
+  name: 项目与工程实践
+  description: 产品实现、实践工具、项目案例与工程实践
+  children:
+  - id: implementation
+    name: 产品实现
+    description: 从产品方案到可运行原型
+  - id: tools
+    name: 实践工具
+    description: 开发工具及工作流平台实践
+  - id: cases
+    name: 项目案例
+    description: 项目作品、案例与复盘
+  - id: engineering
+    name: 工程实践
+    description: 测试、部署、迭代和质量管理
+- id: career
+  name: 职业成长与学习
+  description: 入行学习、职业转型、在职进阶与求职发展
+  children:
+  - id: learning
+    name: 入行学习
+    description: 入行准备、基础知识及学习路线
+  - id: transition
+    name: 职业转型
+    description: 跨行业与职业经验迁移
+  - id: advancement
+    name: 在职进阶
+    description: 在职专业能力及复杂项目深化
+  - id: job-search
+    name: 求职发展
+    description: 简历、作品集、面试及求职
+- id: research
+  name: 行业研究与趋势
+  description: 岗位研究、技术研究、产业研究与专题研究
+  children:
+  - id: jobs
+    name: 岗位研究
+    description: 岗位方向、城市与人才需求研究
+  - id: technology
+    name: 技术研究
+    description: 模型、技术和产品演进研究
+  - id: industry
+    name: 产业研究
+    description: 行业市场、业务与产业变化
+  - id: trends
+    name: 专题研究
+    description: 周报、专题及阶段性研究
