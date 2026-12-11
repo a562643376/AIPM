@@ -1,5 +1,7 @@
 name: Deploy AIPM approved release
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,7 +19,7 @@ env:
   AIPM_INDEXNOW_KEY: ${{ vars.AIPM_INDEXNOW_KEY }}
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -60,7 +62,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: build
     steps:
       - name: Deploy
@@ -77,7 +79,7 @@ jobs:
           path: aipm-deployment-record.json
           retention-days: 90
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: deploy
     steps:
       - uses: actions/checkout@v4
@@ -98,7 +100,7 @@ jobs:
           retention-days: 7
   notify:
     if: ${{ vars.AIPM_INDEXNOW_KEY != '' }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: verify
     steps:
       - uses: actions/checkout@v4
