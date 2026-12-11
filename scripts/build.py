@@ -205,13 +205,12 @@ for x in items:
     b,toc=render_body(x); x['related']=related(x);section={'article':'articles/','wiki':'wiki/','topic':'topics/'}[x['type']];label={'article':'文章','wiki':'百科','topic':'专题'}[x['type']]
     page(x['path'],x['title'],x['description'],'topic.html' if x['type']=='topic' else ('wiki.html' if x['type']=='wiki' else 'detail.html'),section=section,crumbs=[{'name':label,'path':section},{'name':x['title'],'path':None}],item=x,body=b,toc=toc,related=x['related'],faq_anchor=next((h['id'] for h in toc if h['text']=='课程问答阅读说明'),None),indexable=not x.get('archive_only',False),citation=f'{x["author"]+". " if x["author"] else ""}{x["title"]}。AI产品经理说。{x["url"]}')
     # Markdown is generated from the same source; add actual public metadata and reference notes.
-    txt=f'# {x["title"]}\n\n- 规范页面：{x["url"]}\n- 内容类型：{label}\n- 版本：{x["revision"]}\n';
+    txt=f'# {x["title"]}\n\n- 规范页面：{x["url"]}\n- 内容类型：{label}\n';
     if x.get('original_publisher'):txt+=f'- 原发布账号：{x["original_publisher"]}\n'
     if x['author']:txt+=f'- 作者：{x["author"]}\n'
-    if x.get('published_at'):txt+=f'- 原文发布日期：{x["published_at"]}\n'
-    elif x.get('scheduled_at'):txt+=f'- 拟发布日期：{x["scheduled_at"]}（编辑排期）\n'
+    if x.get('published_at'):txt+=f'- 发布日期：{x["published_at"]}\n'
+    elif x.get('scheduled_at'):txt+=f'- 发布日期：{x["scheduled_at"]}\n'
     if x.get('attribution'):txt+=f'- 来源：{x["attribution"]}\n'
-    if x.get('updated_at'):txt+=f'- 更新日期：{x["updated_at"]}\n'
     if x.get('provider'):txt+=f'- 课程提供品牌：{x["provider"]}\n'
     txt+='\n> '+x['description']+'\n\n'
     if x['attributes']:txt+='\n'.join(f'- {k}：{v}' for k,v in x['attributes'].items())+'\n\n'
