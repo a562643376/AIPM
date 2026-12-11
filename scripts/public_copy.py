@@ -1,5 +1,6 @@
 """Reader-facing projection. Raw provenance remains in the reviewed source records."""
 import re
+from editorial_v64 import clean_article, is_word
 
 BODY_REPLACEMENTS = {
     'topic-entry-camp': (
@@ -18,6 +19,7 @@ BODY_REPLACEMENTS = {
 FAQ_NOTICE = ('以下按2026年11月23日修改、12月1日采集的课程问答分组整理，保留原问题和主要答复。涉及费用、合同、服务权益和报名安排均为该版本说明，不能替代实际课程合同。', '以下问答参考2026年11月23日课程说明。费用、服务权益及报名安排以最新课程说明和正式合同为准。')
 
 def public_body(content_id, body):
+    if content_id.startswith('article-'): return clean_article(body)
     for a,b in BODY_REPLACEMENTS.get(content_id, ()):
         if a not in body: raise ValueError('Reviewed wording no longer matches: '+content_id)
         body=body.replace(a,b,1)
@@ -30,7 +32,7 @@ def public_body(content_id, body):
 def source_note(item):
     old=item.get('source_note') or ''
     if item['type']=='article':
-        parts=['转载自言e实验室。']
+        parts=['资料来源：言e实验室。' if is_word(item) else '转载自言e实验室。']
         if item.get('original_publisher'): parts.append('原发布账号：'+item['original_publisher']+'。')
         if '实质内容可能主要在原图' in old: parts.append('原文部分信息见配图，请查阅原文；该内容不代表当前招聘信息。')
         elif item.get('archive_only'): parts.append('本文为往期资料，相关信息以原文发布时为准。')

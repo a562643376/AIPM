@@ -7,6 +7,7 @@ from bs4 import BeautifulSoup
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from PIL import Image,ImageDraw,ImageFont
 from public_copy import public_body, source_note, public_reference, public_source, public_handbook, public_description
+from editorial_v64 import editorial_author, is_word, brand_context, brand_markdown, SITE_DESCRIPTION
 R=Path(__file__).resolve().parents[1]
 P=argparse.ArgumentParser();P.add_argument('--base',default='https://a562643376.github.io/AIPM/');P.add_argument('--out',default='dist');P.add_argument('--release',action='store_true');args=P.parse_args();BASE=args.base.rstrip('/')+'/';OUT=R/args.out
 if OUT.resolve() in (R.resolve(),R.parent.resolve()):raise ValueError('unsafe output')
@@ -21,7 +22,7 @@ if args.release:
 load=lambda p:yaml.safe_load(p.read_text(encoding='utf8'))
 DOM=load(R/'knowledge/taxonomy.yaml');ENT=load(R/'knowledge/entities.yaml');SRC=[public_source(x) for x in load(R/'knowledge/sources.yaml')];FACT=load(R/'knowledge/facts.yaml');dmap={x['id']:x for x in DOM};emap={x['id']:x for x in ENT};smap={x['id']:x for x in SRC}; items=[]
 for f in sorted((R/'content').rglob('*.md')):
-    raw=f.read_text(encoding='utf8'); _,front,body=re.split(r'^---\s*$',raw,maxsplit=2,flags=re.M); x=yaml.safe_load(front); x['body']=public_body(x['id'],body.strip());x['description']=public_description(x);
+    raw=f.read_text(encoding='utf8'); _,front,body=re.split(r'^---\s*$',raw,maxsplit=2,flags=re.M); x=editorial_author(yaml.safe_load(front)); x['body']=public_body(x['id'],body.strip());x['description']=public_description(x);
     if x['status'] not in ('candidate','published'):continue
     if args.release and not x.get('published_at') and not (x.get('date_kind')=='approved_pending_site_release' and x.get('scheduled_at')):raise ValueError(f'Unresolved publication date policy: {x["id"]}')
     if args.release and (x['status']!='published' or x.get('publication_review')!='approved' or x.get('canonical_strategy') != ('archive_approved' if x.get('archive_only') else 'self_approved')):raise ValueError(f'Unapproved content: {x["id"]}; review and change status to published first')
@@ -84,7 +85,7 @@ def entnode(e):
     if v.get('wiki_id') or v.get('content_id'):o['url']=byid[v.get('wiki_id') or v.get('content_id')]['url']
     return o
 def page(path,title,desc,template,section='',crumbs=None,item=None,listing=None,indexable=True,**kw):
-    crumbs=crumbs or []; canonical=BASE+path if path!='404.html' else None; key=canonical+'#webpage' if canonical else BASE+'404.html#webpage'; seo_title=(item.get('seo_title') if item else title)+' - AI产品经理说' if path else 'AI产品经理说 AIPM - AI产品经理行业知识库';
+    crumbs=crumbs or []; canonical=BASE+path if path!='404.html' else None; key=canonical+'#webpage' if canonical else BASE+'404.html#webpage'; seo_title=(item.get('seo_title') if item else title)+' - AI产品经理说' if path else 'AI产品经理说 AIPM - AI产品经理专业内容与行业研究';
     schema=[{'@type':'WebSite','@id':siteid,'name':'AI产品经理说','alternateName':'AIPM','url':BASE,'inLanguage':'zh-CN'}, {'@type':'CollectionPage' if listing is not None or template in ('home.html','archive.html') else 'WebPage','@id':key,'name':title,'description':desc,'url':canonical or BASE+'404.html','inLanguage':'zh-CN','isPartOf':{'@id':siteid}}]
     if args.release:
         publisher_id=BASE+'#site-operator'
@@ -108,6 +109,9 @@ def page(path,title,desc,template,section='',crumbs=None,item=None,listing=None,
             obj.update({'@type':'Article','headline':x['title'],'inLanguage':'zh-CN','mainEntityOfPage':{'@id':key},'isPartOf':{'@id':siteid},'keywords':x['keywords']})
             if args.release:obj['publisher']={'@id':BASE+'#site-operator'}
             if x['author'] and x.get('author_kind') in ('Person','Organization'):obj['author']={'@type':x['author_kind'],'name':x['author'],**({'@id':enturi(x['author_entity'])} if x.get('author_entity') else {})}
+            if is_word(x):
+                obj['author']['@id']=BASE+'#editorial-team'
+                schema.append({'@type':'Organization','@id':BASE+'#editorial-team','name':'AI产品经理说','url':BASE+'about/'})
             if x.get('attribution'):obj['creditText']=x['attribution']
             if x.get('published_at'):obj['datePublished']=str(x['published_at'])
             if x.get('updated_at'):obj['dateModified']=str(x['updated_at'])
@@ -150,7 +154,7 @@ def page(path,title,desc,template,section='',crumbs=None,item=None,listing=None,
         return out+'/' if not p or p.endswith('/') else out
     out=OUT/(path+'index.html' if path.endswith('/') or not path else path)
     robots='index, follow, max-image-preview:large' if indexable else 'noindex, follow'
-    ctx=dict(base=BASE,title=title,description=desc,seo_title=seo_title,keywords=item['keywords'] if item else ['AI产品经理','行业知识库',title],robots=robots,canonical=canonical,author=item['author'] if item else '',schema={'@context':'https://schema.org','@graph':schema},item=item,nav=nav,section=section,crumbs=crumbs,rel=rel,listing=listing or [],domains=[],children=[],pages=[],current_path=path,total_items=0,current_page=1,previous_page=None,next_page=None,faq_anchor=None);ctx.update(kw)
+    ctx=dict(base=BASE,title=title,description=desc,seo_title=seo_title,keywords=item['keywords'] if item else ['AI产品经理','行业知识库',title],robots=robots,canonical=canonical,author=item['author'] if item else '',schema={'@context':'https://schema.org','@graph':schema},item=item,nav=nav,section=section,crumbs=crumbs,rel=rel,listing=listing or [],domains=[],children=[],pages=[],current_path=path,total_items=0,current_page=1,previous_page=None,next_page=None,faq_anchor=None);ctx.update(kw);ctx['brand']=brand_context()
     ctx['verification']={name:os.environ[key] for name,key in [('google-site-verification','AIPM_GOOGLE_VERIFICATION'),('baidu-site-verification','AIPM_BAIDU_VERIFICATION'),('msvalidate.01','AIPM_BING_VERIFICATION')] if args.release and os.environ.get(key)}
     ctx['share_path']='assets/share.png';ctx['share_alt']='AIPM AI产品经理说品牌标识'
     if item and item['images']:
@@ -221,12 +225,13 @@ for x in items:
     if x['attributes']:txt+='\n'.join(f'- {k}：{v}' for k,v in x['attributes'].items())+'\n\n'
     txt+=x['body']+'\n\n## 内容来源与说明\n\n'+x['source_note']+'\n'
     for s in x['references']:txt+='\n- '+(f'[{s["title"]}]({s["url"]})' if s.get('url') else s['title'])+(' — '+s['note'] if s.get('note') else '')
+    if x['type']=='article':txt+=brand_markdown()
     write(OUT/x['path']/'index.md',txt+'\n')
     full={k:x[k] for k in ['id','type','title','description','category','subcategory','keywords','author','published_at','updated_at','revision','source_note','url','markdown_url','attributes','references']};full.update({'language':'zh-CN','body_markdown':x['body'],'body_sha256':hashlib.sha256(x['body'].encode()).hexdigest(),'entities':x['entity_refs'],'related_content':[c['id'] for c in x['related']],'status':'published' if args.release else 'candidate'}); 
     if x.get('provider'):full['provider']=x['provider']
     full.update({'scheduled_at':x.get('scheduled_at'),'date_kind':x.get('date_kind'),'source_published_at':x.get('source_published_at'),'attribution':x.get('attribution'),'author_kind':x.get('author_kind'),'author_entity':x.get('author_entity'),'seo_title':x.get('seo_title'),'canonical_strategy':x.get('canonical_strategy'),'original_publisher':x.get('original_publisher'),'source_ids':x.get('source_ids',[]),'about_entities':x.get('about_entities',[]),'mention_entities':x.get('mention_entities',[]),'index_policy':'archive_noindex' if x.get('archive_only') else 'self_canonical','publication_review':x.get('publication_review','pending'),'body_html_sha256':hashlib.sha256(b.encode()).hexdigest()})
     dump('data/content/'+x['id']+'.json',full)
-page('', 'AI产品经理说','AI产品经理说聚焦AI产品经理的工作与职业发展，涵盖行业动态、产品设计、AI技术和项目经验。','home.html',domains=DOM,counts=Counter(x['type'] for x in items),wiki=wiki,articles=articles,topics=topics)
+page('', 'AI产品经理说',SITE_DESCRIPTION,'home.html',domains=DOM,counts=Counter(x['type'] for x in items),wiki=wiki,articles=articles,topics=topics)
 for path,title,desc,listing in [('wiki/','百科','产品经理相关职业、品牌与专业概念介绍。',wiki),('articles/','文章','AI产品经理文章：行业动态、产品方法、技术解析、项目实践与职业发展。',articles),('topics/','课程与专题','AI产品经理课程介绍、学习指南与实践专题。',topics)]:
     chunks=[listing[i:i+12] for i in range(0,len(listing),12)] or [[]]
     pages=[{'label':str(j+1),'path':path if j==0 else path+'page/'+str(j+1)+'/','current':False} for j in range(len(chunks))]
@@ -257,14 +262,14 @@ for i in INTENTS:
     intent_body+='\n\n## '+i['question']+'\n\n'+'\n'.join('- ['+byid[c]['title']+']('+BASE+byid[c]['path']+')' for c in i['content_ids'])
 page('knowledge/guide/','学习指南','入行、技术学习、项目实战、职业转型与求职等常见问题。','page.html',crumbs=[{'name':'主题分类','path':'knowledge/'},{'name':'学习指南','path':None}],body=md(intent_body))
 write(OUT/'knowledge/guide/index.md','# 学习指南\n\n'+intent_body+'\n')
-page('about/','关于AI产品经理说','了解AI产品经理说的内容方向、运营方及文章来源。','page.html',section='about/',crumbs=[{'name':'关于','path':None}],body=md('AI产品经理说（AIPM）是面向产品经理及AI从业者的专业内容网站，关注AI产品如何设计、实现和应用，也关注从业者如何学习与成长。\n\n## 运营与文章来源\n\n'+('网站运营主体：'+operator+'。' if args.release else '网站运营主体尚待正式确认。')+'文章经授权转载自言e实验室，相关署名及原文信息见各篇说明。课程介绍根据提供方资料整理，本站不直接提供课程。'+('' if args.release else '公开转载授权及网站运营主体仍须确认。')))
-page('editorial/','内容与版权','了解本站的文章来源、引用方式、内容更新和版权说明。','page.html',crumbs=[{'name':'内容与版权','path':None}],body=md('## 文章来源\n\n本站文章经授权转载自言e实验室。原有版权归相关权利人所有，具体来源见各篇文章。\n\n## 内容引用\n\n引用时请注明文章标题、作者及原文链接。转载或其他使用请遵守相关版权规定。\n\n## 信息时效\n\n往期文章中的活动、招聘、课程、价格及个人经历仅反映原文发布时的情况。课程信息以提供方最新说明及正式约定为准。\n\n## 版权与隐私\n\n本站尊重知识产权及个人隐私；如对内容或版权有疑问，请通过原发布方或本站运营方反馈。'))
+page('about/','关于AI产品经理说','了解AI产品经理说的内容方向、运营方及文章来源。','page.html',section='about/',crumbs=[{'name':'关于','path':None}],body=md('AI产品经理说（AIPM）是聚焦AI产品经理的专业内容与行业研究平台，围绕岗位发展、产品方法、AI技术、系统架构与项目实践，持续整理和发布有出处、可查阅的专业内容。\n\n## 内容方向与编辑原则\n\n以行业观察、方法解析和项目案例为主要内容，重视事实出处、研究时点及实践适用条件。区分行业研究、从业者经验与品牌课程介绍，为读者提供可追溯的学习与工作参考。\n\n## 运营与文章来源\n\n'+('网站运营主体：'+operator+'。' if args.release else '网站运营主体尚待正式确认。')+'文章包括AI产品经理说署名内容及经授权转载自言e实验室的历史文章，具体署名与来源见各篇说明。课程介绍来自相关提供方，本站不直接提供课程。'+('' if args.release else '公开转载授权及网站运营主体仍须确认。')))
+page('editorial/','内容与版权','了解本站的文章来源、引用方式、内容更新和版权说明。','page.html',crumbs=[{'name':'内容与版权','path':None}],body=md('## 文章来源\n\n本站发布AI产品经理说署名内容及经授权转载的文章，保留相应资料来源与原文出处。相关版权归权利人所有。\n\n## 内容引用\n\n引用时请注明文章标题、作者及原文链接。转载或其他使用请遵守相关版权规定。\n\n## 信息时效\n\n往期文章中的活动、招聘、课程、价格及个人经历仅反映原文发布时的情况。课程信息以提供方最新说明及正式约定为准。\n\n## 版权与隐私\n\n本站尊重知识产权及个人隐私；如对内容或版权有疑问，请通过原发布方或本站运营方反馈。'))
 page('sitemap/','网站地图','浏览本站全部分类、百科、文章及专题。','page.html',crumbs=[{'name':'网站地图','path':None}],body=md('## 主题分类\n\n'+'\n'.join(f'- [{display_label(d["name"])}](../knowledge/{d["id"]}/)' for d in DOM)+'\n\n## 全部内容\n\n'+'\n'.join(f'- [{x["title"]}](../{x["path"]})' for x in items)))
 page('404.html','页面未找到','这个页面不存在或已移动，你可以返回首页继续浏览。','page.html',indexable=False,body=md(f'[返回首页]({BASE}) · [百科]({BASE}wiki/) · [文章]({BASE}articles/) · [专题]({BASE}topics/)'))
 # Public index and knowledge relations from published/candidate content only.
 idx=lambda x:{k:x[k] for k in ['id','type','title','description','category','subcategory','url','markdown_url','keywords','revision']} | {'index_policy':'archive_noindex' if x.get('archive_only') else 'self_canonical','status':'published' if args.release else 'candidate'}
 for name,ls in [('wiki',wiki),('articles',articles),('topics',topics)]:dump('data/'+name+'.json',[idx(x) for x in ls])
-dump('data/site.json',{'name':'AI产品经理说','alternate_name':'AIPM','url':BASE,'language':'zh-CN','operator':operator if args.release else None,'mode':'release' if args.release else 'candidate','counts':dict(Counter(x['type'] for x in items)),'site_deployment_timestamp':None,'date_policy':'历史原文日期与编辑排期独立，实际部署完成时间另行记录。','note':'课程介绍与课程提供品牌区分。' if args.release else '运营主体待确认；课程介绍与课程提供品牌区分。'})
+dump('data/site.json',{'name':'AI产品经理说','alternate_name':'AIPM','description':SITE_DESCRIPTION,'url':BASE,'language':'zh-CN','operator':operator if args.release else None,'mode':'release' if args.release else 'candidate','counts':dict(Counter(x['type'] for x in items)),'site_deployment_timestamp':None,'date_policy':'历史原文日期与编辑排期独立，实际部署完成时间另行记录。','note':'课程介绍与课程提供品牌区分。' if args.release else '运营主体待确认；课程介绍与课程提供品牌区分。'})
 dump('data/taxonomy.json',DOM);dump('data/entities.json',[{**e,'url':byid[e.get('wiki_id') or e.get('content_id')]['url'] if e.get('wiki_id') or e.get('content_id') else None,'@id':enturi(e['id'])} for e in ENT]);dump('data/facts.json',FACT);dump('data/sources.json',SRC)
 relations=[]
 for x in items:
@@ -298,7 +303,7 @@ ET.ElementTree(root).write(OUT/'sitemap.xml',encoding='utf-8',xml_declaration=Tr
 write(OUT/'robots.txt','User-agent: *\nAllow: /\n\nSitemap: '+BASE+'sitemap.xml\n')
 # RSS without fake publication dates.
 rss=ET.Element('rss',version='2.0');ch=ET.SubElement(rss,'channel')
-for k,v in [('title','AI产品经理说'),('link',BASE),('description','AI产品经理专业知识与行业文章')]:ET.SubElement(ch,k).text=v
+for k,v in [('title','AI产品经理说'),('link',BASE),('description','AI产品经理行业研究、产品方法、技术解析与项目实践')]:ET.SubElement(ch,k).text=v
 from email.utils import format_datetime
 from datetime import datetime, timezone, timedelta
 for a in articles:

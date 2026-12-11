@@ -43,14 +43,14 @@ for p in sorted(D.rglob('*.html')):
    for v in o.get(k,[]):ref(v)
   if 'author' in o:
    a=o['author'];ref(a,{'Organization','Person'});
-   if a.get('name')!='言e实验室' or a.get('@type')!='Organization':err('author attribution mismatch')
+   if a.get('name') not in ('言e实验室','AI产品经理说') or a.get('@type')!='Organization':err('author attribution mismatch')
   if t in ('ItemList','BreadcrumbList'):
    for i,v in enumerate(o.get('itemListElement',[]),1):
     if v.get('@type')!='ListItem' or v.get('position')!=i:err('list order/type mismatch')
     if 'item' in v and not absolute(v['item']):err('invalid breadcrumb URL')
     node(v)
   if t=='Article':
-   if not o.get('headline') or not o.get('author') or not o.get('mainEntityOfPage') or o.get('creditText')!='转载自言e实验室':err('article required local fields missing')
+   if not o.get('headline') or not o.get('author') or not o.get('mainEntityOfPage') or o.get('creditText')!=('资料来源：言e实验室' if o.get('author',{}).get('name')=='AI产品经理说' else '转载自言e实验室'):err('article required local fields missing')
    for k in ('citation','isBasedOn'):
     if k in o and not all(absolute(v) for v in (o[k] if isinstance(o[k],list) else [o[k]])):err('invalid provenance URL')
    for v in o.get('image',[]):node(v)
@@ -62,7 +62,7 @@ for p in sorted(D.rglob('*.html')):
  # Same visible attribution and publication date across formats, no fake scheduled datePublished.
  if s.select_one('.prose') and any(o.get('@type')=='Article' for o in g):
   o=next(o for o in g if o.get('@type')=='Article');meta=s.select_one('.meta').get_text(' ',strip=True)
-  if '作者：言e实验室' not in meta or '转载自言e实验室' not in s.select_one('.source').get_text():err('visible attribution absent')
+  if '作者：'+o['author']['name'] not in meta or o['creditText'] not in s.select_one('.source').get_text():err('visible attribution absent')
   if 'datePublished'in o and o['datePublished'] not in meta:err('date not visible')
   if '拟发布日期' in meta and 'datePublished'in o:err('editorial schedule emitted as actual date')
 report={'checks':dict(counts),'types':dict(types),'error_count':len(errors),'errors':errors,'limits':['Local profile covering emitted types and properties; checks references, value ranges, dates, identity consistency, visible attribution.','Not the official Schema.org validator or Google Rich Results Test; live crawling eligibility not tested.'],'reference_docs':['https://schema.org/Article','https://schema.org/Course','https://schema.org/DefinedTerm','https://schema.org/DefinedTermSet','https://developers.google.com/search/docs/appearance/structured-data/article']}

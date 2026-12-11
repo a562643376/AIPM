@@ -1,0 +1,35 @@
+{
+  "page_count": 79,
+  "scope": "V6.4 approved author and brand presentation; two redundant credit lines removed. All original sources, URL and media inventories preserved.",
+  "candidate_sha256": "175be090d73405c7a5c13e3dcdde5724fc9e226509ffa2fd4b00ab983c7fca35",
+  "content_overrides": {
+    "articles/wx-2247491139-1/index.html": {
+      "schema": "deaa0c49bba2a2bc6dad54dc3644789cb42da75b3b6e9c78b66fd79c5985206d",
+      "tdk": "be8d27a10ccce83911185f2d492bbe32bc17a6a98c6f183b0b7742a74903f179"
+    },
+    "articles/wx-2247491256-1/index.html": {
+      "schema": "89163c67e556d81ee287b7410e30613c7a51a108302f2b08344479ce20f854c2",
+      "tdk": "fb421da9a6b34e84cc9b750cb68e7d6dea4ea6ba22617921130272e5d5b702c9"
+    },
+    "topics/advanced-camp/index.html": {
+      "prose_text": "019655d3da9516f0a376c615f82167a228e6a02de3eab6c427b7faabe7d62f67"
+    },
+    "topics/entry-camp/index.html": {
+      "prose_text": "ed70ee6da4d7403dfebe9678de45f8a5370adde96b36650ede87361ffcddcea1"
+    },
+    "topics/vibe-coding/index.html": {
+      "prose_text": "3bd0518f1efce4b77e62d07368bb074092c35102f09c0a9840c18f63c55e2549"
+    },
+    "wiki/yane-lab/index.html": {
+      "prose_text": "cb5d37075da019c8623608cad6a5fee22ed1dd824a5a531bb7d7507a4e684f3e"
+    },
+    "articles/ai-pm-career-transition/index.html": {
+      "prose_text": "74ecd4c8bcf1eb68d6b7b2cf3723cc0699a34ba500f4dac85f1369810b9ba5d8"
+    },
+    "articles/industry-experience-product-innovation/index.html": {
+      "prose_text": "6bfe8f59dd462f39d0befab6726ebe0166f42f25f9a98a4103b402b81940ac89"
+    }
+  },
+  "release_sha256": "36ae32af1f67715642688851d554bf994a16590cd036d6edbe7fbb86ecbe37eb",
+  "word_schema_sha256": "d79c38e1e072ef3c9dc23f15cf889f822ffbf50dec7720fb08d2d0293619e924"
+}
