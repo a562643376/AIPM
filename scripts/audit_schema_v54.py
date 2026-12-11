@@ -50,7 +50,7 @@ for p in sorted(D.rglob('*.html')):
     if 'item' in v and not absolute(v['item']):err('invalid breadcrumb URL')
     node(v)
   if t=='Article':
-   if not o.get('headline') or not o.get('author') or not o.get('mainEntityOfPage') or o.get('creditText')!=('资料来源：言e实验室' if o.get('author',{}).get('name')=='AI产品经理说' else '转载自言e实验室'):err('article required local fields missing')
+   if not o.get('headline') or not o.get('author') or not o.get('mainEntityOfPage') or o.get('creditText')!=('AI产品经理说' if o.get('author',{}).get('name')=='AI产品经理说' else '转载自言e实验室'):err('article required local fields missing')
    for k in ('citation','isBasedOn'):
     if k in o and not all(absolute(v) for v in (o[k] if isinstance(o[k],list) else [o[k]])):err('invalid provenance URL')
    for v in o.get('image',[]):node(v)

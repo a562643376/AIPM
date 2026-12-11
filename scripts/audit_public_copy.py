@@ -32,7 +32,7 @@ for p in (D/'data/content').glob('*.json'):
   expected=clean_article(raw[x['id']]);removed_credits+=int(expected!=raw[x['id']])
   if expected!=x['body_markdown']:errors.append({'location':x['id'],'term':'unexpected article body change'})
   word=is_word(raw_meta[x['id']]);word_count+=int(word)
-  if x['author']!=('AI产品经理说' if word else '言e实验室') or x['attribution']!=('资料来源：言e实验室' if word else '转载自言e实验室'):errors.append({'location':x['id'],'term':'wrong author/source'})
+  if x['author']!=('AI产品经理说' if word else '言e实验室') or x['attribution']!=('AI产品经理说' if word else '转载自言e实验室'):errors.append({'location':x['id'],'term':'wrong author/source'})
   base=json.loads((D/'data/build.json').read_text())['base_url'];path=D/(x['url'][len(base):]+'index.html');s=BeautifulSoup(path.read_text(),'html.parser');modules=s.select('.brand-profile');brand_count+=len(modules)
   if len(modules)!=1 or any(t not in modules[0].get_text(' ',strip=True) for t in [BRAND_INTRO,BRAND_HISTORY,BRAND_NOTE]+[v for row in BRAND_STATS+BRAND_SERVICES for v in row]):errors.append({'location':x['id'],'term':'brand profile incomplete'})
   if BRAND_INTRO not in (path.parent/'index.md').read_text():errors.append({'location':x['id'],'term':'brand profile missing in Markdown'})

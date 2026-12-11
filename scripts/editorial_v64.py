@@ -15,7 +15,7 @@ def is_word(item):
     return item.get('type')=='article' and str(item.get('source_file','')).lower().endswith(('.docx','.doc'))
 def editorial_author(item):
     if is_word(item):
-        item.update(author='AI产品经理说',author_kind='Organization',author_entity=None,attribution='资料来源：言e实验室')
+        item.update(author='AI产品经理说',author_kind='Organization',author_entity=None,attribution='AI产品经理说')
     return item
 
 def brand_context():
