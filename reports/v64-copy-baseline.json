@@ -1,7 +1,7 @@
 {
   "page_count": 79,
   "scope": "V6.4 approved author and brand presentation; two redundant credit lines removed. All original sources, URL and media inventories preserved.",
-  "candidate_sha256": "75065cc77393391eb80ec4653e18206b2d21709d615df86aa2a5f215a91a3133",
+  "candidate_sha256": "71dc2ce7648aaaf1b1164021bc246212952065e8d956d13f2dfd87752f92aed3",
   "content_overrides": {
     "articles/wx-2247491139-1/index.html": {
       "schema": "deaa0c49bba2a2bc6dad54dc3644789cb42da75b3b6e9c78b66fd79c5985206d",
@@ -12,13 +12,16 @@
       "tdk": "fb421da9a6b34e84cc9b750cb68e7d6dea4ea6ba22617921130272e5d5b702c9"
     },
     "topics/advanced-camp/index.html": {
-      "prose_text": "019655d3da9516f0a376c615f82167a228e6a02de3eab6c427b7faabe7d62f67"
+      "prose_text": "019655d3da9516f0a376c615f82167a228e6a02de3eab6c427b7faabe7d62f67",
+      "schema": "0d7d2fd239216d20312658d5306b490140041e389d3f8b28d6e07845780ea5f1"
     },
     "topics/entry-camp/index.html": {
-      "prose_text": "ed70ee6da4d7403dfebe9678de45f8a5370adde96b36650ede87361ffcddcea1"
+      "prose_text": "ed70ee6da4d7403dfebe9678de45f8a5370adde96b36650ede87361ffcddcea1",
+      "schema": "da4f1cba63da6c0d962ed466515622ff31e2e7abe936d59f2d844369c8c174c0"
     },
     "topics/vibe-coding/index.html": {
-      "prose_text": "3bd0518f1efce4b77e62d07368bb074092c35102f09c0a9840c18f63c55e2549"
+      "prose_text": "3bd0518f1efce4b77e62d07368bb074092c35102f09c0a9840c18f63c55e2549",
+      "schema": "09a8462b9b4d740bf912443c8cdf81185f606a54a2e2a5fc4ac229c21021737c"
     },
     "wiki/yane-lab/index.html": {
       "prose_text": "3014702edc4e3815ee9e9a24d2863af7512c1d53c3220daa78ac282be56ca613",
@@ -61,16 +64,97 @@
         ]
       ],
       "media_count": 0,
-      "table_count": 2
+      "table_count": 2,
+      "schema": "4f8d823afcbef8251315a29277617d074913fb2b1804d1d8f1e354c24377c022"
     },
     "articles/ai-pm-career-transition/index.html": {
-      "prose_text": "74ecd4c8bcf1eb68d6b7b2cf3723cc0699a34ba500f4dac85f1369810b9ba5d8"
+      "prose_text": "74ecd4c8bcf1eb68d6b7b2cf3723cc0699a34ba500f4dac85f1369810b9ba5d8",
+      "schema": "edc183dd487b7f1eec3daa9a104a2d7c284d3b0d16731b4dc64f99e2a6f57ea0"
     },
     "articles/industry-experience-product-innovation/index.html": {
-      "prose_text": "6bfe8f59dd462f39d0befab6726ebe0166f42f25f9a98a4103b402b81940ac89"
+      "prose_text": "6bfe8f59dd462f39d0befab6726ebe0166f42f25f9a98a4103b402b81940ac89",
+      "schema": "10410beb3e35e6a4b147ebab28ef8fb8fc6522b52fcefd34945ad74e43e67622"
+    },
+    "articles/ai-pm-career-advantage/index.html": {
+      "schema": "342ab36fe9942b2ceb998b8699b0ae7d097d4c2dc65663b29a736980b19ae946"
+    },
+    "articles/ai-pm-career-outlook-2027/index.html": {
+      "schema": "8671dd71ec7243cf2a65eb7e27da2a831cc4f2aa5ce43f42c8b3d9e53ddf9c17"
+    },
+    "articles/ai-pm-core-competencies/index.html": {
+      "schema": "becd4298fbcffd8aba81954774a6db809b33cf3ef1fcf24b5ab2c7ff60cee72c"
+    },
+    "articles/ai-pm-demand-and-skills/index.html": {
+      "schema": "950eb844dc8303465c273f590c12f6fcf1fa77aaad9c1536f507959e38515b6b"
+    },
+    "articles/ai-pm-no-experience-transition/index.html": {
+      "schema": "55d23e1f82ed5f1502340018734b66c44eba4665c71391264b1a01ff0bea9a4a"
+    },
+    "articles/ai-pm-project-practice/index.html": {
+      "schema": "1f73fa39b868d56bc808f0862ef69d1eb959d836b928dbcefc8a115ede8f143f"
+    },
+    "articles/ai-pm-technical-skills/index.html": {
+      "schema": "5a09dff723641551a818db874a58d8dfa572a62f5773910a44a25e463b6b8074"
+    },
+    "articles/ai-pm-vs-traditional-pm/index.html": {
+      "schema": "004a080e4e0123f00536c92e6f12756f72b15973b0eebcd0277801c7599b113e"
+    },
+    "articles/ai-pm-zero-experience-learning/index.html": {
+      "schema": "550978dc356b198cf2c52eed3e1fb008fb5be6074fe47b826705c009be993bd9"
+    },
+    "articles/ai-product-practice-professional-growth/index.html": {
+      "schema": "a901cbbad739f9fb25a198eeb8a0fdc67d53da27408b58126d6f8b9bcf943fe7"
+    },
+    "articles/ai-product-user-value/index.html": {
+      "schema": "79eb88e5c0def99084a0c650e07ee5d5b3eff51864cae548b0132dcc1167307c"
+    },
+    "articles/career-bottleneck-ai-era/index.html": {
+      "schema": "0cd7472231b16ffce30beeede62220a30f32888c2a7b5e47209d952074034ae3"
+    },
+    "articles/career-transition-blockers/index.html": {
+      "schema": "fa69882df8f7d5359dec7397d017dec6c7720d4d523b1576898a030c1d62ea98"
+    },
+    "articles/choose-ai-pm-training/index.html": {
+      "schema": "8e020018ce2fb29ca93e77d91c897acc05928cdbb26aa51fe8e119f590aa9b11"
+    },
+    "articles/independent-ai-product-development/index.html": {
+      "schema": "c34c4b22d9f281326fb69d293c26ec450a80e1863dbbfbdb0c46520f39731f49"
+    },
+    "articles/pm-professional-growth-ai-era/index.html": {
+      "schema": "23b8b23e0af49a9d89d4c81459fefbdc8ece1db03893afaf29094e7bded9f006"
+    },
+    "articles/pm-professional-value-ai-era/index.html": {
+      "schema": "9fca56a50dccc4cfb8182569a05cc58bfa439c819e04a521b783b425c4861393"
+    },
+    "articles/technical-understanding-decision/index.html": {
+      "schema": "aa034e1a5a9c8f7e9295d4c9c9275d3d85428b330894630b88699607ff22ab9e"
+    },
+    "articles/workflow-agent-product-design/index.html": {
+      "schema": "074f781b37e34b9658727c11c6387e4c23e7147127e5bd1dbd7f5bd7c2feacba"
+    },
+    "articles/wx-2247491615-1/index.html": {
+      "schema": "7a1da5d92b6dd3859ac1b4cd457e059524f13f50c97ddfdc1ed86a5a23c0214f"
+    },
+    "articles/wx-2247491617-2/index.html": {
+      "schema": "3d38c4aaf34ecc657ca5f943592034086d831cc5a1eaf373c6782a0c6aef91ca"
+    },
+    "articles/wx-2247491655-1/index.html": {
+      "schema": "a01d157abe9264cc6cf2fc8e88a8d30a5be2cafa2b7a8d0582600e966f4d1538"
+    },
+    "articles/wx-2247491757-1/index.html": {
+      "schema": "bf760204d03e6d32080200fda608d3d43e85789314c4662e2fb67928811544d9"
+    },
+    "articles/wx-2247491782-1/index.html": {
+      "schema": "92b90d0ce77d4c19bd01014d0ec3ec2390652bacda5c10b449f181460ad4e9c0"
+    },
+    "articles/wx-2247492036-1/index.html": {
+      "schema": "feb1451518724acb012e2a85018ba71d158e9e8143d1d0ae05913e4883a0679d"
+    },
+    "articles/wx-2247492337-1/index.html": {
+      "schema": "3bfd3e0159ca7dd4b77b962e54bb5fb0be5ac35c0df33c89385f2d4b503653a4"
     }
   },
-  "release_sha256": "75ef52674a0dc683b2f504cdd03c6973afdc029249b9ea008599785323a66efb",
-  "word_schema_sha256": "2ab09384dae3c2865a6a56ad0a72369035878b3bfc94e8d2977be54d3c266a73",
+  "release_sha256": "a74a322f9a43e9bcddf686fc241af740a22fb1338d3b3b8c61081a5943cbdf40",
+  "word_schema_sha256": "842913433916121b0994e5f4a77a99ef04911d4fc97861fe75b7d85dcac58301",
   "editorial_article_count": 30
 }

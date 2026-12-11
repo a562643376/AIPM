@@ -194,3 +194,10 @@
   - source-advanced-qa
   basis: editorial_mapping_of_source
   revision: 1
+- from: entity-operator-yanyi
+  type: brand
+  to: entity-yane-lab
+  source_ids:
+  - source-profile
+  basis: brand_operator_relationship_in_published_profile
+  revision: 1

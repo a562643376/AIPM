@@ -1,7 +1,7 @@
 """Read-only public release acceptance, run after deploying the exact dist folder.
 Never submits URLs or sends credentials. Candidate builds are rejected.
 """
-import argparse,concurrent.futures,hashlib,json,urllib.request,urllib.error,urllib.robotparser
+import argparse,concurrent.futures,hashlib,json,time,urllib.request,urllib.error,urllib.robotparser
 from pathlib import Path
 from urllib.parse import urlsplit,urljoin
 from bs4 import BeautifulSoup
@@ -10,10 +10,17 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
  def redirect_request(self,*args,**kwargs):return None
 OP=urllib.request.build_opener(NoRedirect())
 def get(u):
- try:
-  with OP.open(urllib.request.Request(u,headers={'User-Agent':'AIPM-Release-Audit/1.0','Accept-Encoding':'identity'}),timeout=12) as r:return r.status,r.read(12_000_001),dict(r.headers),None
- except urllib.error.HTTPError as e:return e.code,b'',dict(e.headers),None
- except Exception as e:return None,b'',{},type(e).__name__
+ for attempt in range(3):
+  try:
+   with OP.open(urllib.request.Request(u,headers={'User-Agent':'AIPM-Release-Audit/1.0','Accept-Encoding':'identity'}),timeout=12) as r:return r.status,r.read(12_000_001),dict(r.headers),None
+  except urllib.error.HTTPError as e:
+   result=(e.code,b'',dict(e.headers),None)
+   if e.code not in (408,429,500,502,503,504) or attempt==2:return result
+  except Exception as e:
+   result=(None,b'',{},type(e).__name__)
+   if attempt==2:return result
+  time.sleep(1+attempt)
+ return result
 def main():
  a=argparse.ArgumentParser();a.add_argument('--all',action='store_true');args=a.parse_args();m=json.loads((D/'data/index-manifest.json').read_text());base=m['base_url'];P.mkdir(exist_ok=True)
  if m['mode']!='release':raise SystemExit('Candidate build: live release check not run.')

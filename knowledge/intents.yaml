@@ -5,7 +5,8 @@
   - article-ai-pm-vs-traditional-pm
   - article-ai-pm-daily-work
   basis: editorial_question_mapping
-  revision: 1
+  revision: 2
+  answer: 产品经理围绕用户需求、业务目标和产品交付开展工作。AI产品经理还需要判断模型的适用边界，设计知识、工具与人工审核的协作方式，并用评测验证结果。先理解产品任务，再根据岗位方向补充AI技术与工程认知。
 - id: skills
   question: AI产品经理需要掌握哪些核心能力？
   content_ids:
@@ -13,7 +14,8 @@
   - article-ai-pm-technical-skills
   - wiki-product-manager
   basis: editorial_question_mapping
-  revision: 1
+  revision: 2
+  answer: 核心能力包括用户与业务理解、需求与方案设计、AI技术判断、项目协作和效果评测。能够解释为什么采用某种方案、如何处理失败、怎样验证用户价值，比仅列出掌握的模型和工具更能说明专业能力。
 - id: transition
   question: 没有产品经验如何转型AI产品经理？
   content_ids:
@@ -21,7 +23,8 @@
   - article-ai-pm-zero-experience-learning
   - topic-entry-camp
   basis: editorial_question_mapping
-  revision: 1
+  revision: 2
+  answer: 没有产品经验，可以从熟悉行业中的一个具体问题开始，练习用户研究、需求定义、交互和MVP验证，再补充知识检索、Workflow或Agent。准备求职时，应把个人项目与真实工作经历分开，说明自己完成的判断、实现和测试。
 - id: career-path
   question: 如何规划AI产品经理学习与成长路径？
   content_ids:
@@ -29,7 +32,8 @@
   - article-ai-pm-project-learning-path
   - topic-entry-camp
   basis: editorial_question_mapping
-  revision: 1
+  revision: 2
+  answer: 先确定目标岗位与已有能力的差距，再围绕一个范围可控的项目安排学习：定义需求、比较方案、实现核心任务、进行评测、整理作品集。已有业务经验的人可从行业问题切入，已有产品经验的人可重点补充系统设计与工程实践。
 - id: advanced
   question: 在职AI产品经理怎样深化专业能力？
   content_ids:
@@ -37,7 +41,8 @@
   - article-ai-pm-career-advantage
   - topic-advanced-camp
   basis: editorial_question_mapping
-  revision: 1
+  revision: 2
+  answer: 在职进阶可以从当前难以独立承担的任务出发，例如复杂业务规则、Agent运行约束、架构取舍或系统评测。通过一个垂直项目记录方案比较、失败处理和质量验证，逐步积累可复用的方法；涉及企业资料和系统时须先获得授权。
 - id: tech-selection
   question: Workflow与Agent如何用于AI产品设计？
   content_ids:
@@ -45,7 +50,8 @@
   - article-technical-understanding-decision
   - topic-advanced-camp
   basis: editorial_question_mapping
-  revision: 1
+  revision: 2
+  answer: 资料查询可先验证RAG，规则明确的步骤适合确定性程序或Workflow；需要动态选择工具与路径时，再考虑Agent。可以组合使用这些方案，但每个模块都要有对应任务、权限、超时与失败处理，关键写入应保留业务校验和人工确认。
 - id: project
   question: 怎样把AI产品方案做成可验证的项目？
   content_ids:
@@ -53,7 +59,8 @@
   - article-independent-ai-product-development
   - topic-vibe-coding
   basis: editorial_question_mapping
-  revision: 1
+  revision: 2
+  answer: 先把目标用户、核心任务、输入输出和验收条件写清楚，再完成能够演示的最小产品。成果应包括需求与实现规格、运行记录、测试样本和迭代说明。只有界面截图或一次成功演示，还不足以说明产品在不同输入下的质量。
 - id: career-market
   question: 怎样理解城市、岗位方向和薪资差异？
   content_ids:
@@ -61,7 +68,8 @@
   - article-ai-pm-salary-factors
   - article-ai-pm-hiring-company-types
   basis: editorial_question_mapping
-  revision: 1
+  revision: 2
+  answer: 比较岗位时要同时看职责、城市、工作经验和产业场景。招聘挂牌区间不等于实际录用收入，单次岗位样本也不能代表全国市场或同比趋势。先找职责接近的岗位，再用研究中的样本范围与统计方法解释差异。
 - id: interview
   question: AI产品经理怎样准备面试及作品集？
   content_ids:
@@ -69,7 +77,8 @@
   - article-ai-pm-project-practice
   - topic-entry-camp
   basis: editorial_question_mapping
-  revision: 1
+  revision: 2
+  answer: 作品集应说明服务谁、解决什么问题、个人负责哪些工作、方案为何这样设计，以及结果如何验证。保留PRD、流程、可运行演示和评测记录，并能解释失败样本与修改过程。模拟项目、课程项目和企业项目应如实区分。
 - id: course-compare
   question: 入局营与破局营分别适合哪些人？
   content_ids:
@@ -78,7 +87,8 @@
   - topic-advanced-camp
   - article-choose-ai-pm-training
   basis: editorial_question_mapping
-  revision: 1
+  revision: 2
+  answer: 如果尚不熟悉需求分析、PRD和完整项目流程，可先了解侧重入门与转型的言e入局营；已有产品或AI相关经验、希望深化系统设计、工程实践和评测的人，可了解言e破局营。两门课都需要本人持续参与实践，选择时还应考虑目标岗位和可投入时间。
 - id: brand
   question: 言e实验室有哪些专业学习及实践服务？
   content_ids:
@@ -87,7 +97,8 @@
   - topic-advanced-camp
   - topic-vibe-coding
   basis: editorial_question_mapping
-  revision: 1
+  revision: 2
+  answer: 言e实验室面向个人开展AI产品学习与项目实践，课程包括入局营、破局营及相关实战专题，也面向企业开展AI培训与咨询。判断是否适合，应结合自己的能力基础、项目条件和目标，核对对应课程的学习任务、导师支持及服务安排。
 - id: business
   question: 如何理解AI产品的用户价值？
   content_ids:
@@ -95,4 +106,5 @@
   - article-industry-experience-product-innovation
   - article-ai-product-practice-professional-growth
   basis: editorial_question_mapping
-  revision: 1
+  revision: 2
+  answer: AI产品的价值需要结合具体任务观察，例如用户是否更容易完成工作、错误与返工是否减少、运行成本是否可承担。先验证需求和使用条件，再评价模型输出、系统执行和业务效果；个人模拟测试与企业真实使用结果不能混为一谈。

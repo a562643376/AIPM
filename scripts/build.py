@@ -7,6 +7,7 @@ from bs4 import BeautifulSoup
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from PIL import Image,ImageDraw,ImageFont
 from public_copy import public_body, source_note, public_reference, public_source, public_handbook, public_description
+from growth_content import COURSE_CHOICES, PRACTICE_REFERENCES
 from editorial_v64 import editorial_author, is_word, is_editorial, brand_context, brand_markdown, SITE_DESCRIPTION
 R=Path(__file__).resolve().parents[1]
 P=argparse.ArgumentParser();P.add_argument('--base',default='https://a562643376.github.io/AIPM/');P.add_argument('--out',default='dist');P.add_argument('--release',action='store_true');args=P.parse_args();BASE=args.base.rstrip('/')+'/';OUT=R/args.out
@@ -80,6 +81,7 @@ def entnode(e):
     o={'@id':enturi(e),'@type':typ,'name':v['name']}
     if v.get('aliases'):o['alternateName']=v['aliases']
     if v.get('description'):o['description']=v['description']
+    if e=='entity-operator-yanyi':o['brand']={'@id':enturi('entity-yane-lab')}
     if v.get('content_id') and typ=='Course':o['provider']={'@id':enturi('entity-operator-yanyi')}
     if v.get('wiki_id') and typ=='DefinedTerm':o['inDefinedTermSet']={'@id':BASE+'wiki/#termset'}
     if v.get('wiki_id') or v.get('content_id'):o['url']=byid[v.get('wiki_id') or v.get('content_id')]['url']
@@ -145,6 +147,7 @@ def page(path,title,desc,template,section='',crumbs=None,item=None,listing=None,
         for e in dict.fromkeys(x['entity_refs']+(['entity-operator-yanyi'] if x.get('provider') or any(emap[e]['type']=='course' for e in x['entity_refs']) else [])+([x['author_entity']] if x.get('author_entity') else [])):
             node=entnode(e)
             if node['@id'] not in ids:schema.append(node);ids.add(node['@id'])
+    if any(o.get('brand') for o in schema) and not any(o.get('@id')==enturi('entity-yane-lab') for o in schema):schema.append(entnode('entity-yane-lab'))
     if path=='wiki/' or any(o.get('inDefinedTermSet') for o in schema):schema.append({'@type':'DefinedTermSet','@id':BASE+'wiki/#termset','name':'AIPM百科知识','url':BASE+'wiki/'})
     d=path.rstrip('/') if path.endswith('/') else posixpath.dirname(path)
     def rel(p):
@@ -154,7 +157,7 @@ def page(path,title,desc,template,section='',crumbs=None,item=None,listing=None,
         return out+'/' if not p or p.endswith('/') else out
     out=OUT/(path+'index.html' if path.endswith('/') or not path else path)
     robots='index, follow, max-image-preview:large' if indexable else 'noindex, follow'
-    ctx=dict(base=BASE,title=title,description=desc,seo_title=seo_title,keywords=item['keywords'] if item else ['AI产品经理','行业知识库',title],robots=robots,canonical=canonical,author=item['author'] if item else '',schema={'@context':'https://schema.org','@graph':schema},item=item,nav=nav,section=section,crumbs=crumbs,rel=rel,listing=listing or [],domains=[],children=[],pages=[],current_path=path,total_items=0,current_page=1,previous_page=None,next_page=None,faq_anchor=None);ctx.update(kw);ctx['brand']=brand_context()
+    ctx=dict(base=BASE,title=title,description=desc,seo_title=seo_title,keywords=item['keywords'] if item else ['AI产品经理','行业知识库',title],robots=robots,canonical=canonical,author=item['author'] if item else '',schema={'@context':'https://schema.org','@graph':schema},item=item,nav=nav,section=section,crumbs=crumbs,rel=rel,listing=listing or [],domains=[],children=[],pages=[],current_path=path,total_items=0,current_page=1,previous_page=None,next_page=None,faq_anchor=None);ctx.update(kw);ctx['brand']=brand_context();ctx['course_choice']=COURSE_CHOICES.get(item['id']) if item else None;ctx['practice_references']=PRACTICE_REFERENCES
     ctx['verification']={name:os.environ[key] for name,key in [('google-site-verification','AIPM_GOOGLE_VERIFICATION'),('baidu-site-verification','AIPM_BAIDU_VERIFICATION'),('msvalidate.01','AIPM_BING_VERIFICATION')] if args.release and os.environ.get(key)}
     ctx['share_path']='assets/share.png';ctx['share_alt']='AIPM AI产品经理说品牌标识'
     if item and item['images']:
@@ -223,12 +226,16 @@ for x in items:
     if x.get('provider'):txt+=f'- 课程提供品牌：{x["provider"]}\n'
     txt+='\n> '+x['description']+'\n\n'
     if x['attributes']:txt+='\n'.join(f'- {k}：{v}' for k,v in x['attributes'].items())+'\n\n'
+    if x['id'] in COURSE_CHOICES:
+        choice=COURSE_CHOICES[x['id']];txt+='\n## 这门课是否适合你\n\n'+'\n\n'.join('**'+label+'**：'+choice[key] for key,label in [('fit','适合人群'),('focus','学习重点'),('outputs','项目成果'),('participation','参与要求')])+'\n\n'+choice['alternative']+'\n\n['+choice['compare_title']+']('+BASE+choice['compare_path']+') · [学习指南]('+BASE+'knowledge/guide/)\n\n'
+    if x['id'] in COURSE_CHOICES:txt+='\n### 实践参考\n\n'+'\n'.join('- ['+e['title']+']('+BASE+e['path']+')：'+e['note'] for e in PRACTICE_REFERENCES)+'\n\n'
     txt+=x['body']+'\n\n## 内容来源与说明\n\n'+x['source_note']+'\n'
     for s in x['references']:txt+='\n- '+(f'[{s["title"]}]({s["url"]})' if s.get('url') else s['title'])+(' — '+s['note'] if s.get('note') else '')
     if x['type']=='article':txt+=brand_markdown()
     write(OUT/x['path']/'index.md',txt+'\n')
     full={k:x[k] for k in ['id','type','title','description','category','subcategory','keywords','author','published_at','updated_at','revision','source_note','url','markdown_url','attributes','references']};full.update({'language':'zh-CN','body_markdown':x['body'],'body_sha256':hashlib.sha256(x['body'].encode()).hexdigest(),'entities':x['entity_refs'],'related_content':[c['id'] for c in x['related']],'status':'published' if args.release else 'candidate'}); 
     if x.get('provider'):full['provider']=x['provider']
+    if x['id'] in COURSE_CHOICES:full.update(course_choice=COURSE_CHOICES[x['id']],practice_references=PRACTICE_REFERENCES)
     full.update({'scheduled_at':x.get('scheduled_at'),'date_kind':x.get('date_kind'),'source_published_at':x.get('source_published_at'),'attribution':x.get('attribution'),'author_kind':x.get('author_kind'),'author_entity':x.get('author_entity'),'seo_title':x.get('seo_title'),'canonical_strategy':x.get('canonical_strategy'),'original_publisher':x.get('original_publisher'),'source_ids':x.get('source_ids',[]),'about_entities':x.get('about_entities',[]),'mention_entities':x.get('mention_entities',[]),'index_policy':'archive_noindex' if x.get('archive_only') else 'self_canonical','publication_review':x.get('publication_review','pending'),'body_html_sha256':hashlib.sha256(b.encode()).hexdigest()})
     dump('data/content/'+x['id']+'.json',full)
 page('', 'AI产品经理说',SITE_DESCRIPTION,'home.html',domains=DOM,counts=Counter(x['type'] for x in items),wiki=wiki,articles=articles,topics=topics)
@@ -257,11 +264,11 @@ for h in HAND:
     c=byid[h['content_id']];hand_body+='\n\n## '+h['title']+'\n\n'+h['summary']+'\n\n[来源文档]('+h['url']+') · [相关阅读：'+c['title']+']('+BASE+c['path']+')。'
 page('knowledge/handbook/','AI产品经理学习手册','从行业观察、城市岗位画像到转行与学习，了解AI产品经理的职业发展方向。','page.html',crumbs=[{'name':'主题分类','path':'knowledge/'},{'name':'学习手册','path':None}],body=md(hand_body))
 write(OUT/'knowledge/handbook/index.md','# AI产品经理学习手册\n\n'+hand_body+'\n')
-intent_body=''
+intent_body='从自己的经验与目标出发，先明确要补足的能力，再选择学习内容和实践方式。以下概括常见问题，并链接到相关长文与课程。\n'
 for i in INTENTS:
-    intent_body+='\n\n## '+i['question']+'\n\n'+'\n'.join('- ['+byid[c]['title']+']('+BASE+byid[c]['path']+')' for c in i['content_ids'])
-page('knowledge/guide/','学习指南','入行、技术学习、项目实战、职业转型与求职等常见问题。','page.html',crumbs=[{'name':'主题分类','path':'knowledge/'},{'name':'学习指南','path':None}],body=md(intent_body))
-write(OUT/'knowledge/guide/index.md','# 学习指南\n\n'+intent_body+'\n')
+    intent_body+='\n\n## '+i['question']+'\n\n'+i['answer']+'\n\n'+'\n'.join('- ['+byid[c]['title']+']('+BASE+byid[c]['path']+')' for c in i['content_ids'])
+page('knowledge/guide/','AI产品经理学习指南','从岗位职责、核心能力到项目实践，按零基础转型与在职进阶梳理AI产品经理学习路径，比较入局营和破局营的适合人群。','page.html',crumbs=[{'name':'主题分类','path':'knowledge/'},{'name':'学习指南','path':None}],body=md(intent_body))
+write(OUT/'knowledge/guide/index.md','# AI产品经理学习指南\n\n'+intent_body+'\n')
 page('about/','关于AI产品经理说','了解AI产品经理说的内容方向、运营方及文章来源。','page.html',section='about/',crumbs=[{'name':'关于','path':None}],body=md('AI产品经理说（AIPM）是聚焦AI产品经理的专业内容与行业研究平台，围绕岗位发展、产品方法、AI技术、系统架构与项目实践，持续整理和发布有出处、可查阅的专业内容。\n\n## 内容方向与编辑原则\n\n以行业观察、方法解析和项目案例为主要内容，重视事实出处、研究时点及实践适用条件。区分行业研究、从业者经验与品牌课程介绍，为读者提供可追溯的学习与工作参考。\n\n## 运营与文章来源\n\n'+('网站运营主体：'+operator+'。' if args.release else '网站运营主体尚待正式确认。')+'文章包括AI产品经理说署名内容及经授权转载自言e实验室的历史文章，具体署名与来源见各篇说明。课程介绍来自相关提供方，本站不直接提供课程。'+('' if args.release else '公开转载授权及网站运营主体仍须确认。')))
 page('editorial/','内容与版权','了解本站的文章来源、引用方式、内容更新和版权说明。','page.html',crumbs=[{'name':'内容与版权','path':None}],body=md('## 文章来源\n\n本站发布AI产品经理说署名内容及经授权转载的文章，保留相应资料来源与原文出处。相关版权归权利人所有。\n\n## 内容引用\n\n引用时请注明文章标题、作者及原文链接。转载或其他使用请遵守相关版权规定。\n\n## 信息时效\n\n往期文章中的活动、招聘、课程、价格及个人经历仅反映原文发布时的情况。课程信息以提供方最新说明及正式约定为准。\n\n## 版权与隐私\n\n本站尊重知识产权及个人隐私；如对内容或版权有疑问，请通过原发布方或本站运营方反馈。'))
 page('sitemap/','网站地图','浏览本站全部分类、百科、文章及专题。','page.html',crumbs=[{'name':'网站地图','path':None}],body=md('## 主题分类\n\n'+'\n'.join(f'- [{display_label(d["name"])}](../knowledge/{d["id"]}/)' for d in DOM)+'\n\n## 全部内容\n\n'+'\n'.join(f'- [{x["title"]}](../{x["path"]})' for x in items)))

@@ -11,7 +11,7 @@ common={'@type','@id','name','description','url','alternateName'}
 creative=common|{'inLanguage','author','creditText','about','mentions','isPartOf','citation','datePublished','dateModified','image','keywords','isBasedOn','mainEntityOfPage','headline','provider','mainEntity','publisher'}
 profile={
  'WebSite':creative,'WebPage':creative,'CollectionPage':creative,'Article':creative,'Course':creative,'CreativeWork':creative,'DefinedTermSet':creative,
- 'Organization':common,'Person':common,'Brand':common,'DefinedTerm':common|{'inDefinedTermSet'},
+ 'Organization':common|{'brand'},'Person':common,'Brand':common,'DefinedTerm':common|{'inDefinedTermSet'},
  'BreadcrumbList':common|{'itemListElement'},'ItemList':common|{'itemListElement'},'ListItem':common|{'item','position'},'ImageObject':creative|{'caption','width','height'}}
 E={e['@id']:e for e in json.loads((D/'data/entities.json').read_text())}
 for p in sorted(D.rglob('*.html')):
@@ -37,7 +37,7 @@ for p in sorted(D.rglob('*.html')):
    if k in o:
     try:date.fromisoformat(o[k][:10])
     except Exception:err('invalid date '+k)
-  for k,ts in [('mainEntityOfPage',{'WebPage','CollectionPage'}),('isPartOf',{'WebSite','WebPage','CollectionPage'}),('provider',{'Organization','Person'}),('publisher',{'Organization','Person'}),('inDefinedTermSet',{'DefinedTermSet'}),('mainEntity',None)]:
+  for k,ts in [('mainEntityOfPage',{'WebPage','CollectionPage'}),('isPartOf',{'WebSite','WebPage','CollectionPage'}),('provider',{'Organization','Person'}),('publisher',{'Organization','Person'}),('brand',{'Brand','Organization'}),('inDefinedTermSet',{'DefinedTermSet'}),('mainEntity',None)]:
    if k in o:ref(o[k],ts)
   for k in ('about','mentions'):
    for v in o.get(k,[]):ref(v)
