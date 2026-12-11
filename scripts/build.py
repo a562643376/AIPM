@@ -6,6 +6,7 @@ import yaml,mistune
 from bs4 import BeautifulSoup
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from PIL import Image,ImageDraw,ImageFont
+from public_copy import public_body, source_note, public_reference, public_source, public_handbook, public_description
 R=Path(__file__).resolve().parents[1]
 P=argparse.ArgumentParser();P.add_argument('--base',default='https://a562643376.github.io/AIPM/');P.add_argument('--out',default='dist');P.add_argument('--release',action='store_true');args=P.parse_args();BASE=args.base.rstrip('/')+'/';OUT=R/args.out
 if OUT.resolve() in (R.resolve(),R.parent.resolve()):raise ValueError('unsafe output')
@@ -18,9 +19,9 @@ if args.release:
     actual={p.relative_to(R).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for d in ['content','knowledge','assets'] for p in sorted((R/d).rglob('*')) if p.is_file()}
     assert actual==approval['files_sha256'], 'Public content or resources changed after approval; review and renew approval manifest.'
 load=lambda p:yaml.safe_load(p.read_text(encoding='utf8'))
-DOM=load(R/'knowledge/taxonomy.yaml');ENT=load(R/'knowledge/entities.yaml');SRC=load(R/'knowledge/sources.yaml');FACT=load(R/'knowledge/facts.yaml');dmap={x['id']:x for x in DOM};emap={x['id']:x for x in ENT};smap={x['id']:x for x in SRC}; items=[]
+DOM=load(R/'knowledge/taxonomy.yaml');ENT=load(R/'knowledge/entities.yaml');SRC=[public_source(x) for x in load(R/'knowledge/sources.yaml')];FACT=load(R/'knowledge/facts.yaml');dmap={x['id']:x for x in DOM};emap={x['id']:x for x in ENT};smap={x['id']:x for x in SRC}; items=[]
 for f in sorted((R/'content').rglob('*.md')):
-    raw=f.read_text(encoding='utf8'); _,front,body=re.split(r'^---\s*$',raw,maxsplit=2,flags=re.M); x=yaml.safe_load(front); x['body']=body.strip();
+    raw=f.read_text(encoding='utf8'); _,front,body=re.split(r'^---\s*$',raw,maxsplit=2,flags=re.M); x=yaml.safe_load(front); x['body']=public_body(x['id'],body.strip());x['description']=public_description(x);
     if x['status'] not in ('candidate','published'):continue
     if args.release and not x.get('published_at') and not (x.get('date_kind')=='approved_pending_site_release' and x.get('scheduled_at')):raise ValueError(f'Unresolved publication date policy: {x["id"]}')
     if args.release and (x['status']!='published' or x.get('publication_review')!='approved' or x.get('canonical_strategy') != ('archive_approved' if x.get('archive_only') else 'self_approved')):raise ValueError(f'Unapproved content: {x["id"]}; review and change status to published first')
@@ -28,7 +29,7 @@ for f in sorted((R/'content').rglob('*.md')):
         assert x.get(k), (f,k)
     assert re.fullmatch('[a-z0-9]+(?:-[a-z0-9]+)*',x['slug']),x['slug'];assert x['category'] in dmap
     assert x['subcategory'] in {y['id'] for y in dmap[x['category']]['children']},x['id']
-    x['category_name']=dmap[x['category']]['name'];x['path']={'article':'articles','wiki':'wiki','topic':'topics'}[x['type']]+'/'+x['slug']+'/'; x['url']=BASE+x['path']; x['markdown_url']=x['url']+'index.md';x['author']=x.get('author') or '';x['references']=x.get('references') or [];x['images']=x.get('images') or [];x['attributes']=x.get('attributes') or {}; x['related_ids']=x.get('related_ids') or []
+    x['category_name']=dmap[x['category']]['name'];x['path']={'article':'articles','wiki':'wiki','topic':'topics'}[x['type']]+'/'+x['slug']+'/'; x['url']=BASE+x['path']; x['markdown_url']=x['url']+'index.md';x['author']=x.get('author') or '';x['references']=[public_reference(v) for v in (x.get('references') or [])];x['source_note']=source_note(x);x['images']=x.get('images') or [];x['attributes']=x.get('attributes') or {}; x['related_ids']=x.get('related_ids') or []
     x['entity_refs']=x.get('entities',[]);assert all(e in emap for e in x['entity_refs']);assert all(s in smap for s in x.get('source_ids',[]));items.append(x)
 byid={x['id']:x for x in items};assert len(byid)==len(items);assert len({x['path'] for x in items})==len(items)
 for x in items:assert all(y in byid for y in x['related_ids']),x['id']
@@ -44,7 +45,8 @@ for d in DOM:
     for c in d['children']:
         ls=[x for x in items if x['category']==d['id'] and x['subcategory']==c['id']]
         c['count']=len(ls);c['indexable_count']=sum(not x.get('archive_only') for x in ls);c['path']=d['path']+c['id']+'/' if ls else None
-HAND=load(R/'knowledge/handbook.yaml');INTENTS=load(R/'knowledge/intents.yaml');ER=load(R/'knowledge/entity-relations.yaml');REVISIONS=load(R/'knowledge/revisions.yaml')
+HAND=[public_handbook(x) for x in load(R/'knowledge/handbook.yaml')];INTENTS=load(R/'knowledge/intents.yaml');ER=load(R/'knowledge/entity-relations.yaml');REVISIONS=load(R/'knowledge/revisions.yaml')
+for r in REVISIONS:r['body_sha256']=hashlib.sha256(byid[r['content_id']]['body'].encode()).hexdigest()
 for h in HAND:assert h['source_id'] in smap and h['content_id'] in byid
 for i in INTENTS:assert all(c in byid for c in i['content_ids'])
 for r in ER:assert r['from'] in emap and r['to'] in emap and all(s in smap for s in r['source_ids'])

@@ -1,0 +1,28 @@
+{
+  "page_count": 79,
+  "scope": "V6.3 public source wording, four editorial bodies and two archive descriptions; unchanged article prose and all URL/anchor/media/table inventories remain checked.",
+  "candidate_sha256": "5155d37c9f5f9f079984fdf048c41f479abf3c7e111c481e9e36e1dad39eaefd",
+  "content_overrides": {
+    "articles/wx-2247491139-1/index.html": {
+      "schema": "deaa0c49bba2a2bc6dad54dc3644789cb42da75b3b6e9c78b66fd79c5985206d",
+      "tdk": "be8d27a10ccce83911185f2d492bbe32bc17a6a98c6f183b0b7742a74903f179"
+    },
+    "articles/wx-2247491256-1/index.html": {
+      "schema": "89163c67e556d81ee287b7410e30613c7a51a108302f2b08344479ce20f854c2",
+      "tdk": "fb421da9a6b34e84cc9b750cb68e7d6dea4ea6ba22617921130272e5d5b702c9"
+    },
+    "topics/advanced-camp/index.html": {
+      "prose_text": "019655d3da9516f0a376c615f82167a228e6a02de3eab6c427b7faabe7d62f67"
+    },
+    "topics/entry-camp/index.html": {
+      "prose_text": "ed70ee6da4d7403dfebe9678de45f8a5370adde96b36650ede87361ffcddcea1"
+    },
+    "topics/vibe-coding/index.html": {
+      "prose_text": "3bd0518f1efce4b77e62d07368bb074092c35102f09c0a9840c18f63c55e2549"
+    },
+    "wiki/yane-lab/index.html": {
+      "prose_text": "cb5d37075da019c8623608cad6a5fee22ed1dd824a5a531bb7d7507a4e684f3e"
+    }
+  },
+  "release_sha256": "59ea9511e287b73827941fd8ed7c2c45187e20fabb79b91f48486d008a2555b9"
+}

@@ -7,8 +7,9 @@ import json,gzip,hashlib,re,xml.etree.ElementTree as ET,csv,argparse
 ap=argparse.ArgumentParser();ap.add_argument('--release',action='store_true');args=ap.parse_args()
 R=Path(__file__).resolve().parents[1];D=R/'dist';P=R/'reports';P.mkdir(exist_ok=True)
 read=lambda p:json.loads((D/p).read_text());base=read('data/build.json')['base_url'];errors=[];warnings=[];counts=Counter();ext=defaultdict(set);sizes=[];old=json.loads((P/'v56-baseline.json').read_text());seen=set();indexable=set();share=set()
-# V6.2 intentionally revises the generated navigation and editorial pages, not content detail pages.
-copy_baseline=json.loads((P/'v62-copy-baseline.json').read_text()); content_pages={x['url'][len(base):]+'index.html' for x in read('data/index.json')}; copy_records={}
+# V6.3 intentionally revises the generated navigation and editorial pages, not content detail pages.
+copy_baseline=json.loads((P/'v63-copy-baseline.json').read_text()); content_pages={x['url'][len(base):]+'index.html' for x in read('data/index.json')}; copy_records={}
+for path,fields in copy_baseline['content_overrides'].items():old[path].update(fields)
 def check(ok,msg):
  if not ok:errors.append(msg)
 for f in sorted(D.rglob('*.html')):
@@ -57,7 +58,7 @@ for f in sorted(D.rglob('*.html')):
 check(seen==set(old),'URL inventory changed')
 check(len(copy_records)==copy_baseline['page_count'],'public copy page count')
 copy_digest=hashlib.sha256(json.dumps(copy_records,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
-check(copy_digest==copy_baseline['release_sha256' if args.release else 'candidate_sha256'],'V6.2 public copy regression')
+check(copy_digest==copy_baseline['release_sha256' if args.release else 'candidate_sha256'],'V6.3 public copy regression')
 manifest=read('data/index-manifest.json');check(set(manifest['urls'])==indexable,'manifest URL coverage')
 for u,digest in manifest['urls'].items():
  path=u[len(base):];f=D/(path+'index.html' if path.endswith('/') or not path else path);check(hashlib.sha256(f.read_bytes()).hexdigest()==digest,'manifest digest '+path)

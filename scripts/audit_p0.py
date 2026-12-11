@@ -4,11 +4,12 @@ from collections import Counter,deque,defaultdict
 from urllib.parse import urljoin,urlparse,unquote
 import re,json,hashlib,yaml,csv
 from bs4 import BeautifulSoup
+from public_copy import public_body, public_description
 R=Path(__file__).resolve().parents[1];D=R/'dist';P=R/'reports';data=lambda n:json.loads((D/'data'/n).read_text());base=data('build.json')['base_url'];basepath=urlparse(base).path
 E={x['id']:x for x in data('entities.json')};S={x['id']:x for x in data('sources.json')};F=data('facts.json');I={x['id']:x for x in data('index.json')};relations=data('relations.json');errors=[];warnings=[];metrics=Counter();graph=defaultdict(set);htmls={};source_review=[]
 def err(id,msg):errors.append({'id':id,'issue':msg})
 def load_doc(p):
- _,h,b=re.split(r'^---\s*$',p.read_text(encoding='utf8'),maxsplit=2,flags=re.M);return yaml.safe_load(h),b.strip()
+ _,h,b=re.split(r'^---\s*$',p.read_text(encoding='utf8'),maxsplit=2,flags=re.M);x=yaml.safe_load(h);x['description']=public_description(x);return x,public_body(x['id'],b.strip())
 raw={x['id']:(x,b) for p in (R/'content').rglob('*.md') for x,b in [load_doc(p)]}
 for f in D.rglob('*.html'):
  path=f.relative_to(D).as_posix();u=base+(path[:-10] if path.endswith('index.html') else path);s=BeautifulSoup(f.read_text(encoding='utf8'),'html.parser');htmls[u]=s
