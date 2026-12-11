@@ -27,6 +27,9 @@ def public_body(content_id, body):
         a,b=FAQ_NOTICE
         if a not in body: raise ValueError('Reviewed FAQ notice no longer matches: '+content_id)
         body=body.replace(a,b,1)
+    if content_id=='wiki-yane-lab':
+        body=re.sub(r'## 内容与事实边界\n\n.*?(?=\n## |\Z)','',body,flags=re.S)
+        body=body.replace('导师信息为品牌方介绍，具体授课安排以对应课程版本为准。','具体授课安排以课程说明为准。')
     return body
 
 def source_note(item):
@@ -41,7 +44,7 @@ def source_note(item):
         return ''.join(parts)
     return {
       'wiki-product-manager':'资料来源：言e实验室。本文介绍产品经理的职责与能力，不作为官方职业标准。',
-      'wiki-yane-lab':'资料来源：言e实验室。品牌信息来自企业简介及课程说明，非第三方认证。',
+      'wiki-yane-lab':'参考资料：言e实验室企业简介及课程说明。',
       'topic-entry-camp':'资料来源：言e实验室课程说明（2026年11月23日版）。具体课程安排与服务权益以正式约定为准。',
       'topic-advanced-camp':'资料来源：言e实验室课程说明（2026年11月23日版）。具体课程安排与服务权益以正式约定为准。',
       'topic-vibe-coding':'资料来源：言e实验室往期课程介绍及项目案例。当前课程安排以最新说明为准。',
@@ -58,8 +61,8 @@ def public_reference(ref):
     elif '原课程大纲图片OCR' in note: note='2026年7月版课程大纲；具体课表以最新课程说明为准。'
     elif '原始问答资料' in note: note='言e实验室课程说明（2026年11月23日版）。'
     elif '运营方课程资料' in note: note='言e实验室课程说明（2026年11月23日版）。'
-    elif '企业简介' in note: note='品牌资料。'
-    elif '历史摘要及来源台账' in note: note='往期业务与课程资料，非独立第三方核验。'
+    elif '企业简介' in note: note='企业简介。'
+    elif '历史摘要及来源台账' in note: note='业务与课程介绍。'
     elif '本轮未取得全文' in note: note='往期课程介绍，不代表当前场次。'
     elif '历史作品展示' in note: note='往期项目案例，不代表商业结果。'
     elif '学习手册转型路径' in note: note='职业转型部分，非官方职业标准。'
