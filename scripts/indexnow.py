@@ -49,7 +49,7 @@ def main():
  urls=sorted(set(sum(changes.values(),[])));responses=[]
  for i in range(0,len(urls),10000):
   chunk=urls[i:i+10000];payload={'host':urlsplit(base).netloc,'key':key,'keyLocation':base+key+'.txt','urlList':chunk}
-  req=urllib.request.Request('https://api.indexnow.org/indexnow',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json'},method='POST')
+  req=urllib.request.Request('https://www.bing.com/indexnow',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json'},method='POST')
   with urllib.request.urlopen(req,timeout=30) as r:
    if r.status not in (200,202):raise RuntimeError('unexpected IndexNow status '+str(r.status))
    responses.append({'status':r.status,'urls':len(chunk)})
