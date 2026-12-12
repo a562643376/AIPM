@@ -15,10 +15,10 @@ keywords:
 category: research
 subcategory: jobs
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -50,14 +50,14 @@ mention_entities:
 - entity-llm
 - entity-product-design
 - entity-saas
-scheduled_at: '2026-12-04'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 提到AI产品经理的就业机会，很多人首先想到互联网大厂、大模型公司和AI创业企业。
 
 但招聘市场呈现出的情况，可能与我们想象的不太一样。

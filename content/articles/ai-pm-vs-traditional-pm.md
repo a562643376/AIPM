@@ -15,10 +15,10 @@ keywords:
 category: industry
 subcategory: roles
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -76,14 +76,14 @@ mention_entities:
 - entity-prompt
 - entity-product-design
 - entity-requirement-analysis
-scheduled_at: '2026-12-07'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 一个产品经理的职业成长瓶颈，有时恰恰出现在他已经非常擅长自己工作的时候。
 
 做了五年产品，需求分析越来越快，业务流程越来越熟悉，项目推进也越来越顺畅。但如果五年前和五年后的你，能够解决的问题没有发生太大变化，那么增长的可能主要是工作熟练度，专业能力边界却没有得到充分拓展。

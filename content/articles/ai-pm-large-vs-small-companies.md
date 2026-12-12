@@ -15,10 +15,10 @@ keywords:
 category: industry
 subcategory: organization
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -50,14 +50,14 @@ mention_entities:
 - entity-llm
 - entity-ai-coding
 - entity-evaluation
-scheduled_at: '2026-12-05'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 同样是AI产品经理，有人在研究如何提高Agent处理复杂任务的成功率，有人在研究如何让AI读懂客户图纸、减少工厂的报价错误，还有人在探索如何利用AI改善企业的经营流程。
 
 他们可能使用相近的大模型和技术工具，却面对完全不同的产品问题。

@@ -15,10 +15,10 @@ keywords:
 category: practice
 subcategory: cases
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -59,14 +59,14 @@ mention_entities:
 - entity-ai-coding
 - entity-knowledge-base
 - entity-product-design
-scheduled_at: '2026-12-06'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 工作了五六年，能够独立完成产品设计、协调研发，也学过大模型、RAG、Agent和AI Coding。
 
 借助AI，工作效率明显提高，曾经受限于研发资源的产品想法，现在自己也能尝试实现。

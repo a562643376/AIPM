@@ -15,10 +15,10 @@ keywords:
 category: research
 subcategory: trends
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -70,14 +70,14 @@ mention_entities:
 - entity-prompt
 - entity-product-design
 - entity-saas
-scheduled_at: '2026-11-29'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 站在2026年末，如果再给自己一年时间，你希望成为一个怎样的产品经理？
 
 过去，许多产品想法受限于研发资源及组织安排。随着Agent与AI Coding的发展，个人实践有了更多可能。

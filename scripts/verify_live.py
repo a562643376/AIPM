@@ -46,8 +46,12 @@ def main():
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:list(ex.map(lambda pair:check('page',pair[0],200,pair[1]),pages))
  image_manifest=P/'wechat-media-manifest.json';images=[]
  if args.all and image_manifest.exists():
-  images=[(base+path,record['sha256']) for path,record in json.loads(image_manifest.read_text(encoding='utf8'))['assets'].items()]
+  images=[(base+path,record['sha256']) for path,record in json.loads(image_manifest.read_text(encoding='utf8'))['assets'].items() if (D/path).is_file()]
   with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:list(ex.map(lambda pair:check('article_image',pair[0],200,pair[1]),images))
+ retired_manifest=R/'deploy/retired-articles.json'
+ if args.all and retired_manifest.is_file():
+  retired=json.loads(retired_manifest.read_text(encoding='utf8'))
+  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:list(ex.map(lambda path:check('retired_article',base+path,404),retired))
  status,body,h,e=get(root+'robots.txt');robot={'url':root+'robots.txt','status':status,'error':e,'sitemap_declared':False,'sample_crawl_checks':{}}
  if status==200:
   text=body.decode('utf8',errors='replace');rp=urllib.robotparser.RobotFileParser();rp.parse(text.splitlines());robot['sitemap_declared']=base+'sitemap.xml' in (rp.site_maps() or []);robot['sample_crawl_checks']={ua:rp.can_fetch(ua,base) for ua in ['Googlebot','bingbot','Baiduspider','OAI-SearchBot','Claude-SearchBot']}

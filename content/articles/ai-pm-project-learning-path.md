@@ -16,10 +16,10 @@ keywords:
 category: career
 subcategory: learning
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -68,14 +68,14 @@ mention_entities:
 - entity-knowledge-base
 - entity-prompt
 - entity-requirement-analysis
-scheduled_at: '2026-11-30'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 AI编程降低了产品实现的门槛，却让产品判断变得更加重要。一个能够运行的Demo，究竟解决了用户问题，还是仅仅证明了技术可行？
 
 在言e实验室的AI产品实践中，不同职业背景的学习者从自身熟悉的业务与需求出发，探索了职场效率、产品协作、用户研究、服装设计、传统工艺及健康管理等应用方向。这些作品背后的设计思路、技术取舍与专业讨论，为理解AI产品经理的能力体系、实践方法及职业成长路径提供了具体参考。

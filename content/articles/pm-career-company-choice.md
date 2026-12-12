@@ -16,10 +16,10 @@ keywords:
 category: career
 subcategory: advancement
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 2
+revision: 3
 entities:
 - entity-product-manager
 - entity-yane-lab
@@ -61,14 +61,14 @@ mention_entities:
 - entity-product-design
 - entity-requirement-analysis
 - entity-career-transition
-scheduled_at: '2026-12-01'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 2026年3月，腾讯与字节跳动启动大规模实习生招聘，合计提供超过17000个岗位。其中，腾讯产品类岗位扩招39%，AI相关岗位也成为重点扩招方向。
 
 在美团2026年9月公开招聘的AI搜索产品经理岗位中，工作职责已经延伸至AI辅助调研、原型构建、产品评测及工作流搭建。

@@ -25,7 +25,9 @@ DOM=load(R/'knowledge/taxonomy.yaml');ENT=load(R/'knowledge/entities.yaml');SRC=
 for f in sorted((R/'content').rglob('*.md')):
     raw=f.read_text(encoding='utf8'); _,front,body=re.split(r'^---\s*$',raw,maxsplit=2,flags=re.M); x=editorial_author(yaml.safe_load(front)); x['body']=public_body(x['id'],body.strip());x['description']=public_description(x);
     if x['status'] not in ('candidate','published'):continue
-    if args.release and not x.get('published_at') and not (x.get('date_kind')=='approved_pending_site_release' and x.get('scheduled_at')):raise ValueError(f'Unresolved publication date policy: {x["id"]}')
+    if args.release and not x.get('published_at'):
+        if x['type']=='article' or not (x.get('date_kind')=='approved_pending_site_release' and x.get('scheduled_at')):
+            raise ValueError(f'Published content needs a publication date: {x["id"]}')
     if args.release and (x['status']!='published' or x.get('publication_review')!='approved' or x.get('canonical_strategy') != ('archive_approved' if x.get('archive_only') else 'self_approved')):raise ValueError(f'Unapproved content: {x["id"]}; review and change status to published first')
     for k in ['id','title','description','slug','type','category','keywords','revision']:
         assert x.get(k), (f,k)
@@ -54,7 +56,21 @@ for i in INTENTS:assert all(c in byid for c in i['content_ids'])
 for r in ER:assert r['from'] in emap and r['to'] in emap and all(s in smap for s in r['source_ids'])
 
 if OUT.exists():shutil.rmtree(OUT)
-OUT.mkdir(parents=True);shutil.copytree(R/'assets',OUT/'assets');(OUT/'.nojekyll').touch()
+wechat_dir = R/'assets/wechat'
+published_wechat_images = {
+    Path(image[key]).name
+    for item in items
+    for image in item['images']
+    for key in ('path','small_path')
+    if image.get(key,'').startswith('assets/wechat/')
+}
+
+def unused_wechat_images(directory, names):
+    return set(names)-published_wechat_images if Path(directory) == wechat_dir else set()
+
+OUT.mkdir(parents=True)
+shutil.copytree(R/'assets',OUT/'assets',ignore=unused_wechat_images)
+(OUT/'.nojekyll').touch()
 # Lightweight default share image, English brand mark to avoid requiring external fonts.
 share=Image.new('RGB',(1200,630),'#142d57');dr=ImageDraw.Draw(share);dr.rectangle((0,0,20,630),fill='#1757d5'); font='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'; dr.text((80,150),'AIPM.',font=ImageFont.truetype(font,130),fill='white');dr.text((85,340),'AI PRODUCT MANAGEMENT',font=ImageFont.truetype(font,38),fill='#b9d5ff');dr.text((85,408),'KNOWLEDGE BASE',font=ImageFont.truetype(font,38),fill='#b9d5ff');share.save(OUT/'assets/share.png'); share.crop((285,0,915,630)).resize((180,180)).save(OUT/'assets/apple-touch-icon.png')
 md=mistune.create_markdown(escape=True,plugins=['table','strikethrough','url'])

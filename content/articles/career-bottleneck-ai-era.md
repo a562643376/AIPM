@@ -16,10 +16,10 @@ keywords:
 category: career
 subcategory: advancement
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 4
+revision: 5
 entities:
 - entity-yane-lab
 - entity-product-manager
@@ -77,14 +77,14 @@ mention_entities:
 - entity-requirement-analysis
 - entity-career-transition
 - entity-interview
-scheduled_at: '2026-12-01'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 工作了三五年，你可能已经非常熟悉自己的业务，却越来越难回答一个问题：接下来的几年，自己还能往哪里发展？
 
 继续做熟悉的工作，成长空间似乎越来越有限；尝试新的方向，又担心过去几年的职业积累失去价值。即使已经意识到AI带来的变化，也未必清楚自己应该从哪里开始。

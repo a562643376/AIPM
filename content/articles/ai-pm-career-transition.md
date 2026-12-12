@@ -16,10 +16,10 @@ keywords:
 category: career
 subcategory: transition
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 2
+revision: 3
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -74,14 +74,14 @@ mention_entities:
 - entity-prompt
 - entity-product-design
 - entity-requirement-analysis
-scheduled_at: '2026-12-02'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 如果你拿到了AI产品经理的Offer，却开始担心自己能不能做好这份工作，这种担心值得认真对待。学习时有案例可以参考，个人项目可以自主选择方向，入职后却可能连第一项任务从哪里入手都不知道。
 
 转行AI产品经理的难点，除了获得职业机会，还有将已有经验和所学知识运用于陌生的工作环境。

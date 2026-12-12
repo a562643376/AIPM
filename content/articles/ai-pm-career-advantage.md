@@ -16,10 +16,10 @@ keywords:
 category: career
 subcategory: advancement
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -65,14 +65,14 @@ mention_entities:
 - entity-prompt
 - entity-product-design
 - entity-requirement-analysis
-scheduled_at: '2026-12-02'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 有时候，做了五年产品的人，比刚入行时更难回答一个问题：接下来的三年，自己究竟想往哪里走？
 
 每天依然有需求要处理、有项目要交付。AI技术更新得很快，工作也越来越熟练，可到了年底回顾，除了完成公司的目标，自己又增加了哪些未来可以使用的能力？

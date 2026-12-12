@@ -16,10 +16,10 @@ keywords:
 category: architecture
 subcategory: knowledge
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -61,14 +61,14 @@ mention_entities:
 - entity-knowledge-base
 - entity-vector-search
 - entity-product-design
-scheduled_at: '2026-12-11'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 做产品经理这些年，你可能经历过这样的会议。
 
 需求是自己研究的，产品方案是自己设计的，对用户和业务也有足够深入的理解。

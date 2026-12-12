@@ -13,7 +13,7 @@ for p in (R/'content').rglob('*.md'):
 errors=[]
 def check(ok,msg):
  if not ok:errors.append(msg)
-base=json.loads((P/'v55-article-baseline.json').read_text()); check(len(base)==337,'baseline count')
+base=json.loads((P/'v55-article-baseline.json').read_text()); check(len(base)==274,'baseline count')
 for i,digest in base.items():check(i in raw and h(raw[i][1])==digest,'article changed: '+i)
 qa=json.loads((P/'v55-qa-coverage.json').read_text());check(Counter(x['content_id'] for x in qa)=={'topic-entry-camp':38,'topic-advanced-camp':35},'QA count')
 for x in qa:

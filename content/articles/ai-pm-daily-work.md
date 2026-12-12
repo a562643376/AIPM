@@ -15,10 +15,10 @@ keywords:
 category: industry
 subcategory: duties
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -54,14 +54,14 @@ mention_entities:
 - entity-prd
 - entity-evaluation
 - entity-product-design
-scheduled_at: '2026-12-03'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 每天研究最新的大模型、搭建Agent、用AI Coding创造各种有趣的产品，这可能是很多人对AI产品经理的职业想象。
 
 但实际工作中，他们可能花一整个上午分析错误案例，为一个功能反复调整方案，甚至在产品上线之后发现，用户真正需要的东西与最初的设想并不一致。

@@ -15,10 +15,10 @@ keywords:
 category: research
 subcategory: jobs
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -80,14 +80,14 @@ mention_entities:
 - entity-product-design
 - entity-requirement-analysis
 - entity-career-transition
-scheduled_at: '2026-11-30'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 收藏夹里的AI教程越来越多，打开招聘软件，却依然不知道自己适合什么岗位。
 
 腾讯研究院2025年对3570名成年人的在线调研显示，77%的受访者对专业技能因AI贬值表达了至少中等程度的担忧。

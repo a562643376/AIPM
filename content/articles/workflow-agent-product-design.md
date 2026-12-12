@@ -15,10 +15,10 @@ keywords:
 category: architecture
 subcategory: agent
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -65,14 +65,14 @@ mention_entities:
 - entity-prompt
 - entity-product-design
 - entity-career-transition
-scheduled_at: '2026-12-11'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 假设你负责一个客户反馈分析Agent。演示顺利，投入使用却发现：报告虚构需求、历史工单查不到、员工每天还得复核。
 
 如果你是这款产品的AI产品经理，会先换模型，还是重新设计业务流程？

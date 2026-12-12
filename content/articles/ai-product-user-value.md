@@ -15,10 +15,10 @@ keywords:
 category: product
 subcategory: value
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 2
+revision: 3
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -57,14 +57,14 @@ mention_entities:
 - entity-user-research
 - entity-product-design
 - entity-requirement-analysis
-scheduled_at: '2026-12-09'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 做出一个属于自己的产品，是一件令人兴奋的事情。
 
 但当你把产品分享给朋友、同事或者潜在用户之后，可能会遇到一些意想不到的问题。

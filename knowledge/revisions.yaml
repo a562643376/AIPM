@@ -35,11 +35,10 @@
   body_sha256: 271df047868ac1468f04839da8da21d0ab1d966b108e59604a98ef33795ce756
   previous_body_sha256: 34891cdd91101e654db948781a8d23cdd0f8692008ac8316172e50e3f6eefbef
 - content_id: article-workflow-agent-product-design
-  revision: 3
-  date: '2026-12-11'
-  note: V5.5：依据正文复核知识分类（正文不变）。
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
   body_sha256: 267a76539792ff7f7e2f8caf8451981ebd3bb987342258ce8aeae792d4377603
-  previous_body_sha256: 267a76539792ff7f7e2f8caf8451981ebd3bb987342258ce8aeae792d4377603
 - content_id: article-wx-2247488330-1
   revision: 4
   date: '2026-12-12'
@@ -59,11 +58,10 @@
   body_sha256: 389446614582b59fd890535516101b86d1f5b73c536ab08655240c1fb50cfaa0
   previous_body_sha256: b787f116c62b1331d8785a7e914c4b5d2493ff5400200de7ff7c3cc178c1ce0a
 - content_id: article-pm-professional-value-ai-era
-  revision: 3
-  date: '2026-12-11'
-  note: V5.5：知识分类复核（正文不变）。
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
   body_sha256: bd54c1a0f3e7fc985ade577a69e96f57e545baec2f147cfbbd90006ad2fb65a0
-  previous_body_sha256: bd54c1a0f3e7fc985ade577a69e96f57e545baec2f147cfbbd90006ad2fb65a0
 - content_id: article-wx-2247488514-3
   revision: 4
   date: '2026-12-12'
@@ -95,11 +93,10 @@
   body_sha256: 609c5900d4ccc2ed512799b6c66cbbf05790cf0e376a047d1fc3594f5754d378
   previous_body_sha256: f89b4e670677b19ee43b3da4a90e181398e722a9b7bbf7634e7019124729803d
 - content_id: article-career-bottleneck-ai-era
-  revision: 4
-  date: '2026-12-11'
-  note: V5.5：知识分类复核（正文不变）。
+  revision: 5
+  date: '2026-12-12'
+  note: 确认本站发布日期。
   body_sha256: 11de31ea6b26d551b67161b63a9bebefdc27d1a89f9e21f5aa9c7813b991ed2d
-  previous_body_sha256: 11de31ea6b26d551b67161b63a9bebefdc27d1a89f9e21f5aa9c7813b991ed2d
 - content_id: article-wx-2247488096-1
   revision: 4
   date: '2026-12-12'
@@ -113,16 +110,15 @@
   body_sha256: e3157fbf96f01b369b5aa2bebcfccf885442fb4a2f29256bc7d861529c34e02b
   previous_body_sha256: c6481637a78ccf5d80cf9d0f0aabe428e3d319c196325a43deb451b2874a2837
 - content_id: article-independent-ai-product-development
-  revision: 4
+  revision: 5
   date: '2026-12-12'
-  note: 根据供稿更新文章标题。
+  note: 确认本站发布日期。
   body_sha256: 334d215ca3fcc80571c6288dcdff400f1bb318da704c71f4f1d87bd248c6fa88
 - content_id: article-technical-understanding-decision
-  revision: 3
-  date: '2026-12-11'
-  note: V5.5：依据正文复核知识分类（正文不变）。
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
   body_sha256: 890ed13c9697f72a1c064850f6df3a126221d0b5bf7fa90d819aca4d57c2f384
-  previous_body_sha256: 890ed13c9697f72a1c064850f6df3a126221d0b5bf7fa90d819aca4d57c2f384
 - content_id: article-wx-2247490576-1
   revision: 4
   date: '2026-12-12'
@@ -136,11 +132,10 @@
   body_sha256: 073c5f7072bbaf72955364064537825a25a8b8c1ad20f8682cf1fd4b653172fb
   previous_body_sha256: f761cae96ff22c51f0b634ae22a0a15de02690bc05d180b1d202b2f8fce82d48
 - content_id: article-ai-pm-technical-skills
-  revision: 4
-  date: '2026-12-11'
-  note: V5.5：依据正文复核知识分类（正文不变）。
+  revision: 5
+  date: '2026-12-12'
+  note: 确认本站发布日期。
   body_sha256: b0bcd7f0ab548f42c5a74084cb62e181dd0970ac88cd47d2f2eee1538d1dbb7d
-  previous_body_sha256: b0bcd7f0ab548f42c5a74084cb62e181dd0970ac88cd47d2f2eee1538d1dbb7d
 - content_id: article-wx-2247487509-1
   revision: 4
   date: '2026-12-12'
@@ -158,12 +153,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 4d74bb48abd1d95a54dc01e24a1d594bbcaaf6a1ebc14ca7308c351a21102388
   previous_body_sha256: 09f90069d098f0175a0ef30e1cd20bef041a5b4b2d652896849a9a4e5db969f5
-- content_id: article-wx-2247483680-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 7126fa99d9fbbf46a157cdf9ce8d17baa92764092cb813a4439b4b5f794b9b55
-  previous_body_sha256: 5b5eb690cc67a558b1a57aa24141de41c89dd0935fc50c09d355427ffe733980
 - content_id: article-wx-2247483724-1
   revision: 3
   date: '2026-12-12'
@@ -176,12 +165,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 7ae5f1c272335488f9eaabdfa27ff5b7c387e519fca00eefc1f241835c47f1c9
   previous_body_sha256: 0758498c6ef259cbc20293edca3109424727e4c39ec38223badfc2de870e6b67
-- content_id: article-wx-2247483843-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 8580d601206dd334f2cb90b5e64da9e2dedeb09b1eb2016f0a2cf943df54a2bf
-  previous_body_sha256: 719278c8b14205b7d07320ba3922442ee571da565b8c9352c3e685d0fecdf016
 - content_id: article-wx-2247483864-1
   revision: 3
   date: '2026-12-12'
@@ -212,24 +195,12 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: b56f2ce5873fa2ec3164ab05bb58ec34855099b04332bd2691084cd97fb6e5be
   previous_body_sha256: f071fe3a3b373b7d1b95541352fed4592215a695f05276ecb2626fd26559ea32
-- content_id: article-wx-2247484130-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 70030d8c1ecf63b44b2e9e810070057b279f375a3e34c4bafa38a44fc140c00e
-  previous_body_sha256: b0bbb6035098873f557e8cbd094a7bf44625d6a3c8e7f14637d83ba2adb6fc58
 - content_id: article-wx-2247484202-1
   revision: 3
   date: '2026-12-12'
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: bea92fa8db468fbcb5e56b2413fb78129dee7c3bb15f1e7450028cc9b2c6ad7f
   previous_body_sha256: 7a7bec4ce463557528802c2cd2eebc70874eb399aa4358221fc1ea585e03b899
-- content_id: article-wx-2247484202-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: cba453ebe191a745de23a19a532de5d15648a05cace809fece66377cb862a9bd
-  previous_body_sha256: d8316837ec4ee839652a301318602fc12a651be49dc1afd23e9a3c2baf5456dc
 - content_id: article-wx-2247484298-1
   revision: 3
   date: '2026-12-12'
@@ -242,12 +213,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 33cca6f26d64bf6f6fa2e9cd0e16765fdc9b59636bd9b9e7e855768d3ada8df1
   previous_body_sha256: d86d9c18663a61921d1eda7aee7824ee0b7d5a8dc18ea940ebea85d402b11bfe
-- content_id: article-wx-2247484364-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: b493dce1463be4aca27b7d2235f47ab9c6308cfda98785c6f63370065dfc0136
-  previous_body_sha256: 12c434ed241414f56458f81c9796bdcddaa507c924bc8a0625667276b04f2031
 - content_id: article-wx-2247484445-1
   revision: 3
   date: '2026-12-12'
@@ -278,12 +243,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 638328227109a5400d6b84bab5cdc878faa2b46604a3fa58e1191e25dae93630
   previous_body_sha256: d806cadf0f96dd392e92f7bb7066aec164348dabbe580886a602dd9e4c539bd8
-- content_id: article-wx-2247484580-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 8b12b0e2df3843eeb32e693d1ac82a29337b8e11b8e393d45e4e7dfddd0bdad6
-  previous_body_sha256: 926a0c9d5def41ab5ce1596ed364f2e59d16e733e5f03a660ff4ff8c7876f0b1
 - content_id: article-wx-2247484610-1
   revision: 3
   date: '2026-12-12'
@@ -296,12 +255,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 45459d56d67b23fd020154430d7d1b73b60e96c800608e6deeecdd6b43d87fb8
   previous_body_sha256: 992a51b4fdfefab9ae79e802b566d6475c303aba734b756753775b4d2761d97e
-- content_id: article-wx-2247484685-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: fc5f7ab93f5c48a901b1e050a145ff71c275da5c9d3c5d045e362a6f09ff2a10
-  previous_body_sha256: ccd475a68a98ae06b8c11ba38d6ee4cf04b2c9957c4915df317b9f1ac9e5f6a5
 - content_id: article-wx-2247484698-1
   revision: 3
   date: '2026-12-12'
@@ -314,12 +267,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 6ae21bed0f03d6ed52968e0af93e9eda15ed223127fc3aff498f2fb92ca5613c
   previous_body_sha256: 027e3fcce1885c72218842355f773db3f7e63f0ae45b72c2e9b5bf734e5c0644
-- content_id: article-wx-2247484762-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 45481357e579a64fc7d20a14f96361303ebf09d56a7903c7295a4338b58209aa
-  previous_body_sha256: 4a0e46281d65edfeae2e0c229ab004176c1bf24422714cddbe498f1e116af4e7
 - content_id: article-wx-2247484771-1
   revision: 3
   date: '2026-12-12'
@@ -332,48 +279,18 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: db730508a0eef621288ba9513ca429231d6ddb4c752605c73d48f5c191ad8da3
   previous_body_sha256: 1af5213e07f99e70977428b1fe72705d90f904c9aff7f5457090fc08e09f7f52
-- content_id: article-wx-2247484818-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: b927116fd7de11fd344a32fa40635e6001d389f3baa6ffbb48dae0aea5ad9e58
-  previous_body_sha256: 9e114a8d0e55dccf5e5343a767c8caa0231cdb9ab48f55723919e9123a710918
 - content_id: article-wx-2247484835-1
   revision: 3
   date: '2026-12-12'
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: e323fbc3c7c719e437934f2ec8b73750cfe4720a3cb6356b6d1b2e6681a2e4c8
   previous_body_sha256: 744e65349e899956cc97155733af2521c8a27f87f43e02a033f05b88ee6706a0
-- content_id: article-wx-2247484861-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 1d7aeabefe20de91709e9010df228d2ff238830e51a3ce4af524ad8147fc92fc
-  previous_body_sha256: 4f647af9d12d5a6e82f9c5782c534d315300a8e20458a16d83f61b4264e94344
-- content_id: article-wx-2247484921-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 2aa10e71f0fae0fd4f9f6b87b80b732c817dd820ddb931f3037e4a712f6b6052
-  previous_body_sha256: 32cd1829e12b0d15c37b705aa1910b52267508a70356cac0e1d7c6c8ff41ff3d
-- content_id: article-wx-2247484921-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: dc0e8e5bc95ef8bda1a7648602310e67dbe0d07681fa06d1a62a79fd2febeb91
-  previous_body_sha256: d39f8ea9a48d23dfdab76554b2dc006a4cd621849249b593d74105eb04a0d5af
 - content_id: article-wx-2247484951-1
   revision: 3
   date: '2026-12-12'
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 09c11a4de34ba13c33229373703f19d6135eac174d7fe9a61730affe1a910b35
   previous_body_sha256: 4ec80698cae3260f70ef6e221f2b560f489edabacffa0672e16ec8e769c11bf6
-- content_id: article-wx-2247484951-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: a0bcd1951eb07d189cd3415dcb8644c1d2512962891921c5c68731edb1e52dc9
-  previous_body_sha256: 5ccadb8e2a19a4c704687ead9a2b18cdaf3a2a032fe7de3185620784f6db14dd
 - content_id: article-wx-2247484965-1
   revision: 3
   date: '2026-12-12'
@@ -386,24 +303,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 9012f2a8a24e402713f885e321a1a9cac4e1e3b6ce85a52f6b404bb7fa13c483
   previous_body_sha256: e8a3447e89d1426ef7e51eef8e853a41ebac81c7384809195e9410335785fda8
-- content_id: article-wx-2247485039-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: c7add334128b2e407cc6025db88bf8e19aaceb69636c5e434955f4d46b1318cb
-  previous_body_sha256: 1d4f9bd8cd47fb28f862b321712960e90b18015eb0958d0fb49fa4672a62db20
-- content_id: article-wx-2247485058-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: eb5844d9c953ef4f2f33fda444e3c8e2e530ad533d270448c785d55146126be0
-  previous_body_sha256: 0224bd4b07c0f2a736cf042de0ad49a2bff275830eb3b55a2febcb397a487bd7
-- content_id: article-wx-2247485074-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 1d809244a68371e314040c13499f49e41c5c67a3dd9974dcb34a52c10d947101
-  previous_body_sha256: e0ce02da629816ed45cec66ce171ebe067bcaeec4df298c1586e3c7c4b1450d2
 - content_id: article-wx-2247485103-1
   revision: 3
   date: '2026-12-12'
@@ -416,42 +315,12 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: b9c9a9ec9e073f7beeea9d3aa5fd87bb49975c5e738ddf459beb3dd55ee901e3
   previous_body_sha256: 0b7c9447add30360063ae9782d22ce9836885cfadf558496e414f0719fbdab2e
-- content_id: article-wx-2247485168-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 9154142faee287e59e3c70dd26e3e61dc061b2053e6fdf0b8e48c8fd7486e124
-  previous_body_sha256: f214c735a9beca5dba2811d613dca8d5da9b8c8df611a56bb7007f69d991415f
 - content_id: article-wx-2247485168-2
   revision: 3
   date: '2026-12-12'
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 96ebeb9086ed87c1ee0a65b1bb891726694b3966246fb8b66d64d008e301ea86
   previous_body_sha256: e28c972d38dd64f8ae4c8a2143c57caefff11742cbf20a71bc211110e8bc1046
-- content_id: article-wx-2247485305-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 38e93b7fe7ec8a5b14b6d402bd3e72134266d0d5d13fbd3ad4c41380de35dc80
-  previous_body_sha256: 4fc33e75eed20ce26ebaff5e7dd88b9f4ac662e74cb6ca461fa7be6fe497abaa
-- content_id: article-wx-2247485305-3
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: ce1b4640cf5d08b523304467eb5e02bb72d43b493222ffac69d6a7192af44b14
-  previous_body_sha256: efb1a241d2528507303e3bd04eb0aff042a9d9bbd2976c432d1f204952a7c35f
-- content_id: article-wx-2247485382-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 4460ade45c9703dacc9e6ea28636925fb39ea170ce562ec35643e120a434e88a
-  previous_body_sha256: fca37c0cbba5f3d0aa706c4856f691a6be6902c9e9636abe8e786651b42683d8
-- content_id: article-wx-2247485382-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 30e8679c7b4a43153ddf9935e2f516507c0ca9dca0fdf2f7d904d7b1826be8bb
-  previous_body_sha256: 06a8115a5037283ebcd00336e249c1128ffa4f50fea00c3dddae38385ecbb9b0
 - content_id: article-wx-2247485413-1
   revision: 3
   date: '2026-12-12'
@@ -464,12 +333,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 471a49bcc80009e0730287ad45f9adb83655b3c55d5ed7467a0d1c3d6a3066f2
   previous_body_sha256: 827a6efd491a4f2dca0f8972d2918d9852965ee1af8d3b7b2b515d0832a47f8c
-- content_id: article-wx-2247485466-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 2aa1b57a1df4ef885a32b0525896620dec34bcd8707533e3c426afac92f28ad9
-  previous_body_sha256: e46fb458d2389569b535d4c2a9eeb4e1a824b0b40d999eb49bb8a8dc472b97a4
 - content_id: article-wx-2247485469-1
   revision: 3
   date: '2026-12-12'
@@ -494,12 +357,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 5a40bbac2d5e101e45241a0c9a79dc23b6b9aeba3bcde7e282af55b8fcaae9b1
   previous_body_sha256: ffa20c2413ce50e29dc9b2f4635e968e59da2178a86a90c4c2fe13c9fdc7b881
-- content_id: article-wx-2247485582-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 044c2afda25813dfe45f0630dd8e645cc1d3d775ebc0a9a71d3022df0a5f6ab3
-  previous_body_sha256: f0d582c135881b8fea480bef28e5dabf0e0ba2437b7b780682e540dc933d30e4
 - content_id: article-wx-2247485619-1
   revision: 3
   date: '2026-12-12'
@@ -512,12 +369,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: c855dacf755d56a5822b2663c372de6ff95abecd6a8e1d6f93fce128b4caf888
   previous_body_sha256: 817b1dcf3949fd1e350ef1457d2795e009da1e1de97bc18cdd1da8e0716de1ce
-- content_id: article-wx-2247485674-3
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 767dc2cae4a2a81d2bc45d039d1e638c50e3756e624ff75185dbe85bb9660ab4
-  previous_body_sha256: 3f1eed0fdb137baa0600b44924f152118e253991174b8f1011decc47def6a1cc
 - content_id: article-wx-2247485737-1
   revision: 3
   date: '2026-12-12'
@@ -530,12 +381,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 720e329ec75052641a10a0c26b849be0b05f7dc0f0a739862e4528933787e9ea
   previous_body_sha256: 2c98d511b08f6ea6decc37b802f6c1d750bf7f38b35d6cf37ad333373ea415c0
-- content_id: article-wx-2247485802-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 379ec62fbf44a8a06b91b0457fe60bef1126deb0e43ebdf49199a6c873569760
-  previous_body_sha256: 4232f8ea84bb488e5255ed5dca98eb70eb1746d3f74c7bbdef1842b1c876a4f9
 - content_id: article-wx-2247485841-1
   revision: 3
   date: '2026-12-12'
@@ -596,12 +441,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 04f24a02b365ab9dbbc604b4d92b6e9e2f7e2a649543da2bfa01aa5e3eb3a5bb
   previous_body_sha256: 49937100e17facfa9357977905f1a968409ef52672cce9ea697c8ab2e3dfca64
-- content_id: article-wx-2247485971-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 0b31a3e14575ec5ba10ae2f14f44d3218c2a3457b02f404aebce5ab1c66c480d
-  previous_body_sha256: 7493088895f2ac601a2c22d6245a6fe01e3be691ffae6dbfbd0053ff96212930
 - content_id: article-wx-2247486027-1
   revision: 3
   date: '2026-12-12'
@@ -674,12 +513,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 8445d7474d4c72dcbde9ba06845626e8da3a824a318c671962e820ed610f36b9
   previous_body_sha256: 81fdfa4fccb8d4ee22a02ce4c292baaf116d34d8780c2d92c1cdeb6ed29b4992
-- content_id: article-wx-2247486286-3
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 7f9f43b25fdb6bf7013bade7970c84cb33ba13b344557492be77b695bbdb0727
-  previous_body_sha256: 246b436345525368f879c37180481f6e6a4082bd10a41c83d304db1ff77dfd01
 - content_id: article-wx-2247486325-1
   revision: 3
   date: '2026-12-12'
@@ -710,12 +543,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: f0ed76676527cb09bc94f34f579ec1fbd153001f2a541e0791440bcb1246b82f
   previous_body_sha256: cb9d987de213925fe3ea0a787ec0cc7b71c95a21b1ef6877390b585e1a3f644c
-- content_id: article-wx-2247486486-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 04b88a66e294a248c412b7a4bf470b6f8f7e4a98d88f8423823610e697b23f34
-  previous_body_sha256: e660c1e4a54cf53b192ba8635854b4db0ab1786d61996897333701e6142284aa
 - content_id: article-wx-2247486488-1
   revision: 3
   date: '2026-12-12'
@@ -734,12 +561,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: da1ab1413aca7a286877db2b12123d0ef330e2bbeb37b5bc8dd3f82f9072fae7
   previous_body_sha256: 9165c0390e6cc347fd7207c9afe208f7a02bc08116dbc90a0811838d2367ffd3
-- content_id: article-wx-2247486665-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 32359b708f9d69d6f9f48e8235ed945006612ccd6383712fe6594bf7d3ee8fac
-  previous_body_sha256: 6ed86428f1a3f96e96abcddf04d63f0c62db85bba2513d8b7704919aa35dbd7b
 - content_id: article-wx-2247486665-2
   revision: 3
   date: '2026-12-12'
@@ -782,12 +603,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: ffdb19dcaf08a47271e57c5774e1b425c0ee273d96b1684cbb7c4a210fe0fbdf
   previous_body_sha256: 4f02f85c6c9055a1dfd2d156ce5cee0cca344ecbc59e3264d471e02a1892a277
-- content_id: article-wx-2247486887-3
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: fb277f1675de63b79c7e597fbcc93f06047f9a5d2aa1aa5fb3f18452625295f2
-  previous_body_sha256: cb5ac2546e38c22ea8f881ca8b1c66fc13e58b8d0c8ad2b62e9d2a28b37e119d
 - content_id: article-wx-2247486922-3
   revision: 3
   date: '2026-12-12'
@@ -818,12 +633,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: fd618f800b2e2dd850cdb1cdcd5ac25b1ee656974520cbc5c12741cd0dc6efb8
   previous_body_sha256: cb60465d787daf800696f16fc333912b46dcd4d86c8663f76a17d2c60b51e2aa
-- content_id: article-wx-2247487036-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: a766908a7de8d998d15dcb62b2abc75e7d5aecdc3deeebb29f0ad0b3b8fcfa4d
-  previous_body_sha256: e8da87261f490323547c1827565d334b1cd83148e6053b758ed9700662a9b72e
 - content_id: article-wx-2247487036-2
   revision: 3
   date: '2026-12-12'
@@ -854,12 +663,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 729cad070a36ac981aa7028043635f13012a6ce180d2fe493cfdd0d837c130f8
   previous_body_sha256: 5251498ade7221ab2eaefee76fbdf4bcd6598b6d47e7449f51496c2860ef40a0
-- content_id: article-wx-2247487168-4
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 5082627cf018b3aa3549a0df11e6ed795b5279d86b7332d59b3a448955ba4b85
-  previous_body_sha256: 4f1b5fa660133ea6644534add60fbd763c33064dd1af9674572b175ff5b739a4
 - content_id: article-wx-2247487191-1
   revision: 3
   date: '2026-12-12'
@@ -896,24 +699,12 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: b83e0957db7b5cee7195bc22252b764b52938efbaf0b25d588124f96489f0e75
   previous_body_sha256: 19b8b3b8016c6308eb5faa20d92d0518d2443fbccdfbdc0af6d9da2cfbe8020f
-- content_id: article-wx-2247487289-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 9a0589c7b4f68f0ebfc73ef1bd0f09e809129273c49e26c8c7f0f4e0141f48f9
-  previous_body_sha256: 52d5dd1d90e8334bfe66a528a34c726a367b397ac1f2640648a8d56cb0fd9eb1
 - content_id: article-wx-2247487326-1
   revision: 3
   date: '2026-12-12'
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 7246a022f8c893e5683dda726f20fd9681879bb4d43b3c6dc9446c4a9ad98b8f
   previous_body_sha256: 391b17be1693cadafe4f5ef175f63b34c0e91d87d49bf4348a8686d7fcf5d072
-- content_id: article-wx-2247487385-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 224957eb045d11aecfed1f1636e6a10cde08946b54007547636b8340e6df3816
-  previous_body_sha256: 249baf480368f316f6302befd296727707f8e9142b21a5ea2ab45a7a198bcc38
 - content_id: article-wx-2247487386-1
   revision: 3
   date: '2026-12-12'
@@ -944,30 +735,12 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 837e7841125ef7e56f969197b1c35bcb0473eaa45f2e0a1866c1825ab84d4b74
   previous_body_sha256: 94c7f6656ee6ed33b38cbc7948c5468d503690134e6c4edbe027e7fa15d1674e
-- content_id: article-wx-2247487597-3
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 2769f2ec64b86fd346a0aeaab9c832bc53a49a3c5eeea84ce5e8276170ed98a9
-  previous_body_sha256: e5e3b897529642d2ae99756d14f750d82084da9ab81a15a4b8b9147bc58d3af7
 - content_id: article-wx-2247487616-1
   revision: 3
   date: '2026-12-12'
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 9ab9ad505091cfa674689807284b662772983f438a41de9608262f1af021d615
   previous_body_sha256: 89b56fc4d15069806bbb3fca925e360672c4c844f77ddca3c69e399b8b2e35f8
-- content_id: article-wx-2247487616-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: e309456aa2cfd40cfeda73059031061858b672bb9637162823bd0f9c874606c2
-  previous_body_sha256: e773331f69fd5a821d404ff9c1d5f8fdc09c1c54cedcfa7531c7574afaf8e2f2
-- content_id: article-wx-2247487629-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: ff3beb53db8cc42c52d371cafd27ac7b7eb21dcd3d6cb5e7e285b6099627ad78
-  previous_body_sha256: 22565d436ad3723ceff34404006b86d791ecc366b3d0a358d815962089c34d2b
 - content_id: article-wx-2247487677-1
   revision: 3
   date: '2026-12-12'
@@ -998,18 +771,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 71fe38e4112521727fe8b7e4fae3277b5bea99a2b5ee0032c793bc85d1d3fe14
   previous_body_sha256: 800acc4f62c09233097949c8d84159545d46f4b12fec174389611ed91d4cd40c
-- content_id: article-wx-2247487909-3
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 42f1e7d3ee984378e5f26edd4ea24a671ba904621d5f9df7d73de24ab55cb26d
-  previous_body_sha256: 37e80475fc0fb766b948e539651dd537fcc8ca684d9858302a78eefe8b5111d1
-- content_id: article-wx-2247487922-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: d3fc00b8ed5991d298f8713c75ed9dbac695c5dccebbcf8e4fce03cf41df71fd
-  previous_body_sha256: d67f1b0737c4c82a6a10319be1566b6496883b1a03c55427ec771cde43a6dc62
 - content_id: article-wx-2247487958-1
   revision: 3
   date: '2026-12-12'
@@ -1022,24 +783,12 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: a6de24d80ba0d026af88845a0c998257b08608f4d414dfa57879794c46806790
   previous_body_sha256: a3dafbd8947f93579076540da4db34b8cc420bf19cee46337eec65a1ae1734bf
-- content_id: article-wx-2247488016-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: af29ea7ed59de2be3b620d31203483fa0d76f0002fca8586dd73e5243506e6d4
-  previous_body_sha256: a34ace0abbebf1123afba708db90d29440c615cd3834966992952746fa819e46
 - content_id: article-wx-2247488038-1
   revision: 3
   date: '2026-12-12'
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 4f5592c9bbc898947ec5a9c28bc3e84a53260f0c8aa550c870ae057dd2fe9025
   previous_body_sha256: 403b62fa668bbd3d9a30b5e6b4f403a772cf6329b1b3bb52c96e6533d63b23cf
-- content_id: article-wx-2247488094-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 766df088a28d2f38576362339baeb90adadb5ee11da50abd1ea166fce7e9445e
-  previous_body_sha256: 15860406bf940f5d20681cccae13cca959507910ea60541d19db3501bc996a82
 - content_id: article-wx-2247488124-2
   revision: 3
   date: '2026-12-12'
@@ -1052,18 +801,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 7fbb11798f0cda0ead4967858f72fe3b0a893a3448ce3032dd28d5b7fe398e4d
   previous_body_sha256: 2f5531ae512182a474a77179e8526bf4cad16580b4ff74464b70b8d5b846e3c7
-- content_id: article-wx-2247488172-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 4159e9eea18d2202dc8d9837493174fbb8ea3f17b22dd6e144385179a0577bd0
-  previous_body_sha256: 4a1490d093963e01ff6d25db3c87c8a00fe9681b4eddb5f08b5497e47a83a4af
-- content_id: article-wx-2247488364-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 6daa6d2a56c68b52f4c9b71d677fe1f008f259b1448e377dcea36492868f2c47
-  previous_body_sha256: de10b309aa0d6797f2d609691e9b922e6e01b65bf06f6bf4d60c251c3cc139f1
 - content_id: article-wx-2247488397-1
   revision: 3
   date: '2026-12-12'
@@ -1076,18 +813,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: c658ef778371411f711b254bfa05029af6165df597709ace2a1697659e08e6bf
   previous_body_sha256: d03cbc53f90f4f92f18e706b15c09e4c7d7371ec2add72abf1fbdacdbc321088
-- content_id: article-wx-2247488666-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: cf72bd20f67891b4293281c6ab1dbf50b5cf38250ceb23c483ad61fa5843cd7e
-  previous_body_sha256: e892d8f96f24ae8ab9ae9813e53dc008177b5c5fcc83d99ab08959f45c8ac27c
-- content_id: article-wx-2247488684-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 18606ff34f87ee7cce023044a8bef11c1a0c839eac1a9c603f8cd4287bca02cd
-  previous_body_sha256: a4e03786b0a57b6022e73a627821045ed89daf60edd95d44d88e81227a8e7a1d
 - content_id: article-wx-2247488726-2
   revision: 3
   date: '2026-12-12'
@@ -1100,12 +825,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: afa4ee82f6fd7127a60de868cb2a9c771d0f5cf6749aa803f6cfdc5f0606b405
   previous_body_sha256: 45e3a1c420e6bd5fff1626e2bc688a6105e02a4d50d0c1b7dbc2bf1fa722de85
-- content_id: article-wx-2247488751-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: c33574a09d635d6c33612d93f6f427243c34f96384201f01b82cb5aec2eb80f1
-  previous_body_sha256: 057987a7e54cec07ffccb24d46a67cf5f86af278ecf4794a6b67d7e3d89ffcb9
 - content_id: article-wx-2247488775-1
   revision: 3
   date: '2026-12-12'
@@ -1118,12 +837,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 65c5e2191c2580106a1da5edf87097fb9dc1798956e55e594e5f696a2b18b975
   previous_body_sha256: 301e5c7dae1ddea8c8be453b3df01311a498698c6d8bb83549a9928b3f254fc6
-- content_id: article-wx-2247488815-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 25522777e84ffe84dfa8e75e23ef875b6317f5f8348b03064845f46c8b1bf0e0
-  previous_body_sha256: 0158a5f39116ef1e1776b2801cd7e8349f0409bfd2215e54bb5481f8f43d533c
 - content_id: article-wx-2247488820-1
   revision: 3
   date: '2026-12-12'
@@ -1142,12 +855,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 5006fcc9e79a5635793999d9eca69c86a60bafb5b108f6049921de9771200115
   previous_body_sha256: b53d78528fb3637b9eecb3227d1dcf677ea5627f458f5d213cd11f3e8844c3f2
-- content_id: article-wx-2247488895-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: b7b9fe110162a3f285b660778b231a039719033b4d5f8d718b793393e06d5b1a
-  previous_body_sha256: fc6e34ae720e311ca9f1d0523e015d3b16731ddeb4c23a0b387430b59acecded
 - content_id: article-wx-2247488919-1
   revision: 3
   date: '2026-12-12'
@@ -1190,12 +897,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 79d61e7fe94cfe47fabaf0fd5b2320699bf6a4af2411a6a9ebfa685244a252ad
   previous_body_sha256: b4d3fff7cf502e90ff53cdf883d03a61b5a3380d306045fa7eef0d0acb0e74f2
-- content_id: article-wx-2247489099-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 7b6552f37a3ee42412acfc03b0852de07aac734311997f4b78cf121317f4fef5
-  previous_body_sha256: 63ddee534b7452b741105407dcaf6b1d9268c0789934dfa2dbc78aea7e740efd
 - content_id: article-wx-2247489165-1
   revision: 3
   date: '2026-12-12'
@@ -1208,18 +909,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 281e71a2105dd0c5e0b407aa1daa6983af40c710e177547df526e62b772e3373
   previous_body_sha256: b1a1c033e1061decb852c60fd97e1e6363643ddecdfbc3527a1c3db85754eb96
-- content_id: article-wx-2247489313-4
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 366f6d3b5a6c7473605d6dfde578c5c94fda121630ac245f526100051b34ab41
-  previous_body_sha256: 0d3ed34dfdcb4904cc7418b2121a7222f2017ea092b405d41f252ec10e388cdc
-- content_id: article-wx-2247489341-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: bd4675d5ce62c1b0296f401e7ea3c0a4911070b56e0075116dba675840e04adc
-  previous_body_sha256: 8026478f4bf29308b58da1df1a8e980060852093e2fc899677ce29a0aa784b41
 - content_id: article-wx-2247489391-1
   revision: 3
   date: '2026-12-12'
@@ -1250,24 +939,12 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 7b85e8162ac51603ee16a04feabd13044fa0c2cb0e335841bea41943294ec66a
   previous_body_sha256: b2dbefe2891549b48e8ffb4d1b441e772145a623579cd8a9f1c2b868e861a089
-- content_id: article-wx-2247489455-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 83ac6821a443bd97713bd747123f5859da52137cc1e13e1fd2478d11985b6aa3
-  previous_body_sha256: 9c41eb092348f663a08830ca990b85c4c55759c56c4a33c4d47190acb324a0d5
 - content_id: article-wx-2247489510-1
   revision: 3
   date: '2026-12-12'
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 90c21827472fe951ea6df505ddecba4c55e4da41c3d48ae29e66399cc35cca20
   previous_body_sha256: 8bd1effd1ff3b1a5d2679744a427c84e90853aae01c76c5d303b13a1b69166b2
-- content_id: article-wx-2247489510-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 17e5682914bda8c59fc7c2708476db4e9e8f48f999be6f7aab9a20be39903c0b
-  previous_body_sha256: 5ab544f9954e05cc2515e8cf85e6c425c03540281336c01ff15cc5e14cadd00d
 - content_id: article-wx-2247489610-1
   revision: 3
   date: '2026-12-12'
@@ -1298,12 +975,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 1932015352545ddd9ad56b929763db3a51a81fe71d125be5001ee72ef00e22a7
   previous_body_sha256: 8c6fe8dfd2d4b8a711ba33434241195d19b1045a27b7f6d6a1822777ca0e4ebe
-- content_id: article-wx-2247489793-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: f709b6e4f38f10c38ae362cd060afa084f987d14a6a6aae6dfbfb7b29ececbec
-  previous_body_sha256: a69816d71e7ea19231b5cd53a21754830a5ab1420542645422397e451c526e32
 - content_id: article-wx-2247489793-2
   revision: 3
   date: '2026-12-12'
@@ -1358,12 +1029,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 9b3d58a31996b42cd0e762b40a69cefb018d12d46e16e61e88cf6eaec77d1694
   previous_body_sha256: 2b316ed171dd92bcb9035447234faa3fb586f9116ed4ca5a21666484f05455b7
-- content_id: article-wx-2247489942-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 8c053f1624a4fa10767b7edfdedae17659d6ce2d9eaeb33861cfd3516263d196
-  previous_body_sha256: 1a23cc51a3bf77548c6272c04e3be824a2549cd7de937fcb7797e6a7ffc29c0a
 - content_id: article-wx-2247489947-1
   revision: 3
   date: '2026-12-12'
@@ -1436,12 +1101,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 936863908ef79598c19319c6613e7af4ace935d859f23fb063c808e78a819993
   previous_body_sha256: d25431dce82d6e6b6e92c1a159c57e206184dfc37931cdbfa458c5d791f62ce5
-- content_id: article-wx-2247490081-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 4e191b7bda6edab2ad1b96b259e861ff810c4ff36f976e01559b4b167f692130
-  previous_body_sha256: cc2810170e62338c9cfb8654a519fcd1c52e5621c0f3f0a42eaf7b463c06e7e0
 - content_id: article-wx-2247490088-1
   revision: 3
   date: '2026-12-12'
@@ -1460,12 +1119,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 4aa2370a3602f2689fb4aa0c4f605300c9bef2fdff4fa4585fb9a1f80ecc4b6a
   previous_body_sha256: 286a930f71f001f313ecf72f5aab88d144c156a7e9dd52451c46d6890792711e
-- content_id: article-wx-2247490139-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 4f6f5477e2ad7b2d485c1f804f49b92c688b9de7f41843376c822d9befd4281d
-  previous_body_sha256: b70bbb86760b441a8429f33215a7d2b2b10c497209c9888bf39168130979492c
 - content_id: article-wx-2247490152-1
   revision: 3
   date: '2026-12-12'
@@ -1532,12 +1185,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 0e5c4de11e4383aa09e0f4360579017bb0194bafe575b4537196c1691af36f3c
   previous_body_sha256: a1e6b60adeb5ac2697aba86b0a10fd580721625e08316cf8508ff39cf062edcc
-- content_id: article-wx-2247490439-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: bbe791bdda3ad05401d9cbb14cc7cd502ea02a489b67eec1293c885c6acc0ea1
-  previous_body_sha256: cc5790c4ece32658689c1375a80e31dd4be2c6861f112afdea94501494987837
 - content_id: article-wx-2247490563-1
   revision: 3
   date: '2026-12-12'
@@ -1598,12 +1245,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: fc493842fec91880d7c6e25b9cfcb4a356bc371288f1e7d18a783d671c0916d4
   previous_body_sha256: e15f966dbcbf59ede0160d3e8d356444adb19461d5a1fe935397d2e2d1f69744
-- content_id: article-wx-2247490974-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 1472ad7050ef92b7d7781e832f6e11b02dd18c8027e0ce2d9b2ac9ea7f88bcd0
-  previous_body_sha256: ea657366cebed816c8f9f3dfaffe63048f37aed3f94b061855e1ac165be27b21
 - content_id: article-wx-2247491027-1
   revision: 3
   date: '2026-12-12'
@@ -1616,12 +1257,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 25c01731f32e9fbda74e1ed3828ec114865c96b76061e7bcd10e9e14255244f3
   previous_body_sha256: f94c3ad4c62c5c822587fde829501cce3274955e64d284483669d851e2f23291
-- content_id: article-wx-2247491083-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 4affa605f582531ce13a8fe708420fabc6b145461c5b47a5933c7e39b6cb78e8
-  previous_body_sha256: f9dfd5ff9e9b965c45edd6826b140d282175c1366243a4f36a1afe727197a249
 - content_id: article-wx-2247491085-1
   revision: 3
   date: '2026-12-12'
@@ -1634,12 +1269,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 3ccf434635f89ed78adffc945923b8f7a45967d8588e54aa2a21b3842fd85e49
   previous_body_sha256: 178a63bf3fe0c2c611dab9f4e0b75e8269d7d6f5046ab067bc6a3225f9057b3c
-- content_id: article-wx-2247491129-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: f1713dc56040c146b212c7d5af57f057c4a1e0631df2464a2b3e92069f9fd0a6
-  previous_body_sha256: 6a7563c915379d9832e5557b50058cae43bf5b501816a2e6f04aaf4716a2a1e0
 - content_id: article-wx-2247491132-1
   revision: 3
   date: '2026-12-12'
@@ -1652,18 +1281,6 @@
   note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
   body_sha256: 0ed16f70ce78db6fd983ce17cc2ec8a519a9e19b59745fe92a82fdad99989fe9
   previous_body_sha256: c2b80ded2ab7a76857d0092d6953ea328b4d958c9c3173a036f650e131a2d297
-- content_id: article-wx-2247491190-1
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: 4390dcac94676ba020c2fc294dac94103bd45bbc9bff7855b07e1a3a0ecd36c3
-  previous_body_sha256: c557297d07909201791c0db283072ec5ddf901569024765c2a538d85c7c4b1aa
-- content_id: article-wx-2247491190-2
-  revision: 3
-  date: '2026-12-12'
-  note: 恢复公众号原文配图、原文中遗漏的标题及代码，修复加粗标记和推荐区排版。
-  body_sha256: b604055fab8d9d1386bebbdac9d7a30242fd9ad7ca4b6895062b5087dcbe5012
-  previous_body_sha256: 74f7f382c9e146af101f79b7b00abb5123877b524b788c3b0afb6b93106626f6
 - content_id: article-wx-2247491238-1
   revision: 3
   date: '2026-12-12'
@@ -2021,3 +1638,118 @@
   date: '2026-12-12'
   note: 首次发布。
   body_sha256: b1cfa98d2948c98dbbcc6e0f5f510dfa199dc43585bccc39bec7eaad6bb25f26
+- content_id: article-ai-pm-career-advantage
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 9025e1f44f51ed35eea0c1ab1f469fa78dfdaf336ba52377d07b656448b46e9f
+- content_id: article-ai-pm-career-outlook-2027
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: d07a0ce1b07a014ea4a171ef5f3ab29f16bc676b83b6f7ab6feb0ca688067f6c
+- content_id: article-ai-pm-career-transition
+  revision: 3
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 266bdfca5eb3f85fc9e72c9ba2c6afa000b54ca230397c9d4f7f033e14705bf6
+- content_id: article-ai-pm-city-comparison
+  revision: 3
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 79f34ad72bde19f6bb831a07c82fc501ab21e4ecc543b5e8d61d741a3b377efb
+- content_id: article-ai-pm-core-competencies
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 044719e140f5bbb174f4430a77ec6a6c97f9a855e362c051aff68119f7b285b2
+- content_id: article-ai-pm-daily-work
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 3e18739c30558f54ce51bea5415e2613ddd687788a753e70c416eb5f79e73f08
+- content_id: article-ai-pm-demand-and-skills
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 84d554b548242a03afc247be7f6116dfb9562099ff5a24a5238e26662ed0fcef
+- content_id: article-ai-pm-hiring-company-types
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 55c790dfe39c942348a6a4a3ef7879d633ceedd96a0a3eaf8405ac5f973763bb
+- content_id: article-ai-pm-interview-competencies
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: fdf0dfb68192b929a9878eeef69fe4e78dbb0a1a7d9bd722d0dd8dd9e02dd379
+- content_id: article-ai-pm-large-vs-small-companies
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 9773c9332be5c352516e53fc029e8d6932325de80e76530996698a8f31319439
+- content_id: article-ai-pm-no-experience-transition
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 366648d3cc7e2a7fbdca7b57074c0891e2d643201ba2bfd602a7d53a445c4ecb
+- content_id: article-ai-pm-project-learning-path
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: d415095dd567fc76d776209b7f0605f51800c81a8fa3f0090e0978afcd30d981
+- content_id: article-ai-pm-project-practice
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: c647996a4132c977a58e292e8dd077c7a37e796b52e0aa6eb94578b0db697790
+- content_id: article-ai-pm-salary-factors
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: d8d9ebf5977ce9757119ee10f35873556aaa3de0d4250aaeb6cc89c7dc88721e
+- content_id: article-ai-pm-vs-traditional-pm
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 4acb64173f3ace76fa0b0d44b1a15b457e506bf77f614ff1ba0a4cb396afeb6e
+- content_id: article-ai-pm-zero-experience-learning
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: b8c88c4ff9afd418477e13d927aa42781f22c879feea4fb55ccd98f902c43372
+- content_id: article-ai-product-practice-professional-growth
+  revision: 3
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 0235365bbca4b6ca52713cabdd0993daf9120a6d81bd6db6620b6aa80bf8b0d1
+- content_id: article-ai-product-user-value
+  revision: 3
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: b90119726e3a553950eb2ef788cd0ecc4862a25b01984050830c8aa512189cd0
+- content_id: article-career-transition-blockers
+  revision: 4
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 16a4cf7dee822898f599937ecb90e1db80177d8101eea51d2c3a62f217b77efe
+- content_id: article-choose-ai-pm-training
+  revision: 3
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 9ce12586a559f384c85dccdd128be16d0803ad6b59e0807b153062207e013dce
+- content_id: article-industry-experience-product-innovation
+  revision: 3
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 113c66a59c69772602a7f209a75fe9387033235c51fc8f7ed6367f4f817b96c1
+- content_id: article-pm-career-company-choice
+  revision: 3
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 46bb0f1b5bec62d2bf074dc2cbbc6a9b09c80065f4986f66de0a298dd3483bcc
+- content_id: article-pm-professional-growth-ai-era
+  revision: 3
+  date: '2026-12-12'
+  note: 确认本站发布日期。
+  body_sha256: 283a2bf3efd896054a6d4fee62a2b2225b6152c1b224e05aafd3047698fed894

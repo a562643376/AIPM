@@ -15,10 +15,10 @@ keywords:
 category: research
 subcategory: jobs
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -62,14 +62,14 @@ mention_entities:
 - entity-prompt
 - entity-product-design
 - entity-career-transition
-scheduled_at: '2026-12-06'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 这两年，AI产品经理成为很多职场人关注的职业方向。
 
 有人看到大厂开出四五万元的月薪，开始考虑转型；有人已经做了多年产品经理，却发现自己面对AI岗位的招聘要求时，依然缺乏竞争优势；也有人学习了不少AI知识，尝试过各种工具，却不知道这些能力究竟能为自己的职业发展带来什么。

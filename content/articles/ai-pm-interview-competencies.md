@@ -16,10 +16,10 @@ keywords:
 category: career
 subcategory: job-search
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -60,14 +60,14 @@ mention_entities:
 - entity-ai-coding
 - entity-evaluation
 - entity-knowledge-base
-scheduled_at: '2026-12-04'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 当AI可以帮助人快速获取知识、生成专业方案，甚至构建一个完整的应用时，企业该如何判断一个人的专业能力？
 
 这个问题，正在AI产品经理的面试中逐渐显现。

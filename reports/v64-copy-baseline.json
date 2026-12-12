@@ -1,7 +1,7 @@
 {
-  "page_count": 80,
-  "scope": "V6.4 approved author and brand presentation; two redundant credit lines removed. All original sources, URL and media inventories preserved.; restore all 308 WeChat articles from complete local source documents and their 4447 image placements; 21 deduplicated new articles and one title update",
-  "candidate_sha256": "0fa77a81ce40412c0d6ef90d3cd76b6b86c5ccdae28b4929cf56da6f9a641487",
+  "page_count": 75,
+  "scope": "V6.4 approved author and brand presentation; two redundant credit lines removed. All original sources, URL and media inventories preserved.; restore all 308 WeChat articles from complete local source documents and their 4447 image placements; 21 deduplicated new articles and one title update; retire 63 historical articles and confirm 29 site publication dates",
+  "candidate_sha256": "c7a473353ab9e6c8c76329dbece332dd04075597c4907b1f0c9f9d5694cb93ec",
   "content_overrides": {
     "articles/wx-2247491139-1/index.html": {
       "schema": "b526b4a333c8044f8c43f4417b120f9bb9d2e98bc541113c9aa79134fcd5b0cb",
@@ -77,56 +77,56 @@
     },
     "articles/ai-pm-career-transition/index.html": {
       "prose_text": "74ecd4c8bcf1eb68d6b7b2cf3723cc0699a34ba500f4dac85f1369810b9ba5d8",
-      "schema": "edc183dd487b7f1eec3daa9a104a2d7c284d3b0d16731b4dc64f99e2a6f57ea0"
+      "schema": "8a680460c9df1da7d567bdaa177511966c90ba6e5dcd0111857f279b59bda7b3"
     },
     "articles/industry-experience-product-innovation/index.html": {
       "prose_text": "6bfe8f59dd462f39d0befab6726ebe0166f42f25f9a98a4103b402b81940ac89",
-      "schema": "10410beb3e35e6a4b147ebab28ef8fb8fc6522b52fcefd34945ad74e43e67622"
+      "schema": "87ecedb3d8f1a9846478d49ef79236f98d355e717ad25d4380e4a1c7606bab5c"
     },
     "articles/ai-pm-career-advantage/index.html": {
-      "schema": "342ab36fe9942b2ceb998b8699b0ae7d097d4c2dc65663b29a736980b19ae946"
+      "schema": "440821f572d6c167a96c6ca3a570640b3cc2f592b055abb5530c4945fe4a95b0"
     },
     "articles/ai-pm-career-outlook-2027/index.html": {
-      "schema": "8671dd71ec7243cf2a65eb7e27da2a831cc4f2aa5ce43f42c8b3d9e53ddf9c17"
+      "schema": "5a8b5023005e030d101497a22f60ee70546170024d3cd5a54408c83cb48235bf"
     },
     "articles/ai-pm-core-competencies/index.html": {
-      "schema": "becd4298fbcffd8aba81954774a6db809b33cf3ef1fcf24b5ab2c7ff60cee72c"
+      "schema": "6f5b81cddad15e21c6ce56dd21cf82201656428b5c8bceff49862104213f33fc"
     },
     "articles/ai-pm-demand-and-skills/index.html": {
-      "schema": "950eb844dc8303465c273f590c12f6fcf1fa77aaad9c1536f507959e38515b6b"
+      "schema": "c52f0dd19aca591ba0f70cde4ed548ef953a622098daf986c56c59dec9fb04b1"
     },
     "articles/ai-pm-no-experience-transition/index.html": {
-      "schema": "55d23e1f82ed5f1502340018734b66c44eba4665c71391264b1a01ff0bea9a4a"
+      "schema": "b54e6c08d3e1e9b14597b2a52741fe5c48b7993274fe6ca9b6f7706f916bbb47"
     },
     "articles/ai-pm-project-practice/index.html": {
-      "schema": "1f73fa39b868d56bc808f0862ef69d1eb959d836b928dbcefc8a115ede8f143f"
+      "schema": "666bf9521eed10b713128ea1c4512d36421b70cbd5dfca44e018644cfbd0fcd1"
     },
     "articles/ai-pm-technical-skills/index.html": {
-      "schema": "5a09dff723641551a818db874a58d8dfa572a62f5773910a44a25e463b6b8074"
+      "schema": "9b096d0113efc6bc970d20a42971cad7486822df954d09c2d17f66315d7dd43f"
     },
     "articles/ai-pm-vs-traditional-pm/index.html": {
-      "schema": "004a080e4e0123f00536c92e6f12756f72b15973b0eebcd0277801c7599b113e"
+      "schema": "9306e14587155f566bf587122418bb667e08eaa58c1cc29fb5a45153e2fd61f5"
     },
     "articles/ai-pm-zero-experience-learning/index.html": {
-      "schema": "550978dc356b198cf2c52eed3e1fb008fb5be6074fe47b826705c009be993bd9"
+      "schema": "bfeb1a7ead4b9b2637b9e6a971550a752380884532f3bbafc0d0ac007b4943f3"
     },
     "articles/ai-product-practice-professional-growth/index.html": {
-      "schema": "a901cbbad739f9fb25a198eeb8a0fdc67d53da27408b58126d6f8b9bcf943fe7"
+      "schema": "1fd9d22ab610aef103497b9b748c3c7b7ca2abe5eb6724b04aa5a1c96f9c101d"
     },
     "articles/ai-product-user-value/index.html": {
-      "schema": "79eb88e5c0def99084a0c650e07ee5d5b3eff51864cae548b0132dcc1167307c"
+      "schema": "a98c757791eeb53980a756f0877623f01c1fe540b29f1d97a1b3302f6a0cfc28"
     },
     "articles/career-bottleneck-ai-era/index.html": {
-      "schema": "0cd7472231b16ffce30beeede62220a30f32888c2a7b5e47209d952074034ae3"
+      "schema": "83d253b47c1035e3b612f4392bfa4746a22f519a7d209faae9e90333ec70bddf"
     },
     "articles/career-transition-blockers/index.html": {
-      "schema": "fa69882df8f7d5359dec7397d017dec6c7720d4d523b1576898a030c1d62ea98"
+      "schema": "a234bc2a3b076e41d3c83be46f369d63caa20e503ca9c29044ea911d3460eeee"
     },
     "articles/choose-ai-pm-training/index.html": {
-      "schema": "8e020018ce2fb29ca93e77d91c897acc05928cdbb26aa51fe8e119f590aa9b11"
+      "schema": "821ebe366a0687cff6948790afbb1adbfe4b08e9fab5555d5564feb1ef5688c9"
     },
     "articles/independent-ai-product-development/index.html": {
-      "schema": "c46179f87be98d767fc7b3c316237eeb226773f42953d3f0ece7e9532584ae3e",
+      "schema": "8fa4ef107843427121bdf117b8669da50d71ef613edd4ecaea31b8a0f42384cb",
       "tdk": "18f77c3da6bc650abb6d21d6d72cd56a4109f503e4d8bc649803c0b9bd13bbce",
       "prose_text": "99256b127b8fa810898472565d778b5e5d3e3be776996381a5629472a962e5ce",
       "heading_anchors": [
@@ -159,16 +159,16 @@
       "table_count": 2
     },
     "articles/pm-professional-growth-ai-era/index.html": {
-      "schema": "23b8b23e0af49a9d89d4c81459fefbdc8ece1db03893afaf29094e7bded9f006"
+      "schema": "d2582ced2816fcd624361428009f34f72d1841540167590967d1d3a8909860b4"
     },
     "articles/pm-professional-value-ai-era/index.html": {
-      "schema": "9fca56a50dccc4cfb8182569a05cc58bfa439c819e04a521b783b425c4861393"
+      "schema": "4cbb93c2883e575a83c0eaebf0f1f2e74cb648299c30d349195582e018a4587c"
     },
     "articles/technical-understanding-decision/index.html": {
-      "schema": "aa034e1a5a9c8f7e9295d4c9c9275d3d85428b330894630b88699607ff22ab9e"
+      "schema": "4aff77be0608765e8d415e7abc28e38c190b85a85b6764c5c4ba159fa8c19c23"
     },
     "articles/workflow-agent-product-design/index.html": {
-      "schema": "074f781b37e34b9658727c11c6387e4c23e7147127e5bd1dbd7f5bd7c2feacba"
+      "schema": "75d396d480ac850b7dd8045bc2aab029d1cba9bd9f19f5da0bd7fef8f00311d0"
     },
     "articles/wx-2247491615-1/index.html": {
       "schema": "ab21eba7489a5af563c902d9c27b06af1baf685755defa138b9a7a6a904ff1f4",
@@ -479,14 +479,6 @@
       "media_count": 6,
       "table_count": 0
     },
-    "articles/wx-2247483680-2/index.html": {
-      "schema": "4cc9b846baddc0314c8f888809dcb0e95d15c5aa872c295419bc053e182c43b5",
-      "tdk": "44b73d87c7e6ba3e7ce2c0632db0e4357dc0bd55787dcd88a18f1787fb9d8e04",
-      "prose_text": "d76b4c4072e340821fe03218f420efa613ccea358a6cb5e4065e99546d78e30d",
-      "heading_anchors": [],
-      "media_count": 3,
-      "table_count": 0
-    },
     "articles/wx-2247483724-1/index.html": {
       "schema": "37443a079818aea8875a08514c69ea61ceb34096628eea7af9082b0832e3360d",
       "tdk": "c841dd5b4a6d8e8121b2f481a17637220afa261c6d0c97316989fcbbe636773a",
@@ -501,14 +493,6 @@
       "prose_text": "6faa7af4a417aa631831af70758a21270ad4656950f65821d369bc1eb541a547",
       "heading_anchors": [],
       "media_count": 2,
-      "table_count": 0
-    },
-    "articles/wx-2247483843-2/index.html": {
-      "schema": "67ce115645536247733d434a18a4858debc1a34d28c0f83f215174a8e43babbe",
-      "tdk": "a93090a77e0cbc7ec3fb8864d05247f428044d92e99ec8bb3d8d08803e4c505b",
-      "prose_text": "f0749efb7e62f2f3bd1d40798b30d2d239e1292f6cf7b5293863e3a153215183",
-      "heading_anchors": [],
-      "media_count": 4,
       "table_count": 0
     },
     "articles/wx-2247483864-1/index.html": {
@@ -589,28 +573,12 @@
       "media_count": 3,
       "table_count": 0
     },
-    "articles/wx-2247484130-1/index.html": {
-      "schema": "19ce2095e93a872c9629858349fd99cfa7a97519eebc14264934df8b36f176e4",
-      "tdk": "7f5685e418b5faa3b36fbd5efae9f22be558f8be641ce9cf66312ff5dffd4c36",
-      "prose_text": "93975500300b53d77756ce131d7b9414d809f1f7844338ab0fa2d32690c61272",
-      "heading_anchors": [],
-      "media_count": 44,
-      "table_count": 0
-    },
     "articles/wx-2247484202-1/index.html": {
       "schema": "f59c0fc6f391077c2edb35c2aecff95d9f00e0626a120df14b1c01a66f206bec",
       "tdk": "a972645dacf0504f7db5a319bce192ec991a95fa207d00483e3cf1d36ca6699b",
       "prose_text": "3422e5549e7e0f0f8ddfdbd47f26db69d8fd90739d315e7bcbd4a722cf7ca490",
       "heading_anchors": [],
       "media_count": 15,
-      "table_count": 0
-    },
-    "articles/wx-2247484202-2/index.html": {
-      "schema": "dc22b1a4564269920af2e439fce8e8059c67493c70c744b96f56ca98edd02bdf",
-      "tdk": "48c4b63f246c9a4ba875a80a55f8d966ef8bd247a7ba79f79da14e7097803c6b",
-      "prose_text": "d81647d36b9ee8462df519626c65a3cdaaedbda12c226eedb40ef26cfd35506f",
-      "heading_anchors": [],
-      "media_count": 14,
       "table_count": 0
     },
     "articles/wx-2247484298-1/index.html": {
@@ -627,14 +595,6 @@
       "prose_text": "7a2222f9ff9442e4798e1a42db6da5bef86951c3dc130a21f4798da6a787de98",
       "heading_anchors": [],
       "media_count": 10,
-      "table_count": 0
-    },
-    "articles/wx-2247484364-2/index.html": {
-      "schema": "3b1af4d78d13ef1a9061dc4d6d3ddcdce37d32db3954baa6b08a8b768baccd9d",
-      "tdk": "4395b1fb5b8c0fb48a5100575d9b93cbaadf9f0e1996f41e051dc96e39866fcb",
-      "prose_text": "e8eef30e99819abff8e6245ca3efc44b0f886cc6d6d6c814aed35d0d43f22901",
-      "heading_anchors": [],
-      "media_count": 14,
       "table_count": 0
     },
     "articles/wx-2247484445-1/index.html": {
@@ -702,14 +662,6 @@
       "media_count": 4,
       "table_count": 0
     },
-    "articles/wx-2247484580-1/index.html": {
-      "schema": "51340e43f1162f6acfa355162dfa9fa691cb1f42a8d1f1ee6b45ac40e53dc4cb",
-      "tdk": "24c652e7201ca594add75ce06467cd0758f10e9a4477b7cef9f457896c21cc66",
-      "prose_text": "6546fb9e2fb4d6c16f769060683a0235ca77c5e44d185375f2399ea2bf544050",
-      "heading_anchors": [],
-      "media_count": 12,
-      "table_count": 0
-    },
     "articles/wx-2247484610-1/index.html": {
       "schema": "3e81f6987c898f9307123f683ec0d36b5c171cca505622896df464b060ae6afe",
       "tdk": "ce0e42462c832b80cbfae351c728974a963af55003cc9bb89db5259875c8df3e",
@@ -729,14 +681,6 @@
       "prose_text": "6f88832c8b5bc5ddca71bd7a0bc6a5bfa8ec3a98228588454428947c8797421e",
       "heading_anchors": [],
       "media_count": 8,
-      "table_count": 0
-    },
-    "articles/wx-2247484685-2/index.html": {
-      "schema": "ad95d8574afc6a475e64c1020858909b4ba74829951a352e80de45abb30da9ea",
-      "tdk": "a5f36b32400bec66889a247828e39e0d0914e941b0e7a195178a1ecd57439598",
-      "prose_text": "98e802c3b8b99cd28611503b2f696b28ab0a430d7e01835ddbfdb93f6f14ef01",
-      "heading_anchors": [],
-      "media_count": 14,
       "table_count": 0
     },
     "articles/wx-2247484698-1/index.html": {
@@ -763,19 +707,6 @@
         ]
       ],
       "media_count": 6,
-      "table_count": 0
-    },
-    "articles/wx-2247484762-1/index.html": {
-      "schema": "85613107d0bcbcf94373a2680d3852412b23181ed038dec792cc51dec48ed1da",
-      "tdk": "79c2031fef2255b8df1a2889bf51c8bf00d40d34b4d4e96ecf4057f23d60c9eb",
-      "prose_text": "0fda691ee915caa51c3fb322e8de20873aa2a4ea42d321aee5a12511ebe154f0",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ]
-      ],
-      "media_count": 13,
       "table_count": 0
     },
     "articles/wx-2247484771-1/index.html": {
@@ -815,19 +746,6 @@
       "media_count": 6,
       "table_count": 0
     },
-    "articles/wx-2247484818-2/index.html": {
-      "schema": "a094d38b8d25f28322eeee9c54911a60edee78335f52ea1fe8a07dc5de67d211",
-      "tdk": "952abab6e4e69782be49e2ab6ec57def9739a1cc07513931686dea3defc09c32",
-      "prose_text": "12efe485165cd55a54ca9c82761135c15095b7e14d9d5586aea5138d6c8aefe7",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ]
-      ],
-      "media_count": 14,
-      "table_count": 0
-    },
     "articles/wx-2247484835-1/index.html": {
       "schema": "e78359d021b1af10445be9be071687165bb8f93d95874c22633e5d1378f4c0c3",
       "tdk": "531ac8ba2a22b7294346c5ede3e75948bc36d34ba55b64b3e21a44a422c3f545",
@@ -853,81 +771,6 @@
       "media_count": 6,
       "table_count": 0
     },
-    "articles/wx-2247484861-1/index.html": {
-      "schema": "7f76d41721ce399d56852b299a6eb2b2ab7e3206213e41d547a6b804319c507b",
-      "tdk": "49a44ab481fe718ea0d787707ca9c39d970b9d2fb32f216544d9227801cfaa23",
-      "prose_text": "3edde3a89e15914f97d3ba77033545ca1aeda4b4e964f3c9fa3ee53881cdedb7",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-422b67a57cb9",
-          "01 公开课系列"
-        ],
-        [
-          "section-23d0764de94d",
-          "02 AI创想室"
-        ],
-        [
-          "section-d1c296c751b1",
-          "03 深度好文"
-        ]
-      ],
-      "media_count": 10,
-      "table_count": 0
-    },
-    "articles/wx-2247484921-1/index.html": {
-      "schema": "34dfc20858c774c349afd034748f5f2d20cfa2d94c3800123506fa8b6629ec74",
-      "tdk": "62e20868151996968c7ea74292b326ff82c49820eb166a24c6274e62f7f4744c",
-      "prose_text": "3b61910b36f0b3e92cf48945ac3a25bcba19b31cadef32d0b164bc6c7d9ecb23",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-422b67a57cb9",
-          "01 公开课系列"
-        ],
-        [
-          "section-23d0764de94d",
-          "02 AI创想室"
-        ],
-        [
-          "section-d1c296c751b1",
-          "03 深度好文"
-        ]
-      ],
-      "media_count": 15,
-      "table_count": 0
-    },
-    "articles/wx-2247484921-2/index.html": {
-      "schema": "b89988e24c08792a7b0e9682da65f8ed8a6ae10fa57f031d9181230dfd31df5f",
-      "tdk": "85ffa7eb58dbc316f4712bb7c4e1f0ecc331ff31c178e4b9abf9d45d9555d560",
-      "prose_text": "cd22d1439e83dc89bab346b3922fa7e7075518064eb9f6dcaa94ef7dd2418e18",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-422b67a57cb9",
-          "01 公开课系列"
-        ],
-        [
-          "section-23d0764de94d",
-          "02 AI创想室"
-        ],
-        [
-          "section-d1c296c751b1",
-          "03 深度好文"
-        ]
-      ],
-      "media_count": 14,
-      "table_count": 0
-    },
     "articles/wx-2247484951-1/index.html": {
       "schema": "dc010c325996c050ade241690064ed2233049a25052e71bc24f0ca78dfd7d507",
       "tdk": "278181492bcc2ea5e1912b0457ed5ad42001ad35e3c651a5c8aadd6864e9ea29",
@@ -951,31 +794,6 @@
         ]
       ],
       "media_count": 13,
-      "table_count": 0
-    },
-    "articles/wx-2247484951-2/index.html": {
-      "schema": "5ed7207058bb2d1328c01ba06107595fdab8cef51880d93d905e933a07daffda",
-      "tdk": "cb8e79ecc64e4f95571cad9ca28603f82339e757709cef80497e91fb35cb9e2b",
-      "prose_text": "640aa640fe53f4c0ac50c52c6380a51fbb58efbb1b96dd90846c22bace055b51",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-422b67a57cb9",
-          "01 公开课系列"
-        ],
-        [
-          "section-23d0764de94d",
-          "02 AI创想室"
-        ],
-        [
-          "section-d1c296c751b1",
-          "03 深度好文"
-        ]
-      ],
-      "media_count": 14,
       "table_count": 0
     },
     "articles/wx-2247484965-1/index.html": {
@@ -1028,81 +846,6 @@
       "media_count": 4,
       "table_count": 0
     },
-    "articles/wx-2247485039-2/index.html": {
-      "schema": "5b9284ea4e0a2d07cb571130ad5b6ead600a081ed37bc7afaf45f710cf972bae",
-      "tdk": "8aa720dd0a2abb6ef3045d45d95c91271256ae936b50fabbfaaf4c0a5a95e879",
-      "prose_text": "a1f100d06ecea7cd77be9be7f56f2e88cacaaee36a0a3444560e0a1b1a8aa6d4",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-422b67a57cb9",
-          "01 公开课系列"
-        ],
-        [
-          "section-23d0764de94d",
-          "02 AI创想室"
-        ],
-        [
-          "section-d1c296c751b1",
-          "03 深度好文"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
-    },
-    "articles/wx-2247485058-1/index.html": {
-      "schema": "7c85ed5206ac9f4792c63b9c677635a8f4211bc10160b63380c929de039b2eee",
-      "tdk": "1fbe986e43d1b56e8e49d663e055facb97ee3a9c45cedd28c675f8cfa02d4b41",
-      "prose_text": "10172efa2a3f55ffaa48fc9a62ad4e569e7271b3183bc1a1e657ecca8183af64",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-422b67a57cb9",
-          "01 公开课系列"
-        ],
-        [
-          "section-23d0764de94d",
-          "02 AI创想室"
-        ],
-        [
-          "section-d1c296c751b1",
-          "03 深度好文"
-        ]
-      ],
-      "media_count": 14,
-      "table_count": 0
-    },
-    "articles/wx-2247485074-1/index.html": {
-      "schema": "cd0e9bd65bd99171e7f86271d0ad350c102c074563ddcdb1ec58d1191536a001",
-      "tdk": "59f5497c70428a61a81fd81d8402ce03b946aef9a280192ac85c47aee7bd9b33",
-      "prose_text": "2d815a4480fc3f0e769acdd2b88a746f72319777d69483cfcb226acbc6aa5385",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-422b67a57cb9",
-          "01 公开课系列"
-        ],
-        [
-          "section-23d0764de94d",
-          "02 AI创想室"
-        ],
-        [
-          "section-d1c296c751b1",
-          "03 深度好文"
-        ]
-      ],
-      "media_count": 14,
-      "table_count": 0
-    },
     "articles/wx-2247485103-1/index.html": {
       "schema": "801f42411c6408b6f8a7982945b0a5cb5b326e18cef6bad9b893a9fc94b132c9",
       "tdk": "45e3889244377c29ada8baadff23f3822e6a36bbd6490cf0cf47f72cdc8c3860",
@@ -1153,35 +896,6 @@
       "media_count": 3,
       "table_count": 0
     },
-    "articles/wx-2247485168-1/index.html": {
-      "schema": "eb5deebaa44c2aa2bd92017402c6978b36459f1099f35b6244cf2bfc44f05a2d",
-      "tdk": "a464e32b322af66d22faf166b71454c9d928ebd1288cef5632e5edab7577dab6",
-      "prose_text": "6b7bbd63718b0bb9058e2178801497f5a46c8bc26c4aa26b57f700fd2cc06892",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-1be4d665166d",
-          "01 招聘信息"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ],
-        [
-          "section-23d0764de94d",
-          "03 AI创想室"
-        ],
-        [
-          "section-d1c296c751b1",
-          "04 深度好文"
-        ]
-      ],
-      "media_count": 15,
-      "table_count": 0
-    },
     "articles/wx-2247485168-2/index.html": {
       "schema": "f24a810efd2b949e99abc46b241c5133430513527c3d4a383ae0dd35d1a45635",
       "tdk": "885a619376c79b7b7ff96db34b33239fe22b89d51e22cd06610f4163056afb22",
@@ -1205,122 +919,6 @@
         ]
       ],
       "media_count": 4,
-      "table_count": 0
-    },
-    "articles/wx-2247485305-2/index.html": {
-      "schema": "b7757dd1cb85fde8c57e1c646753a9b8e0d2f21ed5c4f726db70960ac3e0f26f",
-      "tdk": "03559bf9b522f2ef01a797fadec525720414d797ba357c82d1fc8656a414a200",
-      "prose_text": "e326a08da7fbfa71675bdf9cff28eb088137fe232411f9ead70a0d45d3d52b4d",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-1be4d665166d",
-          "01 招聘信息"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ],
-        [
-          "section-23d0764de94d",
-          "03 AI创想室"
-        ],
-        [
-          "section-d1c296c751b1",
-          "04 深度好文"
-        ]
-      ],
-      "media_count": 14,
-      "table_count": 0
-    },
-    "articles/wx-2247485305-3/index.html": {
-      "schema": "74325d552db10d7899fda392294381b4b60e989a5c4f094bca0060d9ca674148",
-      "tdk": "66628d864b185f1a2e2f3d3c3fde29c154db7e5a50890b2ed9cb788a3a613091",
-      "prose_text": "833d2c05502d194e9a502123b5b700c1c17cc3eb00de01bb8020cfe99d9403b9",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-1be4d665166d",
-          "01 招聘信息"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ],
-        [
-          "section-23d0764de94d",
-          "03 AI创想室"
-        ],
-        [
-          "section-d1c296c751b1",
-          "04 深度好文"
-        ]
-      ],
-      "media_count": 14,
-      "table_count": 0
-    },
-    "articles/wx-2247485382-1/index.html": {
-      "schema": "dc3dc0bdb5f59db1b8ae3023117b696cf8e4591f34b4a10237b74d42c34a87ef",
-      "tdk": "34ead6585e0b6d7b4441c18d7f3e10584b8ab25a508847f01e180e0848d7f159",
-      "prose_text": "dcf6e0f32e85947698fe64ecb196bcbf970b189da69e85bfe6ffda595445e4e0",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-1be4d665166d",
-          "01 招聘信息"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ],
-        [
-          "section-23d0764de94d",
-          "03 AI创想室"
-        ],
-        [
-          "section-d1c296c751b1",
-          "04 深度好文"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
-    },
-    "articles/wx-2247485382-2/index.html": {
-      "schema": "c02a97ae47fa34166cd577cf40ddae23cb0c24759787d748bb6c6abc55eff90a",
-      "tdk": "ee7e5bf60d9abc0e5c2af5b0979dc2acad3e6c21440ee583a32cbe37c31415ae",
-      "prose_text": "80983eebe52339d37e580bd6f34fe17e97aede4ab53aa440c98b3ce72715c5f8",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-1be4d665166d",
-          "01 招聘信息"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ],
-        [
-          "section-23d0764de94d",
-          "03 AI创想室"
-        ],
-        [
-          "section-d1c296c751b1",
-          "04 深度好文"
-        ]
-      ],
-      "media_count": 15,
       "table_count": 0
     },
     "articles/wx-2247485413-1/index.html": {
@@ -1379,35 +977,6 @@
         ]
       ],
       "media_count": 4,
-      "table_count": 0
-    },
-    "articles/wx-2247485466-2/index.html": {
-      "schema": "ff50f5d0eb073dfbb10ef89a3c9154f24523e849dbfed589c3df9e347b3690ec",
-      "tdk": "3108523f4180e6434de93241ffc71ba389ac5eada6910b984814064e70eb0e1c",
-      "prose_text": "0ef6491d9fd811ede993c884e449ab8f77573fd6b447421080c290dcb84588b7",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-1be4d665166d",
-          "01 招聘信息"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ],
-        [
-          "section-23d0764de94d",
-          "03 AI创想室"
-        ],
-        [
-          "section-d1c296c751b1",
-          "04 深度好文"
-        ]
-      ],
-      "media_count": 15,
       "table_count": 0
     },
     "articles/wx-2247485469-1/index.html": {
@@ -1497,35 +1066,6 @@
       "media_count": 14,
       "table_count": 0
     },
-    "articles/wx-2247485582-2/index.html": {
-      "schema": "abfb0212a081454b239b5f057fe9502832ceb5c8f6f5565876c3fe1c4b4959f1",
-      "tdk": "ce66fd7cf9520a273dca6b883065917035efe020e1cf63ed6b119286caa49b12",
-      "prose_text": "37e080f71afd6e186e12fe82c0a2b257cf81df33ac795b1dd6924b95a02d2510",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-1be4d665166d",
-          "01 招聘信息"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ],
-        [
-          "section-23d0764de94d",
-          "03 AI创想室"
-        ],
-        [
-          "section-d1c296c751b1",
-          "04 深度好文"
-        ]
-      ],
-      "media_count": 14,
-      "table_count": 0
-    },
     "articles/wx-2247485619-1/index.html": {
       "schema": "0f34f6129683c1fa4bf7a0aecf69f2303f4773d21d313865b4947233bf10a32d",
       "tdk": "5d0eee5e409eaef0c4788bb09c4457ffdad28d970943e4bfc9bf7629dc2e67cc",
@@ -1576,35 +1116,6 @@
       "media_count": 5,
       "table_count": 0
     },
-    "articles/wx-2247485674-3/index.html": {
-      "schema": "36ddccd00486716780695a2cfc648185dca4ad084039f465ec3680d4f291662a",
-      "tdk": "689925b723749ef5a662e6723b16e77f466067d7c7869643ee8363580811a71e",
-      "prose_text": "9cc8562ca4cf391b620d7bb20da07e4de1e68d5fb1d1fe04a014b352d6474368",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-1be4d665166d",
-          "01 招聘信息"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ],
-        [
-          "section-23d0764de94d",
-          "03 AI创想室"
-        ],
-        [
-          "section-d1c296c751b1",
-          "04 深度好文"
-        ]
-      ],
-      "media_count": 14,
-      "table_count": 0
-    },
     "articles/wx-2247485737-1/index.html": {
       "schema": "3b25a5de66a1f0c68d4d3e4694dccaddab596c9168ce600bc901f6fcbc0b710e",
       "tdk": "7cc0801ae98d110866eaf90bf5bb3a52e330a37bbf1e930395cfd5e26e5951b6",
@@ -1636,31 +1147,6 @@
       "prose_text": "81a65cb7ce0919f6e16c3cfb29adca8ad77be62c6ac63502e1770e709db8497b",
       "heading_anchors": [],
       "media_count": 16,
-      "table_count": 0
-    },
-    "articles/wx-2247485802-2/index.html": {
-      "schema": "a541ca24f5ce484dcd6b877cd6d5bea3d0e99e5316c1d34ec22c7f2f7abce994",
-      "tdk": "f516c8a1d2aad9afa15f753f696e7d9220f9a609eeac47f3a707109401f40977",
-      "prose_text": "198bb0ca505c547e55f2487bcc0d5aac11d5d2122a37dccef68cfbf21f2e0f4b",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-06878c6fd634",
-          "01 求职经验"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ],
-        [
-          "section-d1c296c751b1",
-          "03 深度好文"
-        ]
-      ],
-      "media_count": 15,
       "table_count": 0
     },
     "articles/wx-2247485841-1/index.html": {
@@ -1760,31 +1246,6 @@
       "media_count": 9,
       "table_count": 0
     },
-    "articles/wx-2247485971-1/index.html": {
-      "schema": "1aa828f15c919891102217c968acd37304159d77b3f8f62fc87d6dcc67afb7c8",
-      "tdk": "9e1fc88e88226df71674c7e16f024ee3afec94f46bc5aec6e5e2d87ba9f65ee6",
-      "prose_text": "5a6e09da872e13a060571b97f0f7b9412af998d71f59c8b7bd6efee285b20758",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-06878c6fd634",
-          "01 求职经验"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ],
-        [
-          "section-d1c296c751b1",
-          "03 深度好文"
-        ]
-      ],
-      "media_count": 14,
-      "table_count": 0
-    },
     "articles/wx-2247486027-1/index.html": {
       "schema": "2da5c095138bd5c2f451ed9b26c2c71522860d2dc27544a2894c3d8f3a61fc24",
       "tdk": "17b7eea6abd577a2f29098bc118591861f010154abd48e00cbe921ffba2abbb1",
@@ -1881,31 +1342,6 @@
       "media_count": 14,
       "table_count": 0
     },
-    "articles/wx-2247486286-3/index.html": {
-      "schema": "c9f6ad80bac98d1cc81ce6b19b08e9d73cfb349f046f6bdb8e9a7e82328e826e",
-      "tdk": "99087b121ad216ef0b56d015441af52382f51cc8f293745cbbf886c9a7726166",
-      "prose_text": "c4bdbf0a435ea5f4313824bc27f297718cba364726905e90beb5cda8da69a493",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-06878c6fd634",
-          "01 求职经验"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ],
-        [
-          "section-d1c296c751b1",
-          "03 深度好文"
-        ]
-      ],
-      "media_count": 14,
-      "table_count": 0
-    },
     "articles/wx-2247486325-1/index.html": {
       "schema": "364dfd90eea9655b3d3ca532e48c0e63c7f8ac4662795a1c03f845e5fcba1dd6",
       "tdk": "163cf48b018195366c90e8a9f3ff5e44e6725d09a9b88a650db8fbab38eef2b9",
@@ -1991,14 +1427,6 @@
       "media_count": 40,
       "table_count": 0
     },
-    "articles/wx-2247486486-2/index.html": {
-      "schema": "86630c3a59a2e758fa81c968ada64b27b99e248d9c141fb67b3849a6d7b60b03",
-      "tdk": "a18f71b2e58b8a581b8133ff33af0e71f6f940cb4dd62c60b7273e1f2eb21950",
-      "prose_text": "cccdf18cf4b2f14c7ebed8fe3b578c5b8c58640d1c85ab150a3dea1a001b1c1a",
-      "heading_anchors": [],
-      "media_count": 14,
-      "table_count": 0
-    },
     "articles/wx-2247486488-1/index.html": {
       "schema": "296e009c80eaad296e87b276184349ec82ece2643e5fbd7676984e70e25b0ce9",
       "tdk": "c1f84275177d9700cf2a22e47290cc15d276630570aeee63b31f15c1460e5dbd",
@@ -2034,27 +1462,6 @@
         ]
       ],
       "media_count": 16,
-      "table_count": 0
-    },
-    "articles/wx-2247486665-1/index.html": {
-      "schema": "dbc9b0fd6f58fa06f19610f641e7c7eeea3910b2ecc33a3a34ac329aa5dd3a4c",
-      "tdk": "d5139cf41408cb29cebf8f9f0467b1887089fc03b6b95e2978001381071cd95f",
-      "prose_text": "e41138f1e9a291b418f3c50a8faa957d2c1b508360d1c7c14a1eafb5c4eec02d",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-1ef4aaf25c43",
-          "01 学员经验"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ]
-      ],
-      "media_count": 14,
       "table_count": 0
     },
     "articles/wx-2247486665-2/index.html": {
@@ -2204,27 +1611,6 @@
       "media_count": 14,
       "table_count": 0
     },
-    "articles/wx-2247486887-3/index.html": {
-      "schema": "8c5c3c930bbccdf86ff000fa2b1ce661e1f3b2b927a066bb4e0f295078eed247",
-      "tdk": "7fc8c2456b1fb088662ea1a8e8f6e244cf40b763756c636b4563987ed20eb5c9",
-      "prose_text": "2f41b7063b3bd27cfa735efd67bee11720ee0b9c70cb8a0aec9831ac2963638a",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
-    },
     "articles/wx-2247486922-3/index.html": {
       "schema": "ca9afe649dd7633f9052b0b72b7ae49f6bca63543669cd5254e0eae080d72b33",
       "tdk": "b0b324eaed529ba633742ee6442329c33467a29beef871868c2a8f5e10dfee0e",
@@ -2330,27 +1716,6 @@
       "media_count": 9,
       "table_count": 0
     },
-    "articles/wx-2247487036-1/index.html": {
-      "schema": "a801d9fd02612ac973e538f22a98f61c8148c7f38006acd2a176ef488dbe1c50",
-      "tdk": "6d389a0bad0836087bccfe66c38715b8c466e518edf91c4e1afc86fa56782cac",
-      "prose_text": "946176ba2bc15122440c2cb27fdbe20b6ad1e850d10ed57d754d36ec0b5f6df4",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
-    },
     "articles/wx-2247487036-2/index.html": {
       "schema": "e20d29e8197770781bc1b8a9cd793af7650404bc8d5f43662ba19f1bc280ef1c",
       "tdk": "336d883e8583c284bd4a68fc32d18bd410584a7ed3ce949e9375b35a8d1ef76d",
@@ -2454,27 +1819,6 @@
         ]
       ],
       "media_count": 7,
-      "table_count": 0
-    },
-    "articles/wx-2247487168-4/index.html": {
-      "schema": "ab5f9ff9441b6a5a8d4425086a77840285b40ba0804078aaaa929ffa6bf27ce8",
-      "tdk": "3177c4183a480e06870464125375a1511dcd2c90d1b7a1b0f7a74d5f87719cd8",
-      "prose_text": "64fcc4a6d15984707b2a3a7bce4d3dfabe0fa791f42b32f0386b5c54f4bc9971",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ]
-      ],
-      "media_count": 13,
       "table_count": 0
     },
     "articles/wx-2247487191-1/index.html": {
@@ -2603,27 +1947,6 @@
       "media_count": 3,
       "table_count": 0
     },
-    "articles/wx-2247487289-2/index.html": {
-      "schema": "261c2c5617b436d553f5db33e91950faf4b94703be202ffb50b3067f02ac94a1",
-      "tdk": "055ff2bde7f4a99b0325fa79103040b7553c369655853ce5263bf7d67e3cf6a9",
-      "prose_text": "d643fa23eb4708400b4bbce8ed063f22120f354c0bdde0cc347929e49036ce7e",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ],
-        [
-          "section-422b67a57cb9",
-          "02 公开课系列"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
-    },
     "articles/wx-2247487326-1/index.html": {
       "schema": "429df8848bccdfee8162e9ab4f51764a70781e5d26428cc969dadee2fee4f876",
       "tdk": "220c4d5f8001ed651277e6b5c42cdff9dcccdb20c865732717b4d1db65c61920",
@@ -2643,23 +1966,6 @@
         ]
       ],
       "media_count": 97,
-      "table_count": 0
-    },
-    "articles/wx-2247487385-1/index.html": {
-      "schema": "be808688fc9ac0b012ca40f949cf7814d70ca8c27faeda565385eda330595320",
-      "tdk": "84c1f209f1247e8d61076fda3661abf27161119283a3bfffea63929df2794f55",
-      "prose_text": "8839101bd6b0a23122c65c496e72e66da7ef0c8352a8910d8ce2d63590be10d7",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 13,
       "table_count": 0
     },
     "articles/wx-2247487386-1/index.html": {
@@ -2764,23 +2070,6 @@
       "media_count": 4,
       "table_count": 0
     },
-    "articles/wx-2247487597-3/index.html": {
-      "schema": "1a2ee508de42d374e05802547bf130a40b058427e2480a30f3e04302345072f0",
-      "tdk": "22c664bc4423d4c99f8706bff26db8d9253a2466e5c2c70c61c283c7492464fc",
-      "prose_text": "71356ee06324c282f6c7dacb3d3de08391c72793f5dcbb55b1977496a7fd6aa5",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
-    },
     "articles/wx-2247487616-1/index.html": {
       "schema": "213c617aec121ad91ab42236469e15bcb9839d712c829bf331c79b6e40e33abd",
       "tdk": "1062bdf3b4565fc876fc71953bcb1f6222fc9bede81a165186fee9db4b1b2634",
@@ -2796,40 +2085,6 @@
         ]
       ],
       "media_count": 3,
-      "table_count": 0
-    },
-    "articles/wx-2247487616-2/index.html": {
-      "schema": "b4fa091d4fb5e5a1cbe6b2a1a72a47f7c6317f810f1d61337bbf9e85d9a2e633",
-      "tdk": "b4487378506dae2c6f51801b113a54af596e2fbf0a1942a29f089bf810578a85",
-      "prose_text": "85430db4bb806bc74e97a115b0e3f88b7df36a5d6f5de5fbeef1d19129125f3f",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
-    },
-    "articles/wx-2247487629-1/index.html": {
-      "schema": "c68852db9e5555919fdbc89eeada9328778eefacb76a241900dffa5fdb1a0f61",
-      "tdk": "417b5a501abf6cecad70c6b5e07e3b43e663a6093e9d9f53dab6f1a296dd154d",
-      "prose_text": "423ceacef1bf07783d913d25c8adce8c6c3117d2a8ed233bc1269ab38a20e067",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 13,
       "table_count": 0
     },
     "articles/wx-2247487677-1/index.html": {
@@ -2929,40 +2184,6 @@
       "media_count": 9,
       "table_count": 0
     },
-    "articles/wx-2247487909-3/index.html": {
-      "schema": "68b180e7993205b8ccd3d01a2817e82d81ca1d1c1069fa9b8138b69d7b13e50e",
-      "tdk": "f182c11f0248944d9bab7804963111ef4eb11fff8449adc3da9fac997a008944",
-      "prose_text": "0b053e790953246c79d518529c5398d47c2c7e943511da534fee76fba44cca6c",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
-    },
-    "articles/wx-2247487922-1/index.html": {
-      "schema": "d7f3075e20fd007d7f367346a56f6ac7c84080cad9034da0c8d74e538f5dd8d8",
-      "tdk": "e3c7be27b8ad837d8f3ecbb7931fc3bc892b103e87428e6b604116bcbd94e8a0",
-      "prose_text": "e651cfe76e4124353a2ab5323402164106680fda4147ce77801e561713e495ac",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
-    },
     "articles/wx-2247487958-1/index.html": {
       "schema": "51d9a0c92fabdb7d563d2993f59312dc0215b08bb2a5d905de9afcbad46df2e3",
       "tdk": "59bafc378297a381c8ec07995180fa91c0bda2fc6d7e4e11db909e8a98ed01b8",
@@ -2997,44 +2218,10 @@
       "media_count": 14,
       "table_count": 0
     },
-    "articles/wx-2247488016-2/index.html": {
-      "schema": "a0b20df940468cc1674800d9768570457bb9e1a9ef6dc10659aa2f30e522de40",
-      "tdk": "89acfe835500bf72e8c830dceb0b97d9ad90c183030630b10f854482b038cab4",
-      "prose_text": "0bcd9521fcc3199d8716b368e9315585b7141bfdd80e8a3378c75f0b85015f1b",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
-    },
     "articles/wx-2247488038-1/index.html": {
       "schema": "f2b4beb707cb1eae840a205720e43ae04767c74e9a37b39458a9205e0df73911",
       "tdk": "b18ca33a38bdd3ac1e0073b972b58e65c6b07e462e4cd400b733dc597c783d38",
       "prose_text": "b44f5e3a4caff3eff9469d0598776cd2fecc8c7a037ba3650b531712ca3aaf40",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
-    },
-    "articles/wx-2247488094-2/index.html": {
-      "schema": "65b661bcf08b19681ef68c2e69b2acb308c23a643ac676ea3655547d00a809b0",
-      "tdk": "5055d1447ee72b24b4dc5c5289f3a2b03f0bbf2d70488cb29ff272650c5fd1bf",
-      "prose_text": "d142577286f693a4a87b124faeee530f02ed1dd62db9ccab5f41a8d636a37aa9",
       "heading_anchors": [
         [
           "section-1f7fcca6f401",
@@ -3144,23 +2331,6 @@
       "media_count": 12,
       "table_count": 0
     },
-    "articles/wx-2247488172-2/index.html": {
-      "schema": "418f588e9077db4335c8cd1be01592f2c1110e63930fda34a38e401728f796ea",
-      "tdk": "4caeb129ad4e24d1b60c9ccfd9a2451c84486d092a709c0e078b1d58c31f4321",
-      "prose_text": "a8497b1028d257ed8f6604d1f58c7ccc6ae1a45a1d6e1e4570ea83c3c2fd5d94",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
-    },
     "articles/wx-2247488330-1/index.html": {
       "schema": "b40a8d6697137ea5a40ee15502b063c1883b279e79221c6bb6b92c88538a9500",
       "tdk": "662d8afa6faa167d5fe96f3931b99da6b5e48a6cc660b90558c28804368a9596",
@@ -3205,23 +2375,6 @@
       ],
       "media_count": 56,
       "table_count": 1
-    },
-    "articles/wx-2247488364-2/index.html": {
-      "schema": "7d55e0c6f7988a8b1c27b6c53c35b57c43b446b3756f28ade375550a4d017ef3",
-      "tdk": "0c8ba587a1f809aeee6f76d119c51d20f4bd54db92ba80adc887ab35fff4624c",
-      "prose_text": "2fdf15e004837b51968ff2ce2dfd72efd8ae436af98c1d69fb9e7eaf6a5642e5",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
     },
     "articles/wx-2247488397-1/index.html": {
       "schema": "829f590b04a01c96c1514928625202fb39fad0d92f74fc90c539e8f1b0aada55",
@@ -3334,40 +2487,6 @@
       "media_count": 19,
       "table_count": 0
     },
-    "articles/wx-2247488666-1/index.html": {
-      "schema": "a60cac4063526042ce0d54075344a136778bc18895748344123e0142c5e51967",
-      "tdk": "84d9332e31fb80081093c47cda4a3f18b233233bbb0cc3c85267f8374a030d8d",
-      "prose_text": "281a0f6784312fc0c118d10f84b3389c7fcd9a8fa249443a3cb98a1f3b1cfcd3",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
-    },
-    "articles/wx-2247488684-1/index.html": {
-      "schema": "5e6153a4dab487e8b5c3005130ed20d3d19a34bb25485f9d7538a0aab21cfa81",
-      "tdk": "7eccb29eee88770c061d8068054a4b0c1bcc4941d057b96f9e30e576cb27856a",
-      "prose_text": "96145aa1f8a007699ebbfc8b228aa4e7199b95a9e026f57fa09f2dd989d20d23",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
-    },
     "articles/wx-2247488726-1/index.html": {
       "schema": "58ec5d4d8345f4aa92669b69d0e61eae9e5ae83df459f1e5fc247a2b4c002b88",
       "tdk": "cdcac169b63e3d22f856ce1a847ea9df702ef6cf4dea2d409ab220dac3f3b404",
@@ -3435,23 +2554,6 @@
       "media_count": 19,
       "table_count": 0
     },
-    "articles/wx-2247488751-2/index.html": {
-      "schema": "2a1f6af15fe2971d8d35dcfb0322d0a8fc2d410136b97b9f48f5b8b0c44b73cc",
-      "tdk": "18d008d828476a1b9175719b1d82fe4223f36ed29ca36ab12e876083c63f176e",
-      "prose_text": "893629bab412e988cec16cb09807361d93cdc83444bf695f6e51684325a717ea",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 13,
-      "table_count": 0
-    },
     "articles/wx-2247488775-1/index.html": {
       "schema": "ed183403514762df8dd957118eec48c1abd5f60ba78cbbdacf7883d0728fd75a",
       "tdk": "8560170686e9c8b19dfbf2541f9930270c41a99148be0a158cc4f6ce4ddd000b",
@@ -3488,23 +2590,6 @@
         ]
       ],
       "media_count": 18,
-      "table_count": 0
-    },
-    "articles/wx-2247488815-1/index.html": {
-      "schema": "b43c5cd18d55b320ef755295315ad719c4ef1db96d820058e913a175122f7701",
-      "tdk": "cea9b4842efa8240f207a6f7c1539fcf5e0a65bdfb33b68fafc61d6cadd95788",
-      "prose_text": "6f9e7765e637d766d8df2d6855ca64660aa87389b13831bafb7427a636fd988a",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 13,
       "table_count": 0
     },
     "articles/wx-2247488820-1/index.html": {
@@ -3560,23 +2645,6 @@
         ]
       ],
       "media_count": 16,
-      "table_count": 0
-    },
-    "articles/wx-2247488895-2/index.html": {
-      "schema": "fc7f67fcdfd801353ed2efa4ffd4aad11a52044c2e931cc752f393f9fc8d3d87",
-      "tdk": "360f985aca38cdd5349284a61525b9a994f4e4ace82755057d861e11c936f6f7",
-      "prose_text": "f74330c24edf35ef715eee6af71fb8e5040b8077d565e731ee030e1c268015d7",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 13,
       "table_count": 0
     },
     "articles/wx-2247488919-1/index.html": {
@@ -3718,23 +2786,6 @@
       "media_count": 15,
       "table_count": 1
     },
-    "articles/wx-2247489099-2/index.html": {
-      "schema": "8339f8cffb878aee81d14334eeda33d38a061e84bdd52fd50b7547514818db74",
-      "tdk": "0ae662f578599ad83bd27713a33fbe2003432e0417c63156658f680da640f695",
-      "prose_text": "1f1990f8624ec2e45b51e978a32c3f3a008cb316857cd072c41e4ebd0d074bb9",
-      "heading_anchors": [
-        [
-          "section-1f7fcca6f401",
-          "历史文章"
-        ],
-        [
-          "section-db2f2c7561f1",
-          "01 offer经验谈"
-        ]
-      ],
-      "media_count": 15,
-      "table_count": 0
-    },
     "articles/wx-2247489165-1/index.html": {
       "schema": "249f272c63aa090145b85063048fff89e8db02c5b207a1a2fece943166b384a3",
       "tdk": "cae0bf1a2544bd54044778f06370a997d6373541a9fb8447c4ebc4578c5f7c3f",
@@ -3767,22 +2818,6 @@
         ]
       ],
       "media_count": 14,
-      "table_count": 0
-    },
-    "articles/wx-2247489313-4/index.html": {
-      "schema": "22cc406bda0f82280fadc7247437e582b16b6e5bbdc7ef8066664fb904c06616",
-      "tdk": "f83b66ff4ff8f2d1f29754658f43b37cf9ad36fa96597c16923fea0b6d3a5948",
-      "prose_text": "5227b540fe6fd1f79a07f98f05d88bf0e5c1d18419c9a0b0338bece128e2be6c",
-      "heading_anchors": [],
-      "media_count": 20,
-      "table_count": 0
-    },
-    "articles/wx-2247489341-1/index.html": {
-      "schema": "ed668d1f474ac04e2ba7e60782846fbca606d349801859a1147e5928a5d1db32",
-      "tdk": "af154de3a2a857870c0bb4556480a3c309ac5e5b53e3cd21fb1ad9e59d9a5852",
-      "prose_text": "9074a52cbcd4fe52a602745fe6f37d073ca42cd4437064c0b5404cbcd28733e0",
-      "heading_anchors": [],
-      "media_count": 18,
       "table_count": 0
     },
     "articles/wx-2247489391-1/index.html": {
@@ -3851,28 +2886,12 @@
       "media_count": 18,
       "table_count": 0
     },
-    "articles/wx-2247489455-1/index.html": {
-      "schema": "016640682ff36d4bdea90449a54096903b4ec92291c2174248be27aede5f46e4",
-      "tdk": "54ff4480d6ea5936a29d7d6f48d74e7fe130ca0003dbf43ecd856170deed637a",
-      "prose_text": "93f190dbdd2e292e73654b2e9ab9d6c924b2aedcd2f78040026ee593b5bda22b",
-      "heading_anchors": [],
-      "media_count": 19,
-      "table_count": 0
-    },
     "articles/wx-2247489510-1/index.html": {
       "schema": "9ebf772a97f0eb99d5dce7d0fd5184fa0611ee5cfd7cfeca4bd9f57efd62205f",
       "tdk": "7848a119bedd9820575a7987c81051525078c7794cadd7dd90918253aef6530d",
       "prose_text": "e3f98cfd48464a6c4d3c2c107580c52964662e35ab26d39e22027d6bda61950c",
       "heading_anchors": [],
       "media_count": 20,
-      "table_count": 0
-    },
-    "articles/wx-2247489510-2/index.html": {
-      "schema": "9ef4782cc8de7857074e5e87c5caa8f81024a12bfc9e56a70e21b8e7ddd84cac",
-      "tdk": "8b81aa86782b618e9814c9a822c3697f43b456caed9308c07efd3084a2ea4928",
-      "prose_text": "7cd19f8b109a60be7992c7783e9f389ccd9909a614239aaac4226908b40a3eb8",
-      "heading_anchors": [],
-      "media_count": 17,
       "table_count": 0
     },
     "articles/wx-2247489610-1/index.html": {
@@ -3913,14 +2932,6 @@
       "prose_text": "1ea6e60686c8b0d324a59f30647e168fba9fb6967e36604c98262a7ec8b0e6b7",
       "heading_anchors": [],
       "media_count": 13,
-      "table_count": 0
-    },
-    "articles/wx-2247489793-1/index.html": {
-      "schema": "5ac97c9bfbcb1f3feb33445c2a46116c7be855798832ee289ceaef8f51f6b541",
-      "tdk": "347d99e8de788cd23d38b2ad7cf2ae942557f94721461b5f12c36a3f56e303b3",
-      "prose_text": "5c3ef653eff0090505628d95e4e91cb8548b025b72fb7b1cc6ee79c05d6d9796",
-      "heading_anchors": [],
-      "media_count": 35,
       "table_count": 0
     },
     "articles/wx-2247489793-2/index.html": {
@@ -3993,14 +3004,6 @@
       "prose_text": "5901a9631d327698648e738cb8724927be9f64b30de0beb955919c4227fe65b3",
       "heading_anchors": [],
       "media_count": 33,
-      "table_count": 0
-    },
-    "articles/wx-2247489942-2/index.html": {
-      "schema": "466d1ed1318400941a87b1c0bb319e4d905826e398cbdb073d99b5963939f6f1",
-      "tdk": "4244ec1f342cba004fe53800421f63f2ff2853d2316a6da52b742e8a98aef836",
-      "prose_text": "f85a21eb3d8e7e35eb6d3c7230860b5ea298e6efb3bc195444427f80ca9f569d",
-      "heading_anchors": [],
-      "media_count": 12,
       "table_count": 0
     },
     "articles/wx-2247489947-1/index.html": {
@@ -4306,14 +3309,6 @@
       "media_count": 24,
       "table_count": 0
     },
-    "articles/wx-2247490081-2/index.html": {
-      "schema": "637087284e4d28054024b6202099f7fd35ac30cf4257f68fb6a9c4b339800957",
-      "tdk": "3baa9596ffdfe141e26802db11c1069e10246e3078f291c2d08acff7a5ddca66",
-      "prose_text": "323a7e4d2735db50385cac60996c7ac48445047f0e5277858ebd93ee8fc3ea8b",
-      "heading_anchors": [],
-      "media_count": 24,
-      "table_count": 0
-    },
     "articles/wx-2247490088-1/index.html": {
       "schema": "34f1602171f2811ccda4ed090d37d8404d5e9830d74c17bde5438feb0824bf04",
       "tdk": "a30111d8de621c3db7fd566c8e5273ef3375ced161da0d85b027d072574bda72",
@@ -4421,14 +3416,6 @@
         ]
       ],
       "media_count": 23,
-      "table_count": 0
-    },
-    "articles/wx-2247490139-2/index.html": {
-      "schema": "46c325210f25e6112a00b0a8bf0352d8949026ee5fa2b169d8a60d783a545523",
-      "tdk": "db5528b0fea12bc2c6ee72da1035387c17e69419e83e2db174b978d9b27e5221",
-      "prose_text": "90e14406f67d769ba7ecb8b8b189031f31062804558d0bb0bcb4465b2a72b14f",
-      "heading_anchors": [],
-      "media_count": 24,
       "table_count": 0
     },
     "articles/wx-2247490152-1/index.html": {
@@ -4560,14 +3547,6 @@
       "prose_text": "697da6593ecf49e7709dd538fdce973d6b317fceafad80907b14c0267fb8e8ca",
       "heading_anchors": [],
       "media_count": 19,
-      "table_count": 0
-    },
-    "articles/wx-2247490439-1/index.html": {
-      "schema": "873ec7e76eb6f09decbb5f2096051e34e8faa598625a6d8febca6797af7713f9",
-      "tdk": "ee829118b9a01ec1d24b376da4260e676107d9da3056445b78a39b24941db566",
-      "prose_text": "b01e2724b6d3e404bfd4a87acdf41e2b536a77f14a73933bc0b957cf793b8774",
-      "heading_anchors": [],
-      "media_count": 20,
       "table_count": 0
     },
     "articles/wx-2247490563-1/index.html": {
@@ -4724,14 +3703,6 @@
       "media_count": 29,
       "table_count": 0
     },
-    "articles/wx-2247490974-2/index.html": {
-      "schema": "581b8dea103df527ea6ca421951516859d360b2f26104585f2009d4eee20fcb4",
-      "tdk": "12ace8f3b1a0ad130a9d5cce69de0e6a3e4e51475494a4c5746214c10429d525",
-      "prose_text": "e0b7e2b2376f2763fc42fbf11b0421412d1c571f9ece487ed84e8a4a898b7ee6",
-      "heading_anchors": [],
-      "media_count": 18,
-      "table_count": 0
-    },
     "articles/wx-2247491027-1/index.html": {
       "schema": "1d6914acd259d2cc93ac9c15e78fb98c53cf149a4ce7900abe5e89f60031deb6",
       "tdk": "d17f6d9f930b5b545b5952d47ff2b912bbd993854c395c278006e38c6fa0d7d4",
@@ -4746,14 +3717,6 @@
       "prose_text": "c5ab17db49f83e19ca0f28c8f5e087e51d5b6e0f4af86d7c271ce957417ef35f",
       "heading_anchors": [],
       "media_count": 25,
-      "table_count": 0
-    },
-    "articles/wx-2247491083-1/index.html": {
-      "schema": "fcfef97d6a221e9728d01289a781f6c98e2b783bccccfd191a4311c2991f6358",
-      "tdk": "f582a82d12d96261fa66f828c1daabcd51d13b5e74fd7a2558076744f3004a87",
-      "prose_text": "3753f56b2e5bf65b0e2bc458acaa157982e57090df3925282b77dd27c09f05cd",
-      "heading_anchors": [],
-      "media_count": 18,
       "table_count": 0
     },
     "articles/wx-2247491085-1/index.html": {
@@ -4829,14 +3792,6 @@
       "media_count": 11,
       "table_count": 0
     },
-    "articles/wx-2247491129-1/index.html": {
-      "schema": "667cf743a3154228116642777c0552e536226c94446ee4051e58a604f9bbf202",
-      "tdk": "ebb488c6da0d8dc2dd761b543a30299a71efa011de14917ba15d1ddfa15e7749",
-      "prose_text": "b00b543443c118ad4e1e63f7f967048ec4f8dcfaf447f520e7cc60dd86bc6c65",
-      "heading_anchors": [],
-      "media_count": 17,
-      "table_count": 0
-    },
     "articles/wx-2247491132-1/index.html": {
       "schema": "d8da271f36a4ededfece54c854d2b131a2ee976d19ff83391b62a8af96ddf521",
       "tdk": "773500301c6938d18964a8c1661c02846f784cc652d4dab071c471364d6fba07",
@@ -4888,22 +3843,6 @@
         ]
       ],
       "media_count": 15,
-      "table_count": 0
-    },
-    "articles/wx-2247491190-1/index.html": {
-      "schema": "7e11c56af56f493f8ec738cb4b5a0a425c6d061b2f36df1ff41598ccfb572ed4",
-      "tdk": "b3ce1037f4cb57190258e3bb0630978304d4acd87dde97d6f54eb0a1e8a631e0",
-      "prose_text": "25cf80af9f93de3a844cf00cf4ee84962049608784ce8db9227e62b50acae25f",
-      "heading_anchors": [],
-      "media_count": 17,
-      "table_count": 0
-    },
-    "articles/wx-2247491190-2/index.html": {
-      "schema": "67f6ab480345917cdd0b6836847b3b25e9c8e57df7ce2f36b3392f9e7e1f4347",
-      "tdk": "510eab6eaa88813892f0b510441d51947464ec1471a368dd715ee27b76cc90ba",
-      "prose_text": "4fd1989304a49387e3d0141774b9792c95fa3eb41cdfa538132b9293f472abfe",
-      "heading_anchors": [],
-      "media_count": 17,
       "table_count": 0
     },
     "articles/wx-2247491238-1/index.html": {
@@ -6745,9 +5684,33 @@
       ],
       "media_count": 0,
       "table_count": 0
+    },
+    "articles/ai-pm-city-comparison/index.html": {
+      "schema": "18bc30821a4b026cd51e51c4f88a3258c3db8910f3d1173e168076b8a45160d6"
+    },
+    "articles/ai-pm-daily-work/index.html": {
+      "schema": "fb35c4f69d76a16ac979554b58d97856b27487f4edd46b6531d683915171ad8f"
+    },
+    "articles/ai-pm-hiring-company-types/index.html": {
+      "schema": "d9e61596e7646159945e17d03be5e069a0294ad559de1be79acfbf93ce4f8fad"
+    },
+    "articles/ai-pm-interview-competencies/index.html": {
+      "schema": "332e9f839d8f57f824083fc666db7955033b1db98cc2a42fc06ed9974abcccdf"
+    },
+    "articles/ai-pm-large-vs-small-companies/index.html": {
+      "schema": "32d519e992e97e23d719535b0fdff0ae20aa6c1f98a05dfc2befa02ce6a39342"
+    },
+    "articles/ai-pm-project-learning-path/index.html": {
+      "schema": "9bf51dc572d61032c5dce58a2f311d374489c68300b52eceb3ede10ff8bcc1af"
+    },
+    "articles/ai-pm-salary-factors/index.html": {
+      "schema": "d55cea3947d2c99ef44cfa8de28eb26478c1db4261bf6bdf358f602065ae747e"
+    },
+    "articles/pm-career-company-choice/index.html": {
+      "schema": "ac876e064f46fa74f956451741d5a71d069d9730e92b5b10c996fe6fc070f8ad"
     }
   },
-  "release_sha256": "437418135b581a1674be10d670297f623826189da8463ecd0283d09637f82c54",
-  "word_schema_sha256": "70b4ee0a4b570d302ac2630cb89cccf92a5518131f9c3234192b9466b30a8c89",
+  "release_sha256": "707791238f36ee36e8405712481464612583b9175ccb48ba85783d2c2b72040c",
+  "word_schema_sha256": "88f9183feb9adc450f1ea9d0fda62af5f3fc3431621278cad02d106b9da7cf58",
   "editorial_article_count": 51
 }

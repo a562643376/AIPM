@@ -16,10 +16,10 @@ keywords:
 category: practice
 subcategory: cases
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 2
+revision: 3
 entities:
 - entity-yane-lab
 - entity-product-manager
@@ -61,14 +61,14 @@ mention_entities:
 - entity-knowledge-base
 - entity-product-design
 - entity-requirement-analysis
-scheduled_at: '2026-12-08'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 过去，我们往往通过一个人能够完成怎样的工作，来理解他拥有怎样的专业能力。
 
 程序员开发的软件、设计师完成的作品、产品经理推动实现的产品，都在一定程度上记录着他们的专业积累。

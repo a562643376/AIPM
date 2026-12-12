@@ -463,26 +463,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247491238
   attribution: 言e实验室
-- id: source-wx-2247491190-2
-  title: 12月第3周｜AI行业一周新闻速览
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247491190&idx=2&sn=fb8900a49de62c1d6492bae8d3170918
-  type: wechat
-  published_at: '2025-12-30'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247491190
-  attribution: 言e实验室
-- id: source-wx-2247491190-1
-  title: 12月第4周｜AI行业一周新闻速览
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247491190&idx=1&sn=4f6f0add79494043df7e9bfcb03ba777
-  type: wechat
-  published_at: '2025-12-30'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247491190
-  attribution: 言e实验室
 - id: source-wx-2247491139-1
   title: 叮咚！你的圣诞礼物已送达
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247491139&idx=1&sn=77427463375ad39f6463ce7bf62c3616
@@ -502,16 +482,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247491132
-  attribution: 言e实验室
-- id: source-wx-2247491129-1
-  title: 12月第2周｜AI行业一周新闻速览
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247491129&idx=1&sn=60cd8f8c840074e2ef6cc98be05c4a31
-  type: wechat
-  published_at: '2025-12-17'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247491129
   attribution: 言e实验室
 - id: source-wx-2247491085-2
   title: “资讯焦虑”到“认知升级”：AI产品经理的必修课
@@ -533,16 +503,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247491085
   attribution: 言e实验室
-- id: source-wx-2247491083-1
-  title: 12月第1周｜AI行业一周新闻速览
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247491083&idx=1&sn=50aabd7cd6100381a1674eeb14ecf8ad
-  type: wechat
-  published_at: '2025-12-10'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247491083
-  attribution: 言e实验室
 - id: source-wx-2247491027-2
   title: offer攻略 25| 0基础入行如何拿到AI行业心动的offer
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247491027&idx=2&sn=cc2da4f57c23221a7910bdde06962214
@@ -562,16 +522,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247491027
-  attribution: 言e实验室
-- id: source-wx-2247490974-2
-  title: 11月第4周｜AI行业一周新闻速览
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247490974&idx=2&sn=d9632e6a543a15b31784dacb9b89617d
-  type: wechat
-  published_at: '2025-12-01'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247490974
   attribution: 言e实验室
 - id: source-wx-2247490974-1
   title: 10-11月学员喜报：Offer爆发，薪资3倍+逆袭大厂！
@@ -693,16 +643,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247490563
   attribution: 言e实验室
-- id: source-wx-2247490439-1
-  title: AIGC产品经理周报资讯｜10月27日-11月02日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247490439&idx=1&sn=2d4cd5c81c580d4b3384d605e7c9eb49
-  type: wechat
-  published_at: '2025-11-02'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247490439
-  attribution: 言e实验室
 - id: source-wx-2247490420-1
   title: 活动回顾｜AI呦喂，北京！我感觉奇迹就要发生了
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247490420&idx=1&sn=6ab1697d231f4a5ac2ede652b9cf06eb
@@ -813,16 +753,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247490152
   attribution: 言e实验室
-- id: source-wx-2247490139-2
-  title: AIGC产品经理周报资讯｜8月4日-8月10日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247490139&idx=2&sn=4b4c14a97b013351f22c29f7237c048e
-  type: wechat
-  published_at: '2025-08-10'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247490139
-  attribution: 言e实验室
 - id: source-wx-2247490139-1
   title: '8月18日: Pi将下线永久会员'
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247490139&idx=1&sn=a5b74e5f03dc58ca9cdb4c4c3ba40707
@@ -852,16 +782,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247490088
-  attribution: 言e实验室
-- id: source-wx-2247490081-2
-  title: AIGC产品经理周报资讯｜7月21日-7月27日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247490081&idx=2&sn=918e021c4157191f431df32ff86b6290
-  type: wechat
-  published_at: '2025-07-27'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247490081
   attribution: 言e实验室
 - id: source-wx-2247490081-1
   title: AIGC求职资讯｜京东2026校园招聘全面启动（含内推码）
@@ -983,16 +903,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247489947
   attribution: 言e实验室
-- id: source-wx-2247489942-2
-  title: AIGC产品经理周报资讯｜6月16日-6月22日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247489942&idx=2&sn=032befdea89691900bbe28952c645ad4
-  type: wechat
-  published_at: '2025-06-24'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247489942
-  attribution: 言e实验室
 - id: source-wx-2247489942-1
   title: 对话玉伯：探讨 AI 如何重塑内容生产全流程
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247489942&idx=1&sn=b29d24e514b1c6811e3b67b93e196bb3
@@ -1083,16 +993,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247489793
   attribution: 言e实验室
-- id: source-wx-2247489793-1
-  title: AI时代，写给创作者的一封维权指南
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247489793&idx=1&sn=3c621cf2526b64935ffcec1d6a423450
-  type: wechat
-  published_at: '2025-05-27'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247489793
-  attribution: 言e实验室
 - id: source-wx-2247489687-1
   title: 周六公开课｜ AIGC产品经理offer背后的故事
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247489687&idx=1&sn=3dab3b530c2486e955043634eb86ad42
@@ -1143,16 +1043,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247489610
   attribution: 言e实验室
-- id: source-wx-2247489510-2
-  title: AIGC产品经理周报资讯｜4月21日-4月27日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247489510&idx=2&sn=78ffb080c5c0819349b2f60316c55188
-  type: wechat
-  published_at: '2025-04-28'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247489510
-  attribution: 言e实验室
 - id: source-wx-2247489510-1
   title: 精彩回顾｜侬好，上海，侬好，AI
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247489510&idx=1&sn=0f1670bf6f6296789ee189dedda0a9a4
@@ -1162,16 +1052,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247489510
-  attribution: 言e实验室
-- id: source-wx-2247489455-1
-  title: AIGC产品经理周报资讯｜4月14日-4月20日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247489455&idx=1&sn=14e51ea0ebf6d610c7f357a43aae61d3
-  type: wechat
-  published_at: '2025-04-20'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247489455
   attribution: 言e实验室
 - id: source-wx-2247489438-2
   title: AI，来不来｜杭州首站，精彩回顾
@@ -1223,26 +1103,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247489391
   attribution: 言e实验室
-- id: source-wx-2247489341-1
-  title: AIGC产品经理周报资讯｜3月17日-3月23日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247489341&idx=1&sn=c570c4eef511b06e70246ead36ab9011
-  type: wechat
-  published_at: '2025-03-24'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247489341
-  attribution: 言e实验室
-- id: source-wx-2247489313-4
-  title: AIGC产品经理周报资讯｜3月03日-3月09日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247489313&idx=4&sn=c9037aad584918f74e87329bc1adcb70
-  type: wechat
-  published_at: '2025-03-09'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247489313
-  attribution: 言e实验室
 - id: source-wx-2247489313-1
   title: 实测Manus 8小时，深度挖掘Agent的秘密
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247489313&idx=1&sn=9ded91c1e0c60fb5cad032a6c2b88846
@@ -1272,16 +1132,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247489165
-  attribution: 言e实验室
-- id: source-wx-2247489099-2
-  title: AIGC产品经理周报资讯｜2月17日-2月23日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247489099&idx=2&sn=f5210662b818d60a1b627c1616714654
-  type: wechat
-  published_at: '2025-02-25'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247489099
   attribution: 言e实验室
 - id: source-wx-2247489099-1
   title: DeepSeek R1 最新全面综述，近两个月的深度思考！
@@ -1353,16 +1203,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247488919
   attribution: 言e实验室
-- id: source-wx-2247488895-2
-  title: AIGC产品经理周报资讯｜12月13日-1月19日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247488895&idx=2&sn=5de00fd62953d2c3f5d97f0bd3a254bb
-  type: wechat
-  published_at: '2025-01-20'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247488895
-  attribution: 言e实验室
 - id: source-wx-2247488895-1
   title: AI作图，拯救“职场牛马”
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247488895&idx=1&sn=621587943471021a43ced40cd722f5a7
@@ -1393,16 +1233,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247488820
   attribution: 言e实验室
-- id: source-wx-2247488815-1
-  title: AIGC产品经理周报资讯｜12月30日-1月05日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247488815&idx=1&sn=c88c00162580b26273723f7e69c155e5
-  type: wechat
-  published_at: '2025-01-06'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247488815
-  attribution: 言e实验室
 - id: source-wx-2247488775-2
   title: 为什么你的Agent还是个Chatbot？
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247488775&idx=2&sn=d7509108fa3028444f006304003941a7
@@ -1422,16 +1252,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247488775
-  attribution: 言e实验室
-- id: source-wx-2247488751-2
-  title: AIGC产品经理周报资讯｜11月23日-12月29日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247488751&idx=2&sn=167705b5f084a0500f9fb4e3fc0004f7
-  type: wechat
-  published_at: '2024-12-29'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247488751
   attribution: 言e实验室
 - id: source-wx-2247488751-1
   title: 久等了，全球首份可对话的东方命理报告，正式与大家见面
@@ -1462,26 +1282,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247488726
-  attribution: 言e实验室
-- id: source-wx-2247488684-1
-  title: AIGC产品经理周报资讯｜11月16日-12月22日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247488684&idx=1&sn=1d4c7dd4c1e1b8dfe26aea5cc904da21
-  type: wechat
-  published_at: '2024-12-23'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247488684
-  attribution: 言e实验室
-- id: source-wx-2247488666-1
-  title: AIGC产品经理周报资讯｜11月09日-12月15日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247488666&idx=1&sn=2d5ef0f2f9614c1db645e84b524d3915
-  type: wechat
-  published_at: '2024-12-16'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247488666
   attribution: 言e实验室
 - id: source-wx-2247488616-1
   title: 第5、6次打卡结算：最后结算，Agent top6 有趣大总结！！！
@@ -1553,16 +1353,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247488397
   attribution: 言e实验室
-- id: source-wx-2247488364-2
-  title: AIGC产品经理周报资讯｜11月18日-11月24日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247488364&idx=2&sn=06317e8baa7f9c0f416dda192263be0b
-  type: wechat
-  published_at: '2024-11-24'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247488364
-  attribution: 言e实验室
 - id: source-wx-2247488330-1
   title: 万字实践教程，全面入门 Coze 工作流｜用 Coze 打造 AI 精读专家，复刻 10 万粉公众号的创作生产力
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247488330&idx=1&sn=185131bfaf59e1257b6d17d7bd9d63eb
@@ -1572,16 +1362,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247488330
-  attribution: 言e实验室
-- id: source-wx-2247488172-2
-  title: AIGC产品经理周报资讯｜11月11日-11月17日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247488172&idx=2&sn=a43959d93d105c8c15cd5d70c44bcdda
-  type: wechat
-  published_at: '2024-11-18'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247488172
   attribution: 言e实验室
 - id: source-wx-2247488172-1
   title: 大道至简，提示词的进化之路 | 2024总结
@@ -1623,16 +1403,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247488096
   attribution: 言e实验室
-- id: source-wx-2247488094-2
-  title: AIGC产品经理周报资讯｜11月04日-11月10日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247488094&idx=2&sn=124188d79735c773adfeaf2c9a862bf8
-  type: wechat
-  published_at: '2024-11-11'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247488094
-  attribution: 言e实验室
 - id: source-wx-2247488038-1
   title: 口袋AI：五分钟把世界知识装进口袋
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247488038&idx=1&sn=6bd7a97da90156a66ab360da8120815b
@@ -1642,16 +1412,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247488038
-  attribution: 言e实验室
-- id: source-wx-2247488016-2
-  title: AIGC产品经理周报资讯｜10月28日-11月03日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247488016&idx=2&sn=67fedef2c8e7e0edf2d3e9845c43fdbd
-  type: wechat
-  published_at: '2024-11-04'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247488016
   attribution: 言e实验室
 - id: source-wx-2247488016-1
   title: 超级盘点丨YC S24 200+ AI 项目详细整理
@@ -1672,26 +1432,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247487958
-  attribution: 言e实验室
-- id: source-wx-2247487922-1
-  title: AIGC产品经理周报资讯｜9月21日-10月27日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247487922&idx=1&sn=fd76ba02999a630e0dd96303a1f5c039
-  type: wechat
-  published_at: '2024-10-27'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247487922
-  attribution: 言e实验室
-- id: source-wx-2247487909-3
-  title: AIGC产品经理周报资讯｜9月14日-10月20日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247487909&idx=3&sn=650d19d6a1392126e79b3f934eabca5d
-  type: wechat
-  published_at: '2024-10-23'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247487909
   attribution: 言e实验室
 - id: source-wx-2247487909-2
   title: 周末吃个某节的瓜，官方实锤来了！
@@ -1743,26 +1483,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247487677
   attribution: 言e实验室
-- id: source-wx-2247487629-1
-  title: AIGC产品经理周报资讯｜9月07日-10月13日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247487629&idx=1&sn=08b6631f810a4cbf9aac3ce9d75346d5
-  type: wechat
-  published_at: '2024-10-13'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247487629
-  attribution: 言e实验室
-- id: source-wx-2247487616-2
-  title: AIGC产品经理周报资讯｜9月30日-10月06日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247487616&idx=2&sn=e4e26fd59274a782bc9cdae1d6cc39bd
-  type: wechat
-  published_at: '2024-10-06'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247487616
-  attribution: 言e实验室
 - id: source-wx-2247487616-1
   title: OFFER攻略 10| 深度解读：“背调” 那些事儿
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247487616&idx=1&sn=97c2ddf41beb5eec2a4496d272ce64f4
@@ -1772,16 +1492,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247487616
-  attribution: 言e实验室
-- id: source-wx-2247487597-3
-  title: AIGC产品经理周报资讯｜9月23日-9月29日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247487597&idx=3&sn=ece0a35c44773ab2d1c08118be5b7d67
-  type: wechat
-  published_at: '2024-09-30'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247487597
   attribution: 言e实验室
 - id: source-wx-2247487597-2
   title: 「星有灵犀-AI短剧创作大赛」
@@ -1843,16 +1553,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247487386
   attribution: 言e实验室
-- id: source-wx-2247487385-1
-  title: AIGC产品经理周报资讯｜9月16日-9月22日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247487385&idx=1&sn=d5738c36fceb50eae94928ec7005d3f7
-  type: wechat
-  published_at: '2024-09-22'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247487385
-  attribution: 言e实验室
 - id: source-wx-2247487326-1
   title: AI产品经理指南| 面试了100位AI产品经理后的心得总结
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247487326&idx=1&sn=15b3a34f8a86bc9d5c99b3970e7b1256
@@ -1862,16 +1562,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247487326
-  attribution: 言e实验室
-- id: source-wx-2247487289-2
-  title: AIGC产品经理周报资讯｜9月09日-9月15日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247487289&idx=2&sn=4120703d3fb8c3e0a30bca6b4c0edc66
-  type: wechat
-  published_at: '2024-09-16'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247487289
   attribution: 言e实验室
 - id: source-wx-2247487289-1
   title: 中秋快乐，阖家欢乐~
@@ -1933,16 +1623,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247487191
   attribution: 言e实验室
-- id: source-wx-2247487168-4
-  title: AIGC产品经理周报资讯｜9月02日-9月08日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247487168&idx=4&sn=175079bf392b5f756321a61334cd8e25
-  type: wechat
-  published_at: '2024-09-08'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247487168
-  attribution: 言e实验室
 - id: source-wx-2247487168-3
   title: 如何成为信息筛选的高手？
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247487168&idx=3&sn=6736c636d2f45007345247fc2d2dbdc6
@@ -1986,16 +1666,6 @@
 - id: source-wx-2247487036-2
   title: AIGC求职资讯｜快手2025秋季校园招聘（有内推码）
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247487036&idx=2&sn=459b436912b063ae84037c53fed38a03
-  type: wechat
-  published_at: '2024-09-02'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247487036
-  attribution: 言e实验室
-- id: source-wx-2247487036-1
-  title: AIGC产品经理周报资讯｜8月26日-9月01日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247487036&idx=1&sn=d61b53973cc4c2020b553a5a662a9cb1
   type: wechat
   published_at: '2024-09-02'
   note: 历史公众号来源；用户提供的正文切片
@@ -2052,16 +1722,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247486922
-  attribution: 言e实验室
-- id: source-wx-2247486887-3
-  title: AIGC产品经理周报资讯｜8月19日-8月25日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247486887&idx=3&sn=cf12498fa0e7c9ab1f522df8505ee0b0
-  type: wechat
-  published_at: '2024-08-26'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247486887
   attribution: 言e实验室
 - id: source-wx-2247486820-3
   title: AIGC求职资讯｜vivo 2025届全球校园招聘（有内推码）
@@ -2133,16 +1793,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247486665
   attribution: 言e实验室
-- id: source-wx-2247486665-1
-  title: AIGC产品经理周报资讯｜8月12日-8月18日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247486665&idx=1&sn=cbac978a7087ff4a4f6152975b8c5f03
-  type: wechat
-  published_at: '2024-08-18'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247486665
-  attribution: 言e实验室
 - id: source-wx-2247486549-1
   title: 关于AI、玄学、宇宙与生命的思考
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247486549&idx=1&sn=ea0f7613f41eafbd667c62ae5cab88ac
@@ -2172,16 +1822,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247486488
-  attribution: 言e实验室
-- id: source-wx-2247486486-2
-  title: AIGC产品经理周报资讯｜8月05日-8月11日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247486486&idx=2&sn=1fa464fc5445936ab256afcf6843431d
-  type: wechat
-  published_at: '2024-08-11'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247486486
   attribution: 言e实验室
 - id: source-wx-2247486486-1
   title: 2024 AICoding公司全景图及评分
@@ -2232,16 +1872,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247486325
-  attribution: 言e实验室
-- id: source-wx-2247486286-3
-  title: AIGC产品经理周报资讯｜7月29日-8月04日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247486286&idx=3&sn=74b11f35ac9f900dff548df2e16f9efe
-  type: wechat
-  published_at: '2024-08-04'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247486286
   attribution: 言e实验室
 - id: source-wx-2247486286-2
   title: AIGC求职资讯｜理想2025AI人才专项
@@ -2363,16 +1993,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247486027
   attribution: 言e实验室
-- id: source-wx-2247485971-1
-  title: AIGC产品经理周报资讯｜7月22日-7月28日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485971&idx=1&sn=84e5a0577200d2fbf4f7560aaedd7d78
-  type: wechat
-  published_at: '2024-07-28'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247485971
-  attribution: 言e实验室
 - id: source-wx-2247485924-2
   title: AIGC求职资讯｜滴滴校园招聘提前批（有内推码）
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485924&idx=2&sn=96dabcf57113e15276548015b1c475a2
@@ -2473,16 +2093,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247485841
   attribution: 言e实验室
-- id: source-wx-2247485802-2
-  title: AIGC产品经理周报资讯｜7月15日-7月21日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485802&idx=2&sn=f2e44250e524a5edd9bb479a4724bfd5
-  type: wechat
-  published_at: '2024-07-22'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247485802
-  attribution: 言e实验室
 - id: source-wx-2247485802-1
   title: OFFER攻略02｜从传统行业到字节AIGC产品经理
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485802&idx=1&sn=f50b7d8e1ec9021ca70eac1ef2f79cce
@@ -2503,16 +2113,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247485737
   attribution: 言e实验室
-- id: source-wx-2247485674-3
-  title: AIGC产品经理周报资讯｜7月08日-7月14日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485674&idx=3&sn=2c232fee2bab6f8d5a2a079a9084bea9
-  type: wechat
-  published_at: '2024-07-16'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247485674
-  attribution: 言e实验室
 - id: source-wx-2247485674-2
   title: 周三公开课｜ AI自动生成施工图分享会
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485674&idx=2&sn=ab3ecaa31f0f6e28345d44dfff80b7f9
@@ -2532,16 +2132,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247485619
-  attribution: 言e实验室
-- id: source-wx-2247485582-2
-  title: AIGC产品经理周报资讯｜7月01日-7月07日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485582&idx=2&sn=c5cf923eb0be0f59fe5de10cfa24e0f6
-  type: wechat
-  published_at: '2024-07-07'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247485582
   attribution: 言e实验室
 - id: source-wx-2247485582-1
   title: OFFER攻略01｜AIGC产品经理，建筑行业0经验小白成功拿下3家！
@@ -2583,16 +2173,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247485469
   attribution: 言e实验室
-- id: source-wx-2247485466-2
-  title: AIGC产品经理周报资讯｜6月24日-6月30日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485466&idx=2&sn=c5dc26f0ebd1286bf6bf21dd7e1e46dc
-  type: wechat
-  published_at: '2024-07-01'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247485466
-  attribution: 言e实验室
 - id: source-wx-2247485438-1
   title: AIGC产品经理研习社收割100+个offer咯！
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485438&idx=1&sn=f7998093f3625ca02d058966c1f9fede
@@ -2613,59 +2193,9 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247485413
   attribution: 言e实验室
-- id: source-wx-2247485382-2
-  title: AIGC产品经理周报资讯｜6月03日-6月09日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485382&idx=2&sn=625f834bc4591710fc255682c3abd4c6
-  type: wechat
-  published_at: '2024-06-16'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247485382
-  attribution: 言e实验室
-- id: source-wx-2247485382-1
-  title: AIGC产品经理周报资讯｜6月10日-6月16日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485382&idx=1&sn=fa84dab7b259adc573d964cedac1ce50
-  type: wechat
-  published_at: '2024-06-16'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247485382
-  attribution: 言e实验室
-- id: source-wx-2247485305-3
-  title: AIGC产品经理周报资讯｜5月20日-5月26日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485305&idx=3&sn=46359553a27ff6a5ed335e44a8bd754c
-  type: wechat
-  published_at: '2024-06-02'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247485305
-  attribution: 言e实验室
-- id: source-wx-2247485305-2
-  title: AIGC产品经理周报资讯｜5月28日-6月02日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485305&idx=2&sn=d1024d4952342076a64c42f2338dc23a
-  type: wechat
-  published_at: '2024-06-02'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247485305
-  attribution: 言e实验室
 - id: source-wx-2247485168-2
   title: 线下聚会｜AI，来不来@首站杭州
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485168&idx=2&sn=14fdf527e433249ea1ae6ff3235e554c
-  type: wechat
-  published_at: '2024-05-19'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247485168
-  attribution: 言e实验室
-- id: source-wx-2247485168-1
-  title: AIGC产品经理周报资讯｜5月13日-5月19日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485168&idx=1&sn=acb781ed23fcd89c6750a8f129b356a8
   type: wechat
   published_at: '2024-05-19'
   note: 历史公众号来源；用户提供的正文切片
@@ -2693,36 +2223,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247485103
   attribution: 言e实验室
-- id: source-wx-2247485074-1
-  title: AIGC产品经理周报资讯｜4月29日-5月05日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485074&idx=1&sn=2bc8e7b82281c8b3b45628e6d4e5416c
-  type: wechat
-  published_at: '2024-05-05'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247485074
-  attribution: 言e实验室
-- id: source-wx-2247485058-1
-  title: AIGC产品经理周报资讯｜4月22日-4月28日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485058&idx=1&sn=3e62989a9748531461123590da1e4e9a
-  type: wechat
-  published_at: '2024-04-28'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247485058
-  attribution: 言e实验室
-- id: source-wx-2247485039-2
-  title: AIGC产品经理周报资讯｜4月15日-4月20日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247485039&idx=2&sn=b576f285e0d240340ee24bbeb5cc4879
-  type: wechat
-  published_at: '2024-04-22'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247485039
-  attribution: 言e实验室
 - id: source-wx-2247484967-1
   title: AIGC产品经理研习社首届校友会来啦
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484967&idx=1&sn=00022450b148abd215c0040e65f6acdf
@@ -2743,16 +2243,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247484965
   attribution: 言e实验室
-- id: source-wx-2247484951-2
-  title: AIGC产品经理周报资讯｜4月8日-4月14日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484951&idx=2&sn=6cffbbb604f4571482a24386e1d90f22
-  type: wechat
-  published_at: '2024-04-16'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247484951
-  attribution: 言e实验室
 - id: source-wx-2247484951-1
   title: AIGC产品经理圆桌会谈｜从创业到生意
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484951&idx=1&sn=776a84d31c347fb29c2311043b952cda
@@ -2763,36 +2253,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247484951
   attribution: 言e实验室
-- id: source-wx-2247484921-2
-  title: AIGC产品经理周报资讯｜3月25日-3月30日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484921&idx=2&sn=22a53c725d60f38504e34403df9d2dc6
-  type: wechat
-  published_at: '2024-04-07'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247484921
-  attribution: 言e实验室
-- id: source-wx-2247484921-1
-  title: AIGC产品经理周报资讯｜4月1日-4月6日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484921&idx=1&sn=d5d265aac8d0f41e886e7451a089310b
-  type: wechat
-  published_at: '2024-04-07'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247484921
-  attribution: 言e实验室
-- id: source-wx-2247484861-1
-  title: AIGC周报资讯3月19日-3月24日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484861&idx=1&sn=55975fea50777c73035409b167978ff8
-  type: wechat
-  published_at: '2024-03-26'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247484861
-  attribution: 言e实验室
 - id: source-wx-2247484835-1
   title: 公开课07、08｜ 大模型在金融行业应用分享&AI数字生命分享
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484835&idx=1&sn=3059b608f92bd2408375008e4053bf98
@@ -2802,16 +2262,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247484835
-  attribution: 言e实验室
-- id: source-wx-2247484818-2
-  title: AIGC周报资讯3月11日-3月16日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484818&idx=2&sn=5d8a5a5cf9823d8552607d8a050c28fd
-  type: wechat
-  published_at: '2024-03-17'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247484818
   attribution: 言e实验室
 - id: source-wx-2247484818-1
   title: AI创想室 | 海龟汤游戏，看你能拿几分
@@ -2833,16 +2283,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247484771
   attribution: 言e实验室
-- id: source-wx-2247484762-1
-  title: AIGC周报资讯3月4日-3月10日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484762&idx=1&sn=58489b15badaa79aa18e33412af62962
-  type: wechat
-  published_at: '2024-03-10'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247484762
-  attribution: 言e实验室
 - id: source-wx-2247484736-1
   title: AIGC设计公开课01｜AIGC驱动设计新未来
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484736&idx=1&sn=980717763e970cbb4f60c4bfedaef0fe
@@ -2863,16 +2303,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247484698
   attribution: 言e实验室
-- id: source-wx-2247484685-2
-  title: AIGC周报资讯2月26日-3月2日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484685&idx=2&sn=90b5cf09e793fc56737d3c5adb060a8f
-  type: wechat
-  published_at: '2024-03-03'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247484685
-  attribution: 言e实验室
 - id: source-wx-2247484685-1
   title: AI创想实验室｜云端萌宠，狗狗模拟器来啦
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484685&idx=1&sn=9298211ed474b497c57e205ff1b9a083
@@ -2892,16 +2322,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247484610
-  attribution: 言e实验室
-- id: source-wx-2247484580-1
-  title: AIGC周报资讯2月19日-2月25日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484580&idx=1&sn=bbfd6339d6916824bc084694cf2614fd
-  type: wechat
-  published_at: '2024-02-26'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247484580
   attribution: 言e实验室
 - id: source-wx-2247484553-2
   title: 系列公开课04｜从ChatGPT到Sora的启示未来4年，AI产品经理的生存法则
@@ -2953,16 +2373,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247484445
   attribution: 言e实验室
-- id: source-wx-2247484364-2
-  title: AIGC周报资讯2月12日-2月18日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484364&idx=2&sn=ef718206e87bbb69dea9af9e828cf50d
-  type: wechat
-  published_at: '2024-02-18'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247484364
-  attribution: 言e实验室
 - id: source-wx-2247484364-1
   title: 如何做好 AIGC产品经理
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484364&idx=1&sn=ee55701069cd20247427d40b115e2036
@@ -2983,16 +2393,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247484298
   attribution: 言e实验室
-- id: source-wx-2247484202-2
-  title: AIGC周报资讯2月5日-2月11日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484202&idx=2&sn=68b4fea565bb082c3598fc00b6ed323e
-  type: wechat
-  published_at: '2024-02-11'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247484202
-  attribution: 言e实验室
 - id: source-wx-2247484202-1
   title: AIGC产品经理研习社给大家拜年啦！
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484202&idx=1&sn=96641f61508c654910def00e3bfa17ab
@@ -3002,16 +2402,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247484202
-  attribution: 言e实验室
-- id: source-wx-2247484130-1
-  title: AI教育培训乱相，我们被 “理直气壮” 地抄袭了
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247484130&idx=1&sn=482e3b5599d1f1cd76bc4cfef6785815
-  type: wechat
-  published_at: '2024-02-06'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247484130
   attribution: 言e实验室
 - id: source-wx-2247483954-1
   title: 系列公开课02｜AIGC产品经理的核心
@@ -3063,16 +2453,6 @@
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247483864
   attribution: 言e实验室
-- id: source-wx-2247483843-2
-  title: AIGC周报资讯1月8日-1月15日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247483843&idx=2&sn=9dd66255f5542c2f5bdebacf3a864129
-  type: wechat
-  published_at: '2024-01-15'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247483843
-  attribution: 言e实验室
 - id: source-wx-2247483741-1
   title: 大模型时代下的产品交互变革
   url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247483741&idx=1&sn=6d56fb4abf8cbbc69648336067b9939b
@@ -3092,16 +2472,6 @@
   origin_group: yane-provider
   publisher_name: AIGC产品经理研习社
   source_family: wechat:2247483724
-  attribution: 言e实验室
-- id: source-wx-2247483680-2
-  title: AIGC资讯周报 12月25日-12月31日
-  url: https://mp.weixin.qq.com/s?__biz=MzkwMjYyNjE1Mg%3D%3D&mid=2247483680&idx=2&sn=79a5f2b85fc03f21bc0363aaa00f2dad
-  type: wechat
-  published_at: '2023-12-31'
-  note: 历史公众号来源；用户提供的正文切片
-  origin_group: yane-provider
-  publisher_name: AIGC产品经理研习社
-  source_family: wechat:2247483680
   attribution: 言e实验室
 - id: source-wx-2247483680-1
   title: AIGC产品经理最明确的学习路径

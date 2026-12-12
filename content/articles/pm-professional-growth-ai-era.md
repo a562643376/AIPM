@@ -15,10 +15,10 @@ keywords:
 category: career
 subcategory: advancement
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 2
+revision: 3
 entities:
 - entity-product-manager
 - entity-yane-lab
@@ -65,14 +65,14 @@ mention_entities:
 - entity-prompt
 - entity-product-design
 - entity-career-transition
-scheduled_at: '2026-12-10'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 下班前十分钟，打开工作群，翻聊天记录，回想今天到底做了些什么。明明忙了一整天，写周报时却发现，能说清楚的事情好像没有几件。
 
 言e实验室有一个学员作品，叫作「工作汇报助手」。它的想法很简单：用户随手记录零散的工作，再由AI整理成结构化汇报。

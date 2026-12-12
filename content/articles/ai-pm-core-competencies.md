@@ -15,10 +15,10 @@ keywords:
 category: product
 subcategory: design
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -78,14 +78,14 @@ mention_entities:
 - entity-prompt
 - entity-product-design
 - entity-requirement-analysis
-scheduled_at: '2026-12-03'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 如果明天换掉你正在使用的大模型、Agent框架和AI Coding工具，你还剩下多少专业竞争力？
 
 这是言e实验室在思考AI产品经理职业成长时，非常关注的一个问题。

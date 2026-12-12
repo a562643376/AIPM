@@ -16,10 +16,10 @@ keywords:
 category: career
 subcategory: learning
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -87,14 +87,14 @@ mention_entities:
 - entity-requirement-analysis
 - entity-career-transition
 - entity-interview
-scheduled_at: '2026-12-08'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 如果你有一个产品想法，却不会编程，也没有产品经理的工作经验，放在几年前，可能需要找到设计师、开发人员，甚至组建一个团队，才能将它实现。
 
 今天，借助大模型、AI Coding和智能体，一个普通人也有机会亲手完成自己的产品。

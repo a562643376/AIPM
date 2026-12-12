@@ -16,10 +16,10 @@ keywords:
 category: practice
 subcategory: engineering
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 4
+revision: 5
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -62,14 +62,14 @@ mention_entities:
 - entity-knowledge-base
 - entity-vector-search
 - entity-product-design
-scheduled_at: '2026-12-07'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 当你准备开发一款AI产品，将需求交给AI，它很快就能提供几种不同的技术方案。
 
 有的建议使用RAG，有的建议构建Agent，有的建议通过工作流组织业务，也有的认为现有的数据库和规则系统已经足够。

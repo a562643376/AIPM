@@ -16,10 +16,10 @@ keywords:
 category: architecture
 subcategory: application
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 4
+revision: 5
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -118,8 +118,7 @@ mention_entities:
 - entity-langchain
 - entity-product-design
 - entity-saas
-scheduled_at: '2026-11-28'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室

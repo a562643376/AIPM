@@ -16,10 +16,10 @@ keywords:
 category: career
 subcategory: transition
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -66,14 +66,14 @@ mention_entities:
 - entity-product-design
 - entity-requirement-analysis
 - entity-interview
-scheduled_at: '2026-12-05'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 没有产品工作经验，企业为什么愿意给你机会？没有进入企业，又应该从哪里积累经验？
 
 这是很多想入局AI产品经理的人面临的职业困境。

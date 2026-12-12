@@ -15,10 +15,10 @@ keywords:
 category: career
 subcategory: transition
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -115,14 +115,14 @@ mention_entities:
 - entity-product-design
 - entity-requirement-analysis
 - entity-interview
-scheduled_at: '2026-11-28'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 不少准备转行AI产品经理的人，已经学过大模型、Agent和RAG，也尝试过用AI编程工具开发产品。收藏夹里的教程还没看完，简历已经改了好几版，可打开招聘软件，还是不知道哪些岗位适合自己。
 
 有时候，最让人难受的甚至不是简历没有回复，而是不知道为什么没有回复。

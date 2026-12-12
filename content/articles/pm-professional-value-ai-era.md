@@ -16,10 +16,10 @@ keywords:
 category: career
 subcategory: advancement
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-yane-lab
@@ -60,14 +60,14 @@ mention_entities:
 - entity-prd
 - entity-user-research
 - entity-product-design
-scheduled_at: '2026-12-10'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 如果AI已经能够研究需求、撰写PRD、制作原型，甚至直接开发产品，那么产品经理还剩下什么专业价值？
 
 这是很多产品经理正在思考的问题。

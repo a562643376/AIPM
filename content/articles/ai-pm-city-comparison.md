@@ -15,10 +15,10 @@ keywords:
 category: research
 subcategory: jobs
 author: 言e实验室
-published_at: null
+published_at: '2026-12-12'
 updated_at: null
 status: published
-revision: 2
+revision: 3
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -55,14 +55,14 @@ mention_entities:
 - entity-ai-coding
 - entity-product-design
 - entity-requirement-analysis
-scheduled_at: '2026-11-29'
-date_kind: approved_pending_site_release
+date_kind: site_publication
 author_kind: Organization
 author_entity: entity-yane-editorial
 attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 同样是AI产品经理，在不同城市工作，两三年之后积累的专业能力可能有很大差异。
 
 有人在建设Agent平台，研究模型、知识和工具如何协同；有人深入制造、金融等行业，探索AI如何进入专业业务流程；有人将AI能力融入智能终端，也有人正在利用AI改善商家的经营效率。
