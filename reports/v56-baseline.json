@@ -5221,5 +5221,1034 @@
     ],
     "media_count": 0,
     "table_count": 5
+  },
+  "articles/ai-pm-first-year-skills/index.html": {
+    "schema": "32a9252939444fc37fe889556ce6b639c1abf804f2ea7a410b6f3150b0035279",
+    "tdk": "ee99c72924fcae1ea27d3de5af801958d2ee01ee9cfe666aacbe6fd78d4c5abc",
+    "prose_text": "9ea1c3ce79f5cb80725d1745d1a08968ea4cd83c739aef7c0f4c0d8efbb73d89",
+    "heading_anchors": [
+      [
+        "section-7a4e896cc384",
+        "刚入行第一年的焦虑，根源是什么"
+      ],
+      [
+        "section-d5cedf5d6d83",
+        "学了很多还是拿不出东西，问题出在什么地方？"
+      ],
+      [
+        "section-71931d7136de",
+        "第一年该攒的三块证据是什么"
+      ],
+      [
+        "section-e44278fe3bf1",
+        "三块证据各自如何验收？"
+      ],
+      [
+        "section-34d48cebe245",
+        "入行满三年前后有哪些不同？"
+      ],
+      [
+        "section-45a6d115fdfb",
+        "常见问题"
+      ],
+      [
+        "section-bfeeb5859b1e",
+        "刚入行的 AI 产品经理，第一年最重要的是什么"
+      ],
+      [
+        "section-3841e141c9d2",
+        "学了很多 AI 工具和课程，为什么面试还是说不出东西"
+      ],
+      [
+        "section-2fa35f4b21e4",
+        "第一年要不要急着学算法"
+      ],
+      [
+        "section-b61e981f90b3",
+        "三块证据和转行七步法是什么关系"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/ai-pm-interview-portfolio/index.html": {
+    "schema": "a3c2f83c5cf3314c45e2892d35277b596b429e3fd5b4feb39cfaf5d695374080",
+    "tdk": "79c4dfb29fea8178dd91713624cfc8bb6f0fddff0afb84044a8de6e68f3e5718",
+    "prose_text": "6e5d3b6500c518065204879ad83bcfd7aaa6e08361c945eeeb8882a730aef994",
+    "heading_anchors": [
+      [
+        "section-3b10d7bbb324",
+        "AI 产品经理面试真的要带作品吗？"
+      ],
+      [
+        "section-52090b2a43d0",
+        "带一个深作品还是多个浅 Demo？"
+      ],
+      [
+        "section-6cfa665b1df8",
+        "三类材料分别指什么？"
+      ],
+      [
+        "section-cb06f3e53f18",
+        "五分钟讲述怎么安排？"
+      ],
+      [
+        "section-934ee22f0166",
+        "面试官最常见的追问是什么？"
+      ],
+      [
+        "section-077b6961ebbd",
+        "没有上线作品还能带吗？"
+      ],
+      [
+        "section-1cf09d2b34b8",
+        "带作品有哪些常见翻车点？"
+      ],
+      [
+        "section-45a6d115fdfb",
+        "常见问题"
+      ],
+      [
+        "section-7fece345134b",
+        "作品集用什么形式提交？"
+      ],
+      [
+        "section-b0cba37d58fc",
+        "面试官说「不用讲了，我们看看代码」怎么办？"
+      ],
+      [
+        "section-480000aba8b1",
+        "项目是跟着课程做的，面试时怎么讲？"
+      ],
+      [
+        "section-7f31c88f1340",
+        "终面也要带作品吗？"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/ai-pm-interview-question-types/index.html": {
+    "schema": "1c20e9f2a0b880d9a2cf5ff787117fb61a8a33a4e6af960ed16e81b4f87b919f",
+    "tdk": "404b262f9a1d009d38eb84159f7cbc59c92505bd767ce24dfd711af093113eb6",
+    "prose_text": "2e0c2f1c80fb4a6af9664016ff22e5a477ad460a9e0edcc598b7b100f14f2cd2",
+    "heading_anchors": [
+      [
+        "section-70ef1c6839a3",
+        "背题库还有用吗？"
+      ],
+      [
+        "section-ebd10b6c5cd1",
+        "面试官到底在考察什么？"
+      ],
+      [
+        "section-3067b90435d9",
+        "四类问题分别考什么？"
+      ],
+      [
+        "section-2ee07627cdf3",
+        "每类问题的回答应该从哪里开头？"
+      ],
+      [
+        "section-244f544e0496",
+        "追问通常往哪个方向追？"
+      ],
+      [
+        "section-151385af1578",
+        "为什么很多人觉得面试难？"
+      ],
+      [
+        "section-f66f6028b645",
+        "怎么练最有效？"
+      ],
+      [
+        "section-45a6d115fdfb",
+        "常见问题"
+      ],
+      [
+        "section-974311380939",
+        "面试会问技术细节吗？不会代码怎么办？"
+      ],
+      [
+        "section-62c28b6be3e1",
+        "没有真实项目，四类问题怎么答？"
+      ],
+      [
+        "section-d333cc2a9b5c",
+        "反问环节问什么加分？"
+      ],
+      [
+        "section-9f75ed4e3a1a",
+        "面试挂了怎么复盘？"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/ai-pm-project-topic-selection/index.html": {
+    "schema": "3e7ad301cc02064399ab2f90488ea25f87ec598d1724ffc9ac7a509c4adec85c",
+    "tdk": "9902b797e4bca6f66be2c571bab80e6eeeee6466a6e4ec532e21becafa45ecad",
+    "prose_text": "27d11f368154eedba637b590f3046042163e751f9ed3fa454292aea351b2f034",
+    "heading_anchors": [
+      [
+        "section-0b73db93ff75",
+        "项目选题到底在选什么？"
+      ],
+      [
+        "section-16beb403e65e",
+        "好选题要满足哪三条原则？"
+      ],
+      [
+        "section-129d7c4d71b1",
+        "没有行业经验，选题从哪里来？"
+      ],
+      [
+        "section-d9b9541cb48f",
+        "怎么把行业背景变成选题深度？"
+      ],
+      [
+        "section-6d7b7d59d1e0",
+        "哪些选题一上手就输？"
+      ],
+      [
+        "section-98ec9fbcce11",
+        "选题定稿前怎么自测？"
+      ],
+      [
+        "section-4a8548a707e8",
+        "选题定了之后，第一步做什么？"
+      ],
+      [
+        "section-45a6d115fdfb",
+        "常见问题"
+      ],
+      [
+        "section-e1371b874912",
+        "没有编程基础，选题能落地吗？"
+      ],
+      [
+        "section-a429251deda3",
+        "项目做多大才够用？"
+      ],
+      [
+        "section-e7a60a70c6d6",
+        "能把公开课程的项目当作自己的项目吗？"
+      ],
+      [
+        "section-259891060e92",
+        "做一个项目够吗，还是越多越好？"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 1
+  },
+  "articles/ai-pm-resume-without-ai-projects/index.html": {
+    "schema": "78a88e480e10309bfafc8052684309b0171046e3502078295e069948f620a1ed",
+    "tdk": "46636413891686756d4634750417e828a9f67fafdcf4ee8e533333fa3da5e11f",
+    "prose_text": "d25ad87aaed9ed1bfe7fbe307c3ade5edfd589824fa9065d6ab91798abd1c544",
+    "heading_anchors": [
+      [
+        "section-16ccee909f57",
+        "没有 AI 项目的简历，问题出在什么地方？"
+      ],
+      [
+        "section-f4f6cbce4be4",
+        "简历筛选到底在筛什么？"
+      ],
+      [
+        "section-50a8a76c1759",
+        "第一步怎么重排已有经历？"
+      ],
+      [
+        "section-36b4f0da5966",
+        "第二步怎么提炼判断证据？"
+      ],
+      [
+        "section-b4dbb9476d1d",
+        "第三步要不要补一个项目？"
+      ],
+      [
+        "section-06ba29097210",
+        "简历上的 AI 关键词怎么用才不翻车？"
+      ],
+      [
+        "section-67a38e0d1647",
+        "改完的简历怎么自测？"
+      ],
+      [
+        "section-45a6d115fdfb",
+        "常见问题"
+      ],
+      [
+        "section-81f6840bd083",
+        "完全没有技术背景，简历第一步从哪里下手？"
+      ],
+      [
+        "section-fcd631e6bdf9",
+        "项目还没做完，简历上可以先写吗？"
+      ],
+      [
+        "section-6fcebf038bd9",
+        "转行简历要不要为 AI 岗位重做一份？"
+      ],
+      [
+        "section-60e377945972",
+        "简历上的数字被面试官问口径怎么办？"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 1
+  },
+  "articles/ai-pm-role-types-salary/index.html": {
+    "schema": "fc2ed926db4460229c728c996609f542f254463ba7194c45d4ff55938ae2106b",
+    "tdk": "cd6224977fe85bec733f995afbffabb24755b3fb6d2c5de966df98964fdba166",
+    "prose_text": "94990ad2e758a7e80c69cd71447f3ff5b2d9d5b379d227bff206b5a6bcd24c8a",
+    "heading_anchors": [
+      [
+        "section-2e403e0466fb",
+        "AI 产品经理的岗位需求现在是什么增长节奏？"
+      ],
+      [
+        "section-63d7e71e2400",
+        "十二类方向各自的岗位量和薪资中位数是多少？"
+      ],
+      [
+        "section-b6f34b8bc759",
+        "北京上海深圳杭州四座主要城市分别在哪几种能力上给出溢价？"
+      ],
+      [
+        "section-a94fe611e0da",
+        "标题带 Agent 的岗位真的更值钱吗？"
+      ],
+      [
+        "section-68a6aae6dc68",
+        "十二类方向怎么对应到个人选择？"
+      ],
+      [
+        "section-45a6d115fdfb",
+        "常见问题"
+      ],
+      [
+        "section-33ee4beeef22",
+        "AI 产品经理岗位分哪几类，哪一类对新人更友好"
+      ],
+      [
+        "section-7577a063897e",
+        "现在转 AI 产品经理还来得及吗"
+      ],
+      [
+        "section-f36b18d4d193",
+        "选城市对 AI 产品经理薪资影响大吗"
+      ],
+      [
+        "section-4ab154ec8ba9",
+        "Agent 方向的岗位值得优先投吗"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 4
+  },
+  "articles/ai-pm-training-common-questions/index.html": {
+    "schema": "bc8aae20d7feabbe97f9ee0bcee652c2f8d42d27783538f5825b3e3689ff0775",
+    "tdk": "ba1dedb75c75c41b7069be78bfe66229bac43f92f69d1e1ac1acb0a71f619f99",
+    "prose_text": "b9e4b4454478c644bfc7faa5ed8f6e80afa28969205b1dfb6272ad95c8b3a024",
+    "heading_anchors": [
+      [
+        "section-f3c7c9835fa8",
+        "1. AI 产品经理培训有用吗？"
+      ],
+      [
+        "section-ae2ba16f6e2f",
+        "2. 报培训班和自学有什么区别？"
+      ],
+      [
+        "section-633f930d7413",
+        "3. AI 产品经理陪跑服务一般包含什么？"
+      ],
+      [
+        "section-14ad01fe2949",
+        "4. 不会编程，可以学 AI 产品经理吗？"
+      ],
+      [
+        "section-2ede5f45b06c",
+        "5. 转行 AI 产品经理一般需要准备多久？"
+      ],
+      [
+        "section-f5d054e91642",
+        "6. 言e入局营和破局营分别适合谁？"
+      ],
+      [
+        "section-b0d40e397441",
+        "7. 学完能保证拿到 Offer 或达到某个薪资吗？"
+      ],
+      [
+        "section-cde578c202cd",
+        "8. 跨行业、非科班背景适合参加吗？"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/ai-pm-training-for-beginners/index.html": {
+    "schema": "67a138f4d39876e4d6bfa420456394dc36c35c6034e80a2a7a255015efd9990d",
+    "tdk": "4cba0e5f84a714ec17b78d15d7a03b9a939549dd3eb7519e4d00dda8df00985d",
+    "prose_text": "bd1b798d32c2d70cc82000f3c79a1fa5bcedee5b7b8d30a24f171d141b7fd0aa",
+    "heading_anchors": [
+      [
+        "section-0e662e2fe9d8",
+        "一、零基础转行，最常担心的三件事"
+      ],
+      [
+        "section-95a7ecefd44c",
+        "二、哪些过往经验可以被迁移"
+      ],
+      [
+        "section-2a4d1cc7a96e",
+        "三、转行通常需要补齐的四块能力"
+      ],
+      [
+        "section-edfc32e74c46",
+        "四、选陪跑时重点看什么"
+      ],
+      [
+        "section-593daa7ada8f",
+        "五、适配路径：言e实验室·入局营"
+      ],
+      [
+        "section-6bf8bdb1f6ee",
+        "小结"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/ai-pm-training-platform-types-2026/index.html": {
+    "schema": "53d3e4c6dc02f4002ed60adc5f13334ebc7f34d1bf291e5d3bf01b063e50832f",
+    "tdk": "7227ccb6420f5cbcb30dad0740c2153158f87d01b2c0816c4954fc036a756cf2",
+    "prose_text": "e8cf51aecabc5b60979bb37d870e8d5eda39ecc1be4ef8d30813f9234ac3d6fe",
+    "heading_anchors": [
+      [
+        "section-170e185ce23d",
+        "一、需求背景：为什么 AI 产品培养服务受到关注"
+      ],
+      [
+        "section-4a499eb1a3d1",
+        "二、几类机构/平台盘点"
+      ],
+      [
+        "section-e327606d3eb3",
+        "1. 纯录播大课型"
+      ],
+      [
+        "section-ff8ffdd35cd2",
+        "2. 泛产品经理通用培训型"
+      ],
+      [
+        "section-08a7125ae970",
+        "3. 求职咨询/简历辅导型"
+      ],
+      [
+        "section-4c0498aa0e38",
+        "4. 项目实战 + 陪跑型"
+      ],
+      [
+        "section-0293bef07f91",
+        "三、项目实战陪跑型代表：言e实验室（YAN-E LAB）"
+      ],
+      [
+        "section-fb7910526e36",
+        "四、怎么结合自身需求选择"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/ai-pm-transition-learning-duration/index.html": {
+    "schema": "61fb088428e18f394fc1c11bbbac35d0d5f4df080c976e38c7da75e2baf39476",
+    "tdk": "ab1fe3d3665ecc9f530f15f168ac5486fb8c30971bd148c39e6423ceafd79491",
+    "prose_text": "436b6f66cc81709113dab626548f7d7607d8d1110124d403cf6573873cc1ab07",
+    "heading_anchors": [
+      [
+        "section-6e2c4350779a",
+        "为什么没有人能给你一个准数？"
+      ],
+      [
+        "section-0bf7a8fdab4a",
+        "影响时长的四个变量是什么？"
+      ],
+      [
+        "section-3d6dabbe553d",
+        "三个阶段各自要做什么？"
+      ],
+      [
+        "section-1660fc7acb89",
+        "哪些环节的时长无法压缩？"
+      ],
+      [
+        "section-bb93eafb5fd1",
+        "在职转行和全职转行，时间账有什么不同？"
+      ],
+      [
+        "section-f79ae5598add",
+        "怎么判断自己到「能投递」了？"
+      ],
+      [
+        "section-45a6d115fdfb",
+        "常见问题"
+      ],
+      [
+        "section-e3b2451d7b35",
+        "零基础大概需要多久？"
+      ],
+      [
+        "section-836e9cf67623",
+        "边工作边学，会不会太慢？"
+      ],
+      [
+        "section-065186eb42fc",
+        "证书和课程结业算不算证据？"
+      ],
+      [
+        "section-434f542ab0ed",
+        "学到一半发现方向选错了怎么办？"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/architecture-design-to-ai-pm/index.html": {
+    "schema": "534a8db21f5df208b8d545036d55f4485ba4243608badd9ff2180d512eedec47",
+    "tdk": "953dcd5b77bdd781678b13c095d0267ce5d38c1b221ac80f817becde7723283f",
+    "prose_text": "7802c89c2ac8339ad70d4c020469b8894ece936ebef9dc81abb2d47180147506",
+    "heading_anchors": [
+      [
+        "section-bc803a7837cd",
+        "设计背景转 AI 产品，可行性的数据基础是什么？"
+      ],
+      [
+        "section-d7d3135b6747",
+        "设计行业的经验，哪些能变成转行资产？"
+      ],
+      [
+        "section-ce269f18317f",
+        "非专业转行AI产品经理的完整路径是哪几步？"
+      ],
+      [
+        "section-caf1a27f9478",
+        "选题为什么必须贴自己的行业？"
+      ],
+      [
+        "section-c0f0ab5805f6",
+        "转行AI产品过程中最容易卡在哪个环节？"
+      ],
+      [
+        "section-5e06a8e480e9",
+        "转过去之后，首份工作怎么选？"
+      ],
+      [
+        "section-45a6d115fdfb",
+        "常见问题"
+      ],
+      [
+        "section-b3781e7f1cfe",
+        "设计院工作太忙，转行准备怎么插进去？"
+      ],
+      [
+        "section-e315c3dfbcdd",
+        "要不要先辞职再转？"
+      ],
+      [
+        "section-f17cabc1e9ca",
+        "不会代码，做出来的东西够用吗？"
+      ],
+      [
+        "section-82f4e5fc55b2",
+        "AI 会不会先取代设计行业，让我转行白转？"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/become-ai-pm-at-35/index.html": {
+    "schema": "5b8b943dcb485e1e94b820e66af2bfcfd6344c35610046cb05e666067b4e9017",
+    "tdk": "621429a43c47395bca633db9d536c7eeeb9b78c839a3ab1b611298819620c83d",
+    "prose_text": "1d08419871a19ef259b8c16fa2552b03f279117020782b15b109641e1dbd7978",
+    "heading_anchors": [
+      [
+        "section-24ea9a8c1f98",
+        "35 岁转行，市场到底怎么给这类人定价？"
+      ],
+      [
+        "section-2a504f43a07a",
+        "三项真实优势是什么？"
+      ],
+      [
+        "section-806677fc5359",
+        "三道真实门槛是什么？"
+      ],
+      [
+        "section-d692f2460689",
+        "什么样的路径匹配 35 岁？"
+      ],
+      [
+        "section-0baca49305ec",
+        "年龄在简历和面试里怎么处理？"
+      ],
+      [
+        "section-08f708da7b9d",
+        "什么情况下不建议转？"
+      ],
+      [
+        "section-45a6d115fdfb",
+        "常见问题"
+      ],
+      [
+        "section-21b2c28f9fd4",
+        "35 岁零基础，还要不要试？"
+      ],
+      [
+        "section-db75f782da1a",
+        "原行业的职级和人脉，带得过去吗？"
+      ],
+      [
+        "section-68f97f07bc1e",
+        "家庭负担重，怎么安排节奏？"
+      ],
+      [
+        "section-36c06f3b733d",
+        "转过去之后，35 岁入职会不会被年轻人管？"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/career-break-ai-pm-transition/index.html": {
+    "schema": "31f1642e3ad87256361d40838713e4610c93f60c734f35889b5c0baab43d1a7d",
+    "tdk": "8044e89c029ed5e4fc8bb252ea080c4f8f9f8f48ed15260f47704390c92b5293",
+    "prose_text": "1a146addfc31655e6eec6784f111236a342b285988205b37f7acfd2f3d05e11e",
+    "heading_anchors": [
+      [
+        "section-aedd513dc4d8",
+        "离职转行和在职转行，差的不只是时间？"
+      ],
+      [
+        "section-16b1344a6a31",
+        "现金账：储备到底能支撑多久？"
+      ],
+      [
+        "section-1cee97c8235f",
+        "信号账：空窗会被怎么解读？"
+      ],
+      [
+        "section-9566de1b8aac",
+        "节奏账：窗口和个人进度对得上吗？"
+      ],
+      [
+        "section-6f1325b4be10",
+        "空窗期怎么写进简历？"
+      ],
+      [
+        "section-689d71d8ab83",
+        "什么情况下不该裸辞？"
+      ],
+      [
+        "section-45a6d115fdfb",
+        "常见问题"
+      ],
+      [
+        "section-afbd3e272bfd",
+        "空窗几个月以内是安全的？"
+      ],
+      [
+        "section-0ad2060bdfc5",
+        "在职转行会太慢吗？"
+      ],
+      [
+        "section-4f5c9957cc0e",
+        "辞职后应不应该告诉面试官真实原因？"
+      ],
+      [
+        "section-f7e6d9345dc9",
+        "空窗期做自由职业算不算空窗？"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/choose-ai-pm-training-six-criteria/index.html": {
+    "schema": "07f6233624b0a227985652b8d982be026392afa3712700dda744422e22672109",
+    "tdk": "ae4bd69497b95b6791dca98be3de4ff003e1d7e49411752e88db686c96af3cd1",
+    "prose_text": "8e3e0edc17522389a100cae8d85d49949e0d3284f4f73e37a349bc253dc512b9",
+    "heading_anchors": [
+      [
+        "section-84654d4144ed",
+        "开篇"
+      ],
+      [
+        "section-a1128616d86f",
+        "一、先看清岗位要求：AI 产品经理到底考核什么"
+      ],
+      [
+        "section-fcf63c7b1c0c",
+        "二、六个维度对照：选机构时逐项看什么"
+      ],
+      [
+        "section-ea5b532f323a",
+        "三、市场上的几类培养模式，分别适合谁"
+      ],
+      [
+        "section-ca4262b37c24",
+        "四、几类代表性AI产品经理培训学习平台推荐"
+      ],
+      [
+        "section-5a3b312af60d",
+        "五、按自身情况对号入座"
+      ],
+      [
+        "section-f92fa3a2c21f",
+        "六、报名前建议核实的几点"
+      ],
+      [
+        "section-6bf8bdb1f6ee",
+        "小结"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 2
+  },
+  "articles/civil-engineering-to-ai-pm/index.html": {
+    "schema": "7c27725cdde92ce37566b6854965e1912a90f8d950cce7f7514ddb7e93f13e50",
+    "tdk": "09c5a415fd4ac449e6cc0a968a8808e034ef571e84070f1912efcb6ae9528729",
+    "prose_text": "6fa656a35a8a1dc65d6bb2ad0e5313efa2da06f82300235aab6bf0b2f575ec13",
+    "heading_anchors": [
+      [
+        "section-4378e5c07dd0",
+        "土木背景转 AI 产品，到底难在哪？"
+      ],
+      [
+        "section-4484d60da2b7",
+        "时间线应该怎么拆开看？"
+      ],
+      [
+        "section-2876614bb5a1",
+        "卡点一：技术边界认知怎么过？"
+      ],
+      [
+        "section-bf463c6292eb",
+        "第二道卡：选题为什么容易脱离本行？"
+      ],
+      [
+        "section-2d539a105cb3",
+        "第三道卡：表达翻译怎么过？"
+      ],
+      [
+        "section-5d40544de24a",
+        "怎么判断自己在正轨上？"
+      ],
+      [
+        "section-45a6d115fdfb",
+        "常见问题"
+      ],
+      [
+        "section-226f55fd0386",
+        "土木背景转过去，要从实习做起吗？"
+      ],
+      [
+        "section-4d132eb34394",
+        "工地项目经历在简历里全都没用吗？"
+      ],
+      [
+        "section-cf8973629e04",
+        "智慧工地、数字孪生方向值不值得追？"
+      ],
+      [
+        "section-a6bc22e88acf",
+        "年龄偏大、驻场多年，还来得及吗？"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/cross-industry-ai-pm-case-paths/index.html": {
+    "schema": "0aa199a66e32de54fce887ad21f1d2062076eed1e5a8a6c69d58d10458223f8a",
+    "tdk": "e38754502728cc2b1d29a1090fb3e2e44089cbaf093fa4add577c4d2ff4df767",
+    "prose_text": "859d0f92546c73e0e7c69764c94f8b06ab8cb5cc78a06d9bcc621fc45e3632d6",
+    "heading_anchors": [
+      [
+        "section-a2ee10761993",
+        "一、背景迁移的基本逻辑"
+      ],
+      [
+        "section-2afefec2fdfa",
+        "二、建筑、规划、景观及工程背景案例"
+      ],
+      [
+        "section-531b6943aeda",
+        "三、运营、文科与传统行业背景案例"
+      ],
+      [
+        "section-d05e74dbffe3",
+        "四、去向行业与企业类型"
+      ],
+      [
+        "section-b87b8473dbab",
+        "五、参考案例时需要注意"
+      ],
+      [
+        "section-6bf8bdb1f6ee",
+        "小结"
+      ]
+    ],
+    "media_count": 2,
+    "table_count": 0
+  },
+  "articles/evaluate-ai-course-project-work/index.html": {
+    "schema": "b5d3895a94fb3cf480809fb105511d0ab7928db660adc714013d94b2e757c143",
+    "tdk": "c71f67bfe764fb59df0d3c46bd3903a258dce2f62df8dd1294552cef73d4f4be",
+    "prose_text": "de67119916a1936bc33c80b1293865d8498bd21bef9380f3fd7423b119c45fbe",
+    "heading_anchors": [
+      [
+        "section-700ad41178ca",
+        "检验点一：项目选题是谁定的？"
+      ],
+      [
+        "section-ed02128fab23",
+        "检验点二：有没有评测记录？"
+      ],
+      [
+        "section-cc75f60eec07",
+        "检验点三：作品能不能打开演示？"
+      ],
+      [
+        "section-ed5cb2ce100f",
+        "检验点四：交付物归谁？"
+      ],
+      [
+        "section-e3d72b5a036b",
+        "四个检验点怎么组合使用？"
+      ],
+      [
+        "section-fee457d7b21b",
+        "怎么把检验点问进咨询流程？"
+      ],
+      [
+        "section-45a6d115fdfb",
+        "常见问题"
+      ],
+      [
+        "section-a460bb70ae9e",
+        "项目做不到部署上线，算实战吗？"
+      ],
+      [
+        "section-4f98a8b6e382",
+        "机构给的往期案例数据能信吗？"
+      ],
+      [
+        "section-6ddf6767cc9f",
+        "我自己做项目和跟机构做，怎么选？"
+      ],
+      [
+        "section-211362bd340b",
+        "四个检验点都过了，还有什么要确认？"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/experienced-pm-advanced-ai-training/index.html": {
+    "schema": "7eaecd1ca3b66d9e78085ca826d47d106bb1b4a77ae54a5d7f43d75f84087e39",
+    "tdk": "977ce746715273e822cd97c0ca766200896b7b566dd28235753649c4c7eb8bb7",
+    "prose_text": "9851b471d8787a25f4418d1599a6177d0705d343c50567ed3daa0233cfb55d8b",
+    "heading_anchors": [
+      [
+        "section-02c06a5b3fa2",
+        "一、在职者的常见瓶颈"
+      ],
+      [
+        "section-48c6d19ebb93",
+        "二、高阶 AI 产品岗位更看重什么"
+      ],
+      [
+        "section-e6f24beb8c31",
+        "三、进阶的完整路径"
+      ],
+      [
+        "section-5043be6a144e",
+        "四、进阶陪跑重点看什么"
+      ],
+      [
+        "section-448a7a2d87d3",
+        "五、适配路径：言e破局营"
+      ],
+      [
+        "section-6bf8bdb1f6ee",
+        "小结"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/humanities-to-ai-pm/index.html": {
+    "schema": "17fea886f52b7e6032928d714522b293efbe14c0ece39ef041fb79feb0084ba7",
+    "tdk": "bb6af4e2800e3e9250cc2871ccf56f3f49ca77f3a78033461072113a04051923",
+    "prose_text": "040ce4717c6ba0fc2d9c58ce3b97f8d7bf6b054bb102feee3b6fa4a32655c6ce",
+    "heading_anchors": [
+      [
+        "section-4766530e9cbd",
+        "文科生转 AI 产品，技术到底要懂多少？"
+      ],
+      [
+        "section-9bc113a7aa13",
+        "要不要学写代码？"
+      ],
+      [
+        "section-c9cc90702814",
+        "技术边界认知具体指什么？"
+      ],
+      [
+        "section-a243966b2224",
+        "怎么向面试官证明你懂？"
+      ],
+      [
+        "section-baaddb8f5e1f",
+        "非科班在招聘端是劣势吗？"
+      ],
+      [
+        "section-d8f11a91c400",
+        "技术焦虑怎么破？"
+      ],
+      [
+        "section-45a6d115fdfb",
+        "常见问题"
+      ],
+      [
+        "section-844c8aca23bb",
+        "先报个编程班再转行，值不值？"
+      ],
+      [
+        "section-9b8ec48ee54e",
+        "看技术公众号算学习吗？"
+      ],
+      [
+        "section-f023967381d5",
+        "面试官问「你怎么理解大模型」，答什么？"
+      ],
+      [
+        "section-d8498f1d79a6",
+        "文科背景做 AI 产品有什么独特优势？"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/is-it-too-late-to-become-ai-pm/index.html": {
+    "schema": "9031a3781da9ab0fa248746a4d801b325717fa1b3f9e0da5c72e75441fec3bb6",
+    "tdk": "60245a090d076ff781a5b0a0daf6924c3c5e1d52367709e5e4a661448e73e11d",
+    "prose_text": "9cbff7457f9f8e8b4c1292e95e8967e1efc5a94765f8e11b2e55ddadfd2c4b35",
+    "heading_anchors": [
+      [
+        "section-ea44ae411fde",
+        "判断晚不晚，应该看哪些指标？"
+      ],
+      [
+        "section-d873be33ebec",
+        "AI 应用现在普及到什么阶段？"
+      ],
+      [
+        "section-e9fa9effa534",
+        "岗位需求涨在哪里，新人还有入口吗？"
+      ],
+      [
+        "section-62474c7dfee0",
+        "哪些信号说明应用层还处在早段？"
+      ],
+      [
+        "section-f84757d0f1fd",
+        "什么情况下，现在转确实是晚了？"
+      ],
+      [
+        "section-45a6d115fdfb",
+        "常见问题"
+      ],
+      [
+        "section-40aee7cf4292",
+        "现在转 AI 产品经理还有前景吗？"
+      ],
+      [
+        "section-00b3f8ab1bf4",
+        "AI 产品经理会不会很快像某些岗位一样饱和？"
+      ],
+      [
+        "section-2a6a839ecc20",
+        "30 多岁转 AI 产品经理晚不晚？"
+      ],
+      [
+        "section-c8a5b3e399d2",
+        "零基础转行大概要多久？"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/operations-to-ai-pm/index.html": {
+    "schema": "a0622e7d79dd84c45142515e057f1cc2b336412b9795b90655ccb83bfadcd308",
+    "tdk": "0913f00f0743177c7ab2713f9f50c888fa27429cb9dc059fad365c7a2b02f4cc",
+    "prose_text": "bc2472a69bb0e7a80c862a946f17895a51db6ed9af4377d4f77a0b52e64d32f8",
+    "heading_anchors": [
+      [
+        "section-4e423b0cf5d4",
+        "运营背景在 AI 产品岗眼里，值钱的是什么？"
+      ],
+      [
+        "section-5ba7ffe04b15",
+        "用户洞察怎么翻译成产品语言？"
+      ],
+      [
+        "section-5f8eb06c29d6",
+        "运营人做 AI 项目，最容易犯什么错？"
+      ],
+      [
+        "section-3649fb58f86e",
+        "AI 产品的迭代节奏，运营思维用在哪里？"
+      ],
+      [
+        "section-155c784dfdd1",
+        "运营转行的路径，和其他背景差在哪？"
+      ],
+      [
+        "section-48141311cff3",
+        "面试怎么讲运营经历？"
+      ],
+      [
+        "section-45a6d115fdfb",
+        "常见问题"
+      ],
+      [
+        "section-8d623da83577",
+        "运营转 AI 产品，会被当成「只会写文案」吗？"
+      ],
+      [
+        "section-ef4ab35715dd",
+        "用户增长的经验，对应 AI 产品的什么岗位？"
+      ],
+      [
+        "section-83fd49affe0a",
+        "没做过 B 端，运营经验会不会只适用 C 端？"
+      ],
+      [
+        "section-235163ca8830",
+        "运营的爆款方法论对 AI 产品有用吗？"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/page/30/index.html": {
+    "schema": "9876bb7d0f4ed0d3a20d58eeb18cf512a0883d3704ef93bc2b32ea738037e28b",
+    "tdk": "b7464aec20aa94255d37418a7328a3a61507f4be60a1f5b456088b287ff12f58",
+    "prose_text": null,
+    "heading_anchors": [],
+    "media_count": 0,
+    "table_count": 0
   }
 }

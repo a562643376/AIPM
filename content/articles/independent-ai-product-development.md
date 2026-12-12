@@ -2,8 +2,8 @@
 id: article-independent-ai-product-development
 type: article
 slug: independent-ai-product-development
-title: AI产品经理进阶：如何独立实现完整的AI产品？
-seo_title: AI产品经理进阶：如何独立实现完整的AI产品？
+title: AI产品经理实战攻略：如何独立实现完整的AI产品？（一文读懂从想法到完整产品|言e实验室）
+seo_title: AI产品经理实战攻略：如何独立实现完整的AI产品？（一文读懂从想法到完整产品|言e实验室）
 description: 从行业经验、产品选题、实现规格、RAG与Agent架构、AI Coding和评测迭代出发，探讨如何独立推进完整AI产品及沉淀可复用的专业资产。
 keywords:
 - 产品经理
@@ -19,7 +19,7 @@ author: 言e实验室
 published_at: null
 updated_at: null
 status: published
-revision: 3
+revision: 4
 entities:
 - entity-product-manager
 - entity-ai-product-manager
@@ -126,6 +126,7 @@ attribution: 转载自言e实验室
 metadata_reviewed_at: '2026-12-11'
 canonical_review: local self canonical for knowledge resource; original source credited; authorization/index policy pending
 ---
+
 如果你是一位做了几年产品的产品经理，你可能积累了不少想法，却因为研发资源、时间或成本，一直停留在PRD里。AI Coding让这些想法有了新的实现机会。
 
 但做出Demo之后，新的问题也出现了：修改一个功能，另一个功能失效；Agent执行中断，AI反复修改却解决不了问题。
