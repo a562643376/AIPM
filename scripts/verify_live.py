@@ -44,6 +44,10 @@ def main():
   paths=['','wiki/yane-lab/','wiki/product-manager/','topics/entry-camp/','topics/advanced-camp/','topics/vibe-coding/','knowledge/','about/']; pages=[(u,h) for u,h in pages if u[len(base):] in paths];article=next(iter(x for x in m['urls'].items() if x[0].startswith(base+'articles/') and x[0].count('/')==base.count('/')+2),None)
   if article:pages.append(article)
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:list(ex.map(lambda pair:check('page',pair[0],200,pair[1]),pages))
+ image_manifest=P/'wechat-media-manifest.json';images=[]
+ if args.all and image_manifest.exists():
+  images=[(base+path,record['sha256']) for path,record in json.loads(image_manifest.read_text(encoding='utf8'))['assets'].items()]
+  with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:list(ex.map(lambda pair:check('article_image',pair[0],200,pair[1]),images))
  status,body,h,e=get(root+'robots.txt');robot={'url':root+'robots.txt','status':status,'error':e,'sitemap_declared':False,'sample_crawl_checks':{}}
  if status==200:
   text=body.decode('utf8',errors='replace');rp=urllib.robotparser.RobotFileParser();rp.parse(text.splitlines());robot['sitemap_declared']=base+'sitemap.xml' in (rp.site_maps() or []);robot['sample_crawl_checks']={ua:rp.can_fetch(ua,base) for ua in ['Googlebot','bingbot','Baiduspider','OAI-SearchBot','Claude-SearchBot']}

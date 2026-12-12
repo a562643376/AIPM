@@ -2,6 +2,7 @@ __pycache__/
 *.pyc
 .venv/
 dist/
+assets/wechat/
 reports/*
 !reports/v55-article-baseline.json
 !reports/v55-qa-coverage.json

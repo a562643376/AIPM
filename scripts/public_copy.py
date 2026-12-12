@@ -37,7 +37,7 @@ def source_note(item):
     if item['type']=='article':
         parts=['来源：AI产品经理说。' if item.get('author')=='AI产品经理说' else '转载自言e实验室。']
         if item.get('original_publisher'): parts.append('原发布账号：'+item['original_publisher']+'。')
-        if '实质内容可能主要在原图' in old: parts.append('原文部分信息见配图，请查阅原文；该内容不代表当前招聘信息。')
+        if '实质内容可能主要在原图' in old and not item.get('wechat_media_restored'): parts.append('原文部分信息见配图，请查阅原文；该内容不代表当前招聘信息。')
         elif item.get('archive_only'): parts.append('本文为往期资料，相关信息以原文发布时为准。')
         if '已省略联系方式' in old: parts.append('原文部分联系方式已省略。')
         if '反侵权联盟投稿联系方式' in old: parts.append('原文邮箱为历史反侵权联盟投稿联系方式，并非本站或悦增长的联系方式。')

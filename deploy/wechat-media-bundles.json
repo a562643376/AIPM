@@ -1,0 +1,84 @@
+{
+  "repository": "a562643376/AIPM",
+  "tag": "wechat-media-2026-12-12",
+  "parts": [
+    {
+      "name": "wechat-media-part-01.zip",
+      "sha256": "e2461d0ece7a9860d162955ba0e4e9d73a9e57a0de47329c819c2c32a1d76e28",
+      "files": 199,
+      "bytes": 31968846
+    },
+    {
+      "name": "wechat-media-part-02.zip",
+      "sha256": "5444a3eedabd7d10aa74a6e6c00c29850dbca709a3bc6a6d6ac1e39a27a99b9a",
+      "files": 139,
+      "bytes": 30183038
+    },
+    {
+      "name": "wechat-media-part-03.zip",
+      "sha256": "bea45cfde167ec70690952eb6414ca0ab5b09ff9387f8cfc0aa47f6f2558dc77",
+      "files": 198,
+      "bytes": 28266445
+    },
+    {
+      "name": "wechat-media-part-04.zip",
+      "sha256": "feea349ac29320749221b63e293aef2f398923c37532a3c0aab61fd378043b79",
+      "files": 152,
+      "bytes": 31519322
+    },
+    {
+      "name": "wechat-media-part-05.zip",
+      "sha256": "964d6d8008849d960f4e7eaae4e010b26a03757c3c718f3dd20eb7f49df58516",
+      "files": 223,
+      "bytes": 31881850
+    },
+    {
+      "name": "wechat-media-part-06.zip",
+      "sha256": "2d2a42a0d39cefb18d6005da695d6ced72b671741231e79a4534f9fb92bc6023",
+      "files": 181,
+      "bytes": 26173049
+    },
+    {
+      "name": "wechat-media-part-07.zip",
+      "sha256": "1a4d922adbaac171a1daa23bcde06a8f84e4122eeab88f16c5daca4647a8021b",
+      "files": 140,
+      "bytes": 29756076
+    },
+    {
+      "name": "wechat-media-part-08.zip",
+      "sha256": "cfd547abd3ed1c28de775323f885e24d38a828b36aa1b02e8705ae31adc6e3c4",
+      "files": 233,
+      "bytes": 32010833
+    },
+    {
+      "name": "wechat-media-part-09.zip",
+      "sha256": "398509974fdf3245d298e82031f5a2ea8bc178a28228c37eba09bd2fdd457bed",
+      "files": 181,
+      "bytes": 31916508
+    },
+    {
+      "name": "wechat-media-part-10.zip",
+      "sha256": "91549c197945ab713d576c3a597669f8191c88529d06187f36469aed03449feb",
+      "files": 334,
+      "bytes": 31724800
+    },
+    {
+      "name": "wechat-media-part-11.zip",
+      "sha256": "286b5d522460c7e8fe953b27ead5d1b56768374a0305400670510a60839de877",
+      "files": 209,
+      "bytes": 29203197
+    },
+    {
+      "name": "wechat-media-part-12.zip",
+      "sha256": "76da5ff1c6f99227c2bdb725717aa03a79ecb8ff912162ac40fab5bdcefbdd1e",
+      "files": 101,
+      "bytes": 31980592
+    },
+    {
+      "name": "wechat-media-part-13.zip",
+      "sha256": "8a0849fe4501db1a4dbd0cd4317af4d5c9b6d8d98f0c521577df6d45978fe153",
+      "files": 75,
+      "bytes": 15299416
+    }
+  ]
+}

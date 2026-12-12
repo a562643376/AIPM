@@ -160,7 +160,7 @@ def page(path,title,desc,template,section='',crumbs=None,item=None,listing=None,
     ctx=dict(base=BASE,title=title,description=desc,seo_title=seo_title,keywords=item['keywords'] if item else ['AI产品经理','行业知识库',title],robots=robots,canonical=canonical,author=item['author'] if item else '',schema={'@context':'https://schema.org','@graph':schema},item=item,nav=nav,section=section,crumbs=crumbs,rel=rel,listing=listing or [],domains=[],children=[],pages=[],current_path=path,total_items=0,current_page=1,previous_page=None,next_page=None,faq_anchor=None);ctx.update(kw);ctx['brand']=brand_context();ctx['course_choice']=COURSE_CHOICES.get(item['id']) if item else None;ctx['practice_references']=PRACTICE_REFERENCES
     ctx['verification']={name:os.environ[key] for name,key in [('google-site-verification','AIPM_GOOGLE_VERIFICATION'),('baidu-site-verification','AIPM_BAIDU_VERIFICATION'),('msvalidate.01','AIPM_BING_VERIFICATION')] if args.release and os.environ.get(key)}
     ctx['share_path']='assets/share.png';ctx['share_alt']='AIPM AI产品经理说品牌标识'
-    if item and item['images']:
+    if item and item['images'] and not item.get('wechat_media_restored'):
         first=item['images'][0]; image=Image.open(OUT/first['path']).convert('RGB');image.thumbnail((1200,630));canvas=Image.new('RGB',(1200,630),'#f4f8ff');canvas.paste(image,((1200-image.width)//2,(630-image.height)//2));ctx['share_path']='assets/share/'+item['slug']+'.jpg';(OUT/ctx['share_path']).parent.mkdir(exist_ok=True);canvas.save(OUT/ctx['share_path'],quality=85,optimize=True);ctx['share_alt']=first['alt']
     write(out,env.get_template(template).render(**ctx));registered.append({'path':path,'url':canonical,'indexable':indexable,'group':item['type'] if item else 'pages','title':title,'description':desc,'updated':str(item['updated_at']) if item and item.get('updated_at') else None})
 
@@ -180,10 +180,16 @@ def render_body(x):
     for img in soup.find_all('img'):
         data=next((i for i in x['images'] if img['src'].endswith(i['path'])),None)
         if not data:raise ValueError(f'Unregistered image {img["src"]}')
-        img['alt']=data['alt'];img['title']=data['alt'];img['width']=str(data['width']);img['height']=str(data['height']);img['loading']='lazy';img['decoding']='async';img['srcset']='../../'+data['small_path']+' '+str(data['small_width'])+'w, ../../'+data['path']+' '+str(data['width'])+'w';img['sizes']='(max-width: 800px) 100vw, 800px'
+        img['alt']=data['alt'];img['title']=data['alt'];img['width']=str(data['width']);img['height']=str(data['height']);img['loading']='lazy';img['decoding']='async'
+        if data['small_path']!=data['path']:
+            img['srcset']='../../'+data['small_path']+' '+str(data['small_width'])+'w, ../../'+data['path']+' '+str(data['width'])+'w';img['sizes']='(max-width: 800px) 100vw, 800px'
+        else:
+            img['srcset']='../../'+data['path']+' '+str(data['width'])+'w';img['sizes']='(max-width: 800px) 100vw, 800px'
         parent=img.parent
         if parent.name=='p' and parent.get_text(strip=True)=='' and len(parent.find_all('img'))==1:
-            parent.name='figure';cap=soup.new_tag('figcaption');cap.string=data['alt'];parent.append(cap)
+            parent.name='figure'
+            if data.get('caption',True):
+                cap=soup.new_tag('figcaption');cap.string=data['alt'];parent.append(cap)
     if x['type']=='topic':
         # Group existing H2 sections into semantic modules without changing source Markdown.
         module=None; question=None; faq=False; qcount=0
@@ -235,6 +241,7 @@ for x in items:
     write(OUT/x['path']/'index.md',txt+'\n')
     full={k:x[k] for k in ['id','type','title','description','category','subcategory','keywords','author','published_at','updated_at','revision','source_note','url','markdown_url','attributes','references']};full.update({'language':'zh-CN','body_markdown':x['body'],'body_sha256':hashlib.sha256(x['body'].encode()).hexdigest(),'entities':x['entity_refs'],'related_content':[c['id'] for c in x['related']],'status':'published' if args.release else 'candidate'}); 
     if x.get('provider'):full['provider']=x['provider']
+    if x.get('wechat_media_restored'):full.update(images=x['images'],wechat_media_restored=True)
     if x['id'] in COURSE_CHOICES:full.update(course_choice=COURSE_CHOICES[x['id']],practice_references=PRACTICE_REFERENCES)
     full.update({'scheduled_at':x.get('scheduled_at'),'date_kind':x.get('date_kind'),'source_published_at':x.get('source_published_at'),'attribution':x.get('attribution'),'author_kind':x.get('author_kind'),'author_entity':x.get('author_entity'),'seo_title':x.get('seo_title'),'canonical_strategy':x.get('canonical_strategy'),'original_publisher':x.get('original_publisher'),'source_ids':x.get('source_ids',[]),'about_entities':x.get('about_entities',[]),'mention_entities':x.get('mention_entities',[]),'index_policy':'archive_noindex' if x.get('archive_only') else 'self_canonical','publication_review':x.get('publication_review','pending'),'body_html_sha256':hashlib.sha256(b.encode()).hexdigest()})
     dump('data/content/'+x['id']+'.json',full)
