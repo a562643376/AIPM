@@ -1,7 +1,7 @@
 {
   "operator": "悦增长",
   "public_republication_authorized": true,
-  "scope": "V6.0 本批拟公开内容、知识数据及媒体资源；运营方已确认继续公开部署。 新增文章：AI产品经理岗位深度解读与AI产品经理学习成长路径探析，由运营方要求发布。 增补学习问题解答与既有品牌运营关系。; 2026-12-12 approved restoration of WeChat article images and typography; 2026-12-12 publish 21 deduplicated supplied manuscripts and update the existing product development article title; 2026-12-12 set publication dates for 29 articles and retire 61 weekly digests and 2 rights-dispute articles",
+  "scope": "V6.0 本批拟公开内容、知识数据及媒体资源；运营方已确认继续公开部署。 新增文章：AI产品经理岗位深度解读与AI产品经理学习成长路径探析，由运营方要求发布。 增补学习问题解答与既有品牌运营关系。; 2026-12-12 approved restoration of WeChat article images and typography; 2026-12-12 publish 21 deduplicated supplied manuscripts and update the existing product development article title; 2026-12-12 set publication dates for 29 articles and retire 61 weekly digests and 2 rights-dispute articles; 2026-12-16 publish nine recovered variant manuscripts",
   "approval_basis": "运营方明确确认本批公开转载及部署。",
   "historical_original_dates": 308,
   "editorial_schedules_without_verified_original_date": 34,
@@ -316,8 +316,8 @@
     "knowledge/facts.yaml": "4ae9eaf224514b6d31546c1ef1958a21fa5a7d4f0c24fef7017df09c724e4b05",
     "knowledge/handbook.yaml": "9b24a5f125d37d2744cdb1bbbfabb81fecef707fe9cc3f911b336d6ab58c1a90",
     "knowledge/intents.yaml": "76a91fa4eab20595f7c7999f1ed97cad19979331fea90a97e69fbc62dd7d1cb1",
-    "knowledge/revisions.yaml": "cac64a0305b8f67f56264ca2a5e05aa28ade499cb05bf5ceb810658c6a9f52c6",
-    "knowledge/sources.yaml": "a08e3c0afda630250279cb81f166176111d2dcf4873624281422b0d25ba9ccc9",
+    "knowledge/revisions.yaml": "01d61347951aa25d46c91bbb0629fcc04c8496dd0f72dc3d80d768d9eb330f8a",
+    "knowledge/sources.yaml": "e71db8aa66a1d4203216fad6702a14505d5d15c5890725255689915ae1a53f8b",
     "knowledge/taxonomy.yaml": "6fc4b477bf342ba0e3599ecf74368f02917535dc824166fb357866dde807a1de",
     "knowledge/wechat-source-only.yaml": "64fcb3d08ea604422b9adfd4c111e67bc67e6c06ab95d5ea3c8e38a3889742ed",
     "assets/css/site.css": "68eeeeb15ff96684b432fc81f24425ac320e2ef70dae37c42a0175c551613978",
@@ -2726,6 +2726,15 @@
     "assets/wechat/ff91a42e0445b4171e590dea.webp": "04a6bd7e0f969681f1c2b2579ef0663b89621d1fa9f6fc5043d29a5df9d6d873",
     "assets/wechat/ffd6163fd75791369bdb1d8e.webp": "3c6f79ceb2637b653858e19412563e73be4aa6bda7429fbd9238ac75dde722c9",
     "assets/wechat/ffeaddf1ab22e14a13357bf5.webp": "3cca95206dfeadc71c92c5ee07122f3de980c66374217c55c5bd629eea50c461",
-    "assets/wechat/fffc32f58729e9ee3bea6365.webp": "3c7999df6d5e1de1165305b6c04aa364809d10d52f1a8ebf4ee4c8e63bc7609a"
+    "assets/wechat/fffc32f58729e9ee3bea6365.webp": "3c7999df6d5e1de1165305b6c04aa364809d10d52f1a8ebf4ee4c8e63bc7609a",
+    "content/articles/industry-experience-to-ai-product.md": "fa2c949aed7c938c24093b12fe0da85df5a9a2ad6e2ecf3f1b9d1832c3558471",
+    "content/articles/ai-pm-technical-growth-by-city.md": "95744f5e0718d3df2b3b412a0bf8159284a9b0b61da21e54fb6fae4495d278b8",
+    "content/articles/ai-pm-professional-frontiers-2027.md": "71ca5471e653fbe6e2bafab74c2a1e5d82e5c46e2cddf240beddc6ac59056ba2",
+    "content/articles/ai-pm-beginners-training-and-practice.md": "d78706a61aaa9a0f23031f938456e47d89aa925f7960c52a9c583bea5dc9c172",
+    "content/articles/midyear-ai-pm-market-observation-2026.md": "56cf0df91950fb13891e2293ffc32cda170620d4c366d803b677aed801a75b5a",
+    "content/articles/cross-industry-ai-pm-transition-feasibility.md": "7b2cec319480d4935685e9662fb94a5656abf86fa30a1b77b94b14f27a393594",
+    "content/articles/vibe-coding-pm-capability-gaps.md": "b3c98b33aafeb51fb2f2d0af3a4d394c93e7062e90922f91118444daf2f50b0b",
+    "content/articles/yane-lab-ai-product-training-practice.md": "8ea552e67c8b941d3d3cde133f5dcccd1f285db75fb1d32a6022a49c4e8b952f",
+    "content/articles/ai-pm-from-technical-learning-to-product.md": "dbb3931d5fb006c8b956c17a42bc8f3146f49d70286db59d93e915ebbce60cc0"
   }
 }

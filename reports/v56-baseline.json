@@ -5551,5 +5551,606 @@
     ],
     "media_count": 0,
     "table_count": 0
+  },
+  "articles/ai-pm-beginners-training-and-practice/index.html": {
+    "schema": "5a6e65811c68752014ec48833d85050220f5634c34b8534d600e167631dcb7ed",
+    "tdk": "e3d4792101cadeb58b866bcf5396905faa2ef3a7474b52ed7f3ab2c2a98b23c0",
+    "prose_text": "ed0f85742b2797cc49a071614c647b887ee7da91e0a896bf910f35ea8cae2341",
+    "heading_anchors": [
+      [
+        "section-eddb3d86a963",
+        "01 零基础转型AI产品经理，需要建立哪些专业能力？"
+      ],
+      [
+        "section-d22d8f9f3afc",
+        "02 AI产品经理需要掌握哪些AI技术？"
+      ],
+      [
+        "section-b2a5fc5caf09",
+        "LLM：理解语言、知识与任务"
+      ],
+      [
+        "section-994bc972ceb3",
+        "RAG：让AI应用获得外部知识"
+      ],
+      [
+        "section-54ef6613847f",
+        "Workflow：组织明确的业务任务"
+      ],
+      [
+        "section-eb5bbb195164",
+        "Agent：处理需要动态判断的任务"
+      ],
+      [
+        "section-7a593832717a",
+        "MCP：连接外部工具与数据资源"
+      ],
+      [
+        "section-5a98b53dbc10",
+        "03 从个人经历出发，怎样选择AI产品实战项目？"
+      ],
+      [
+        "section-a451546dc412",
+        "04 零基础AI产品经理实战：从PRD到可运行产品"
+      ],
+      [
+        "section-0c2c55c7fc6b",
+        "第一步：明确产品需求及业务边界"
+      ],
+      [
+        "section-c4aac81da0fc",
+        "第二步：设计PRD与Build Spec"
+      ],
+      [
+        "section-2a4ebe1a01e0",
+        "第三步：设计系统架构"
+      ],
+      [
+        "section-dea6649da35f",
+        "第四步：利用AI Coding完成MVP"
+      ],
+      [
+        "section-f08a2e0827a7",
+        "05 AI产品经理怎样建立Eval评测能力？"
+      ],
+      [
+        "section-6f678ba26f29",
+        "06 零基础AI产品经理培训训练营应该怎么选？"
+      ],
+      [
+        "section-801d1358184b",
+        "07 一个AI产品项目，应该沉淀哪些专业成果？"
+      ],
+      [
+        "section-b62f461b3c71",
+        "写在最后"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 3
+  },
+  "articles/ai-pm-from-technical-learning-to-product/index.html": {
+    "schema": "54b565a0ee05426255fae17c4a3032be9f4fa4e8a1db9e9cfc964d7bc5de0ce2",
+    "tdk": "de710ebb521024c16c4a0e9966ce49ccf7ba1e3cee29a3f146c274f95ccd42c9",
+    "prose_text": "f106ae78a6d372ecca4884481ad12846de8e5cb0b3e899cd0fc86561493f356f",
+    "heading_anchors": [
+      [
+        "section-c91d5d153194",
+        "一、AI已经能够辅助开发产品，产品经理的价值在哪里？"
+      ],
+      [
+        "section-806d69e3c447",
+        "二、为什么学习了很多AI技术，还是做不好产品？"
+      ],
+      [
+        "section-f852ed41f31f",
+        "三、AI产品经理需要怎样的专业能力架构？"
+      ],
+      [
+        "section-621920bd51e0",
+        "四、产品经理为什么需要学习RAG、Agent和AI Coding？"
+      ],
+      [
+        "section-175567fa6299",
+        "五、XRadar：AI产品经理如何理解商业需求与技术选型？"
+      ],
+      [
+        "section-58c645a87b93",
+        "六、行业经验为什么能够成为AI产品创造的起点？"
+      ],
+      [
+        "section-f84d4ab5a744",
+        "服装设计AI图库：专业知识如何影响产品设计？"
+      ],
+      [
+        "section-ea215d15c1c4",
+        "玉雕仙人：生成效果不等于专业价值"
+      ],
+      [
+        "section-c927abc49307",
+        "七、Claude Pet：个人产品不一定需要从宏大的需求开始"
+      ],
+      [
+        "section-afe38b930080",
+        "八、刷题宝：AI产品评测不能只关注模型输出"
+      ],
+      [
+        "section-09b3fe90a646",
+        "九、从个人想法到完整产品，项目实践怎样组织？"
+      ],
+      [
+        "section-f26588132536",
+        "定位与选题：理解自己为什么做这个产品"
+      ],
+      [
+        "section-0fc2792d17ae",
+        "开发与评测：让产品方案进入实际验证"
+      ],
+      [
+        "section-afa431f61bd8",
+        "展示与复盘：将项目经历变成个人专业经验"
+      ],
+      [
+        "section-26c938799432",
+        "十、怎样判断自己已经具备AI产品经理能力？"
+      ],
+      [
+        "section-40fa315398a1",
+        "十一、不同职业背景的人，应该怎样规划AI产品经理成长路径？"
+      ],
+      [
+        "section-d521fd9bd552",
+        "十二、从个人创造到企业AI应用，什么才是长期职业价值？"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 4
+  },
+  "articles/ai-pm-professional-frontiers-2027/index.html": {
+    "schema": "9211358568a44edc4e478434f9e38ffd367b5e76f263805b9662bd2c62b528c8",
+    "tdk": "38e460fdc29ebaed98d72597dff49bb0d87f3635e8e195d7323d62b1fb85d465",
+    "prose_text": "3835d55fdf277d2cf189f92f014878e303bf5693cbcf749db62fc73460490acb",
+    "heading_anchors": [
+      [
+        "section-b965beaff530",
+        "01 AI应用正在进入更加复杂的业务环境"
+      ],
+      [
+        "section-1df01012badc",
+        "02 AI产品经理值得深入的四个技术方向"
+      ],
+      [
+        "section-5a93598374f4",
+        "1. 行业AI：从单一模型能力深入业务系统"
+      ],
+      [
+        "section-e97a804e894f",
+        "2. Agent：从工作流配置深入系统运行机制"
+      ],
+      [
+        "section-74c8676c7238",
+        "3. AI评测：从输出质量深入任务质量"
+      ],
+      [
+        "section-3b18c443ba15",
+        "4. Physical AI：探索智能设备背后的软件系统"
+      ],
+      [
+        "section-37ebb5a4a33c",
+        "03 AI Coding之后，产品经理为什么需要理解Harness？"
+      ],
+      [
+        "section-5b81ab4d6619",
+        "04 AI产品评测，需要建立怎样的诊断体系？"
+      ],
+      [
+        "section-65bf7a622c08",
+        "输出质量：模型有没有正确完成认知任务？"
+      ],
+      [
+        "section-bb3f55e86300",
+        "系统评测：任务是否按照预期完成？"
+      ],
+      [
+        "section-e61e91d63002",
+        "用户价值：产品有没有改善实际工作？"
+      ],
+      [
+        "section-6f5754744a16",
+        "05 从个人AI产品中积累工程经验"
+      ],
+      [
+        "section-621e7ac5b490",
+        "06 AI产品经理应该将技术学到什么程度？"
+      ],
+      [
+        "section-31daac9b7a41",
+        "07 2027年，为自己建立可持续的专业积累"
+      ],
+      [
+        "section-04830193b408",
+        "总结"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 2
+  },
+  "articles/ai-pm-technical-growth-by-city/index.html": {
+    "schema": "ab44fc62e8f7f86815b774fd5a0e9466c92f6743d9328cb0cabc175987bfbaf5",
+    "tdk": "df4f827962f6bf62a685f3a94897202f1ec3483b2035a0a8c5014e715f3a23c3",
+    "prose_text": "36455b40c799793fdb1d8d608e8db9849d4bf78c7998016f347ccdaa25c1da3b",
+    "heading_anchors": [
+      [
+        "section-0ad3ae7be329",
+        "01 北京：深入Agent、AI平台与复杂系统设计"
+      ],
+      [
+        "section-ec2b12c88864",
+        "02 上海：将行业知识转化为AI系统能力"
+      ],
+      [
+        "section-ae9f4ebfc275",
+        "03 深圳：端侧AI、多模态与软硬件协同"
+      ],
+      [
+        "section-5bf2ece4ccfb",
+        "04 杭州：AI应用、工作流与数字商业"
+      ],
+      [
+        "section-66bde6e8dc60",
+        "05 开发者转型AI产品经理，应该选择什么方向？"
+      ],
+      [
+        "section-ff56d6c662e5",
+        "06 用一个个人项目，验证自己的技术发展方向"
+      ],
+      [
+        "section-5b10f2d4c8f9",
+        "07 城市选择，也是一种技术成长选择"
+      ],
+      [
+        "section-b62f461b3c71",
+        "写在最后"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/cross-industry-ai-pm-transition-feasibility/index.html": {
+    "schema": "d2c454c67d997b4082c5d9c649e716f9d65ea3e9457c5e3e8b64a2408b7564b3",
+    "tdk": "f0d80f16cf657900340392f31a1b703e51c9e335b76fe25f4dadc80942752564",
+    "prose_text": "0d894072c6a0132211bde0db862e7a6a11635349107b2af158c113293cc654da",
+    "heading_anchors": [
+      [
+        "section-94fbd988b050",
+        "01 别急着清零，你的八年工作经验去哪了？"
+      ],
+      [
+        "section-f42fe93493e9",
+        "02 程序员转型AI产品经理现实吗？代码之外你还会什么？"
+      ],
+      [
+        "section-ed12c5b57687",
+        "03 测试和运维转型AI产品经理，谁说你们只会找Bug？"
+      ],
+      [
+        "section-f1c40a1c0ee9",
+        "04 传统产品经理转AI产品经理，还用重学一遍PRD吗？"
+      ],
+      [
+        "section-d41e5813e3f5",
+        "05 运营转型AI产品经理，别只会让AI帮你写周报"
+      ],
+      [
+        "section-ea07bd786961",
+        "06 UI、UX和视觉设计师转型AI产品经理，真有那么远吗？"
+      ],
+      [
+        "section-3e1efcaee742",
+        "07 数据分析师转型AI产品经理：分析完了，然后呢？"
+      ],
+      [
+        "section-1dd6aae894fc",
+        "08 项目经理、实施顾问和售前：你真的只会开会吗？"
+      ],
+      [
+        "section-88504c699862",
+        "09 教师、金融和制造从业者，难道非得离开原行业？"
+      ],
+      [
+        "section-05f6dc19758a",
+        "10 计算机专业应届生和零基础新人，谁更有机会？"
+      ],
+      [
+        "section-f624399dbee8",
+        "11 工作五年、十年，三十多岁才转AI产品经理晚不晚？"
+      ],
+      [
+        "section-8ab9712440e4",
+        "12 转型不是学完一套课，AI产品经理的能力到底怎么补？"
+      ],
+      [
+        "section-cbc612f0f75a",
+        "13 会Vibe Coding之后，为什么还要研究商业价值？"
+      ],
+      [
+        "section-9c65f93d0b7a",
+        "14 作品集别只放截图，面试官到底想知道什么？"
+      ],
+      [
+        "section-eaf433a45bb1",
+        "15 AI时代，别让自己的能力被一个岗位名称限制了"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/industry-experience-to-ai-product/index.html": {
+    "schema": "a7eff43ceb399a7d0919a0b2b357ec36e1b3d9fdfee99a0bf4fd1fe9fcde4db5",
+    "tdk": "54cf0348d09e069d91e683bf383482a10f90818068b3724425d9d85f27cd001a",
+    "prose_text": "76f07dca9ac723aba75cb09b6c916dd55dd5d5cd5922232fe4d4340b566829b7",
+    "heading_anchors": [
+      [
+        "section-edbfa57ee41d",
+        "01 AI产品经理与传统产品经理，核心区别在哪里？"
+      ],
+      [
+        "section-e44d66845dfe",
+        "02 AI Coding降低了实现门槛，行业经验的价值在哪里？"
+      ],
+      [
+        "section-ca4901b67be7",
+        "03 如何通过个人项目建立AI产品经理的工程实践能力？"
+      ],
+      [
+        "section-3ac1d6003243",
+        "第一阶段：建立个人专业能力地图"
+      ],
+      [
+        "section-429478f675ba",
+        "第二阶段：从产品机会形成Spec"
+      ],
+      [
+        "section-256abb10316d",
+        "第三阶段：设计AI产品系统"
+      ],
+      [
+        "section-2e9004d72943",
+        "第四阶段：通过AI Coding完成核心任务"
+      ],
+      [
+        "section-3bea493baa1f",
+        "第五阶段：通过Eval验证产品价值"
+      ],
+      [
+        "section-85538d70a679",
+        "04 垂直AI产品案例：行业知识怎样形成产品差异？"
+      ],
+      [
+        "section-b170cff345dd",
+        "案例一：服装设计AI图库"
+      ],
+      [
+        "section-0b0f5128e17c",
+        "案例二：玉雕仙人"
+      ],
+      [
+        "section-ebed92b6c14c",
+        "05 一个AI产品项目，能够沉淀哪些职业资产？"
+      ],
+      [
+        "section-7b07f18d08a7",
+        "06 在职产品经理应该怎样规划AI学习路径？"
+      ],
+      [
+        "section-b62f461b3c71",
+        "写在最后"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 4
+  },
+  "articles/midyear-ai-pm-market-observation-2026/index.html": {
+    "schema": "13506d67e9002c3fb45368feb07f75fbdc3fd7bc59a4bf31af0bb91cb3f12f81",
+    "tdk": "be3174fca4fa6dd3c18bc4d1f1d6a5d9f7e78ccbd7d176e93aa2beea9b4ee761",
+    "prose_text": "7e52fd3e1b4fa79de6cb1bb1c140f10fa917c13b5b65dca6dd606e3e7ecc07df",
+    "heading_anchors": [
+      [
+        "section-0f1f22026219",
+        "从新增AI岗位到重塑既有业务，企业用人需求正在发生结构性变化"
+      ],
+      [
+        "section-3339ce862468",
+        "Agent岗位超过300条，技术普及正在重塑人才竞争方式"
+      ],
+      [
+        "section-f34552b0de6a",
+        "岗位机会与求职压力并存，人才市场呈现经验与能力分层"
+      ],
+      [
+        "section-a58b84444b21",
+        "京沪杭深产业需求呈现差异，垂直行业将成为AI人才的重要发展空间"
+      ],
+      [
+        "section-057f32df847a",
+        "从职业焦虑到能力重构，既有行业经验迎来新的应用空间"
+      ],
+      [
+        "section-c0fe8dd662c1",
+        "AI时代的教育价值，在于建立面向未来的持续成长能力"
+      ],
+      [
+        "section-cbe7fff57844",
+        "关于《2026年中AI产品经理岗位市场观察》"
+      ],
+      [
+        "section-a8a9b6bb27b5",
+        "关于言e实验室（YAN-E LAB）"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 1
+  },
+  "articles/page/26/index.html": {
+    "schema": "691f35d49421c053af44394541583f202f851409794e6ff0673396e48265fd62",
+    "tdk": "23532c258892ab54978452e902d6bfa47588a42dbf0b74be1f0654a824cf61af",
+    "prose_text": null,
+    "heading_anchors": [],
+    "media_count": 0,
+    "table_count": 0
+  },
+  "articles/vibe-coding-pm-capability-gaps/index.html": {
+    "schema": "f54b55b9d7b40f656b9096ab2d2336650cd12f72990572271aa040b47322d57f",
+    "tdk": "e338ed8bcc6edbf8b9cbeb3797542cd4655c5c2568bbe9048844287f7b4a002e",
+    "prose_text": "b4104db7115f749cf132c68cc40a02cfec9942330e60d4f69ef7cf7fcf19fb55",
+    "heading_anchors": [
+      [
+        "section-9d71caf51a59",
+        "01 产品经理终于可以为自己的想法负责了"
+      ],
+      [
+        "section-60c3480d4f89",
+        "一件小事，也能做成一个产品"
+      ],
+      [
+        "section-a2bb366d70e0",
+        "02 会用 AI 写代码，怎么反而把项目做崩了？"
+      ],
+      [
+        "section-c9a209bb6128",
+        "03 AI 越强，人的行业经验反而越有意思"
+      ],
+      [
+        "section-db3c46016a50",
+        "做跨境电商的人，可以怎样利用 AI？"
+      ],
+      [
+        "section-9e42352b966c",
+        "AI 还可以做服装设计和玉雕？"
+      ],
+      [
+        "section-67d0ee0627c1",
+        "04 别只顾着研究 Prompt，先看看需求有没有写明白"
+      ],
+      [
+        "section-c0c757bcca15",
+        "产品经理真正需要练习的是需求表达"
+      ],
+      [
+        "section-87f0d84f56df",
+        "05 来做一个真正有业务价值的 AI Agent"
+      ],
+      [
+        "section-e6ebe1c89809",
+        "先别搭 Agent，看看客服每天在忙什么"
+      ],
+      [
+        "section-5e4209227031",
+        "RAG、Workflow 和 Agent，到底该怎么选？"
+      ],
+      [
+        "section-c1987325686f",
+        "AI 售后产品应该是什么架构？"
+      ],
+      [
+        "section-f09dccd14861",
+        "给 AI 一份真正可执行的开发任务"
+      ],
+      [
+        "section-6750c21a54d8",
+        "06 给 Vibe Coding 加一点工程纪律"
+      ],
+      [
+        "section-04ab02f103f4",
+        "07 AI 产品终于做出来了，怎么知道它有没有用？"
+      ],
+      [
+        "section-7d9f181472d8",
+        "AI 评测，不只是检查答案对不对"
+      ],
+      [
+        "section-b2a8fe418362",
+        "再来算一笔账"
+      ],
+      [
+        "section-1294e54c1c40",
+        "08 学了这么多，到底应该怎样成为 AI 产品经理？"
+      ],
+      [
+        "section-c690a40b50b2",
+        "09 写在最后：别把创造力也交给 AI"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 4
+  },
+  "articles/yane-lab-ai-product-training-practice/index.html": {
+    "schema": "d5b5f116e2ec68ddd2f2718fb987bb3cb607124e745ea562df0f24ec40a857e6",
+    "tdk": "d6274b9c86b17c334e4779bb63caf0aeaeabf016ca963f50ae6ecfc3401f1097",
+    "prose_text": "e80b29e886bb1d6f7135c51c97a3f86f5b5b9f5c525e9d2999c3def4c9df482c",
+    "heading_anchors": [
+      [
+        "section-4d9ef23887b6",
+        "01 AI时代正在重新定义产品人才"
+      ],
+      [
+        "section-eecd2e36966c",
+        "02 AI产品经理与传统产品经理的能力关系"
+      ],
+      [
+        "section-1b5529e63136",
+        "03 AI产品经理首先需要建立什么样的产品思维？"
+      ],
+      [
+        "section-25774e5e48cc",
+        "04 产品规划、原型设计与RAG、Agent、AI Coding的关系"
+      ],
+      [
+        "section-4cc378944d01",
+        "05 不同职业背景的人如何建立AI产品能力？"
+      ],
+      [
+        "section-bbd60eb64764",
+        "06 从知识学习到独立产品实践"
+      ],
+      [
+        "section-486ded892eee",
+        "07 从言e实验室的项目实践看产品创造力"
+      ],
+      [
+        "section-bdc6193347f7",
+        "XRadar：从行业经验出发理解产品机会"
+      ],
+      [
+        "section-4581b986e867",
+        "Claude Pet：产品创造从一个小问题开始"
+      ],
+      [
+        "section-163c71a44cb7",
+        "刷题宝：在个人实践中理解完整的产品过程"
+      ],
+      [
+        "section-87d0c4f8246c",
+        "行业知识与AI技术还可以产生哪些产品？"
+      ],
+      [
+        "section-50470dc64690",
+        "08 AI产品效果评估：从能够运行到真正有效"
+      ],
+      [
+        "section-a71acd15f392",
+        "09 从个人项目到职业能力资产"
+      ],
+      [
+        "section-d0b1f6c90e3c",
+        "10 AI产品人才为什么需要多专业视角与持续实践？"
+      ],
+      [
+        "section-a8efd74eba49",
+        "11 AI时代的个人创造力与长期职业成长"
+      ]
+    ],
+    "media_count": 0,
+    "table_count": 5
   }
 }
