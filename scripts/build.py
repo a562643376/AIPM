@@ -107,6 +107,8 @@ def entnode(e):
     return o
 def page(path,title,desc,template,section='',crumbs=None,item=None,listing=None,indexable=True,**kw):
     crumbs=crumbs or []; canonical=BASE+path if path!='404.html' else None; key=canonical+'#webpage' if canonical else BASE+'404.html#webpage'; seo_title=(item.get('seo_title') if item else title)+' - AI产品经理说' if path else 'AI产品经理说 AIPM - AI产品经理专业内容与行业研究';
+    if listing and kw.get('current_page',1)>1:
+        desc=f"{title}，本页收录{len(listing)}篇内容，包括"+'、'.join(x['title'] for x in listing[:2])+'等。'
     schema=[{'@type':'WebSite','@id':siteid,'name':'AI产品经理说','alternateName':'AIPM','url':BASE,'inLanguage':'zh-CN'}, {'@type':'CollectionPage' if listing is not None or template in ('home.html','archive.html') else 'WebPage','@id':key,'name':title,'description':desc,'url':canonical or BASE+'404.html','inLanguage':'zh-CN','isPartOf':{'@id':siteid}}]
     if args.release:
         publisher_id=BASE+'#site-operator'
@@ -181,6 +183,46 @@ def page(path,title,desc,template,section='',crumbs=None,item=None,listing=None,
     ctx['share_path']='assets/share.png';ctx['share_alt']='AIPM AI产品经理说品牌标识'
     if item and item['images'] and not item.get('wechat_media_restored'):
         first=item['images'][0]; image=Image.open(OUT/first['path']).convert('RGB');image.thumbnail((1200,630));canvas=Image.new('RGB',(1200,630),'#f4f8ff');canvas.paste(image,((1200-image.width)//2,(630-image.height)//2));ctx['share_path']='assets/share/'+item['slug']+'.jpg';(OUT/ctx['share_path']).parent.mkdir(exist_ok=True);canvas.save(OUT/ctx['share_path'],quality=85,optimize=True);ctx['share_alt']=first['alt']
+    # Link the visible page, its navigation and the primary entity in one graph.
+    web=schema[1]
+    web['inLanguage']='zh-CN'
+    lesson=kw.get('lesson')
+    if lesson:
+        author=entnode('entity-yane-editorial')
+        tags=list(dict.fromkeys(['AI产品经理',lesson['section'],lesson['course']]))
+        ctx.update(author=author['name'],keywords=tags)
+        article={'@type':'Article','@id':canonical+'#content','name':title,'headline':title,
+                 'description':desc,'url':canonical,'mainEntityOfPage':{'@id':key},
+                 'inLanguage':'zh-CN','articleSection':lesson['section'],'keywords':tags,
+                 'datePublished':lesson['published'],'isBasedOn':lesson['source'],
+                 'creditText':'转载自言e实验室','author':{k:author[k] for k in ('@type','@id','name')}}
+        if args.release:article['publisher']={'@id':publisher_id}
+        web['mainEntity']={'@id':article['@id']}
+        schema.extend([author,article])
+        write(OUT/path/'source.json',json.dumps(dict(title=title,url=canonical,author=ctx['author'],
+              datePublished=lesson['published'],source=lesson['source'],section=lesson['section'],
+              course=lesson['course'],text=BeautifulSoup(kw['body'],'html.parser').select_one('.lesson-copy').get_text(' ',strip=True)),ensure_ascii=False))
+    if kw.get('directory'):
+        web['@type']='CollectionPage'
+        schema.append({'@type':'ItemList','itemListElement':[
+            {'@type':'ListItem','position':i,'name':name,'url':BASE+'handbook/'+slug+'/'}
+            for i,(slug,name) in enumerate(kw['directory'],1)]})
+    for node in schema:
+        kind=node['@type']
+        if kind=='BreadcrumbList':
+            node['@id']=(canonical or BASE+'404.html')+'#breadcrumb'
+            trail=node['itemListElement']
+            if trail[-1].get('item') and trail[-1]['item']!=canonical:
+                trail.append({'@type':'ListItem','position':len(trail)+1,'name':title})
+            trail[-1]['item']=canonical
+            web['breadcrumb']={'@id':node['@id']}
+        if kind=='ItemList':
+            node['@id']=canonical+'#list'
+            web['mainEntity']={'@id':node['@id']}
+        if kind=='Article' and item:node['articleSection']=display_label(item['category_name'])
+    if canonical:
+        web['keywords']=ctx['keywords']
+        web['isAccessibleForFree']=True
     write(out,env.get_template(template).render(**ctx));registered.append({'path':path,'url':canonical,'indexable':indexable,'group':item['type'] if item else 'pages','title':title,'description':desc,'updated':str(item['updated_at']) if item and item.get('updated_at') else None})
 
 def render_body(x):

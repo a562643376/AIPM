@@ -20,9 +20,10 @@ def render(root,page,domains):
     name='言e实验室课程与延伸阅读'
     def links(k):
         return '<ol>'+''.join('<li><a rel="bookmark" title="{}" href="{}/">{}</a></li>'.format(html.escape(docs[c][0]),c.split('/')[-1],html.escape(docs[c][0])) for c in children[k])+'</ol>'
-    page('handbook/',name,'言e实验室的 260 篇课程文章与 1,627 篇延伸阅读，按课程整理。','page.html',body=links(''))
+    page('handbook/',name,'言e实验室的 260 篇课程文章与 1,627 篇延伸阅读，按课程整理。','page.html',body=links(''),directory=[(k,docs[k][0]) for k in children['']])
     labels={d['id']+'/'+c['id']:c['name'] for d in domains for c in d['children']}
     mapping=json.loads((root/'scripts/lesson_categories.json').read_text())
+    summaries=set()
     for k,(title,url,desc,body) in docs.items():
         parent,sep,_=k.partition('/')
         crumbs=[dict(name='全部文章',path='articles/'),dict(name=labels[mapping[parent]],path='knowledge/'+mapping[parent]+'/')]
@@ -36,9 +37,27 @@ def render(root,page,domains):
             if target:
                 a['href']=('../'*(2 if sep else 1))+target[len('/handbook/'):]
             if not a.get_text(strip=True):a['aria-label']=a.get('title') or title
-        credit=f'<p>作者 · 言e实验室　<a href="{html.escape(url)}" title="查看言e实验室原文" rel="external noopener">转载自言e实验室官网</a></p>'
+        # Keep complete sentences from the introduction, without navigation text.
+        paragraphs=[' '.join(p.stripped_strings) for p in s.select('p') if not p.find_parent('details')]
+        lead=' '.join(paragraphs).strip()
+        sentences=re.findall(r'[^。！？]+[。！？][”’]?',lead)
+        summary=''
+        for sentence in sentences:
+            if len(summary+sentence)>150:break
+            summary+=sentence
+            if len(summary)>=78:break
+        if summary.strip():
+            desc=summary.strip()
+        elif lead:
+            desc=lead if len(lead)<=150 else lead[:149]+'…'
+        if desc in summaries:
+            desc=title+'｜'+desc
+        summaries.add(desc)
+        section=labels[mapping[parent]]
+        lesson=dict(source=url,section=section,course=docs[parent][0],published='2026-12-19')
+        credit=f'<p class="meta">作者：言e实验室　转载日期：<time datetime="{lesson["published"]}">{lesson["published"]}</time>　<span class="source"><a href="{html.escape(url)}" title="查看言e实验室原文" rel="external noopener">转载自言e实验室官网</a></span></p>'
         more='<h2>延伸阅读</h2>'+links(k) if children[k] else ''
-        page('handbook/'+k+'/',title,desc,'page.html',section='articles/',crumbs=crumbs,body=credit+'<article class="lesson-copy">'+str(s)+'</article>'+more)
+        page('handbook/'+k+'/',title,desc,'page.html',section='articles/',crumbs=crumbs,lesson=lesson,body=credit+'<article class="lesson-copy">'+str(s)+'</article>'+more)
 
 def verify(docs,path,soup):
     key=path[len('handbook/'):-len('/index.html')]

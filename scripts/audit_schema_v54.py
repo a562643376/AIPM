@@ -10,7 +10,7 @@ R=Path(__file__).resolve().parents[1];D=R/'dist';P=R/'reports';errors=[];counts=
 common={'@type','@id','name','description','url','alternateName'}
 creative=common|{'inLanguage','author','creditText','about','mentions','isPartOf','citation','datePublished','dateModified','image','keywords','isBasedOn','mainEntityOfPage','headline','provider','mainEntity','publisher'}
 profile={
- 'WebSite':creative,'WebPage':creative,'CollectionPage':creative,'Article':creative,'Course':creative,'CreativeWork':creative,'DefinedTermSet':creative,
+ 'WebSite':creative,'WebPage':creative|{'breadcrumb','isAccessibleForFree'},'CollectionPage':creative|{'breadcrumb','isAccessibleForFree'},'Article':creative|{'articleSection'},'Course':creative,'CreativeWork':creative,'DefinedTermSet':creative,
  'Organization':common|{'brand'},'Person':common,'Brand':common,'DefinedTerm':common|{'inDefinedTermSet'},
  'BreadcrumbList':common|{'itemListElement'},'ItemList':common|{'itemListElement'},'ListItem':common|{'item','position'},'ImageObject':creative|{'caption','width','height'}}
 E={e['@id']:e for e in json.loads((D/'data/entities.json').read_text())}
@@ -37,7 +37,7 @@ for p in sorted(D.rglob('*.html')):
    if k in o:
     try:date.fromisoformat(o[k][:10])
     except Exception:err('invalid date '+k)
-  for k,ts in [('mainEntityOfPage',{'WebPage','CollectionPage'}),('isPartOf',{'WebSite','WebPage','CollectionPage'}),('provider',{'Organization','Person'}),('publisher',{'Organization','Person'}),('brand',{'Brand','Organization'}),('inDefinedTermSet',{'DefinedTermSet'}),('mainEntity',None)]:
+  for k,ts in [('mainEntityOfPage',{'WebPage','CollectionPage'}),('isPartOf',{'WebSite','WebPage','CollectionPage'}),('provider',{'Organization','Person'}),('publisher',{'Organization','Person'}),('brand',{'Brand','Organization'}),('inDefinedTermSet',{'DefinedTermSet'}),('mainEntity',None),('breadcrumb',{'BreadcrumbList'})]:
    if k in o:ref(o[k],ts)
   for k in ('about','mentions'):
    for v in o.get(k,[]):ref(v)
@@ -59,6 +59,17 @@ for p in sorted(D.rglob('*.html')):
    e=E[o['@id']]
    if o.get('name')!=e['name'] or o.get('description')!=e.get('description'):err('cross-page entity identity mismatch '+e['id'])
  for o in g:node(o)
+ canonical=s.select_one('link[rel=canonical]')
+ if canonical:
+  web=nodes.get(canonical['href']+'#webpage',{})
+  if web.get('inLanguage')!='zh-CN' or web.get('url')!=canonical['href']:err('page identity mismatch')
+  if web.get('description')!=s.select_one('meta[name=description]')['content']:err('summary mismatch')
+ if s.select_one('article.lesson-copy'):
+  record=json.loads((p.parent/'source.json').read_text(encoding='utf8'))
+  article=nodes.get(record['url']+'#content',{})
+  if article.get('isBasedOn')!=record['source'] or record['source']!=s.select_one('.source a')['href']:err('reprint source mismatch')
+  if not record['text'] or record['text']!=s.select_one('article.lesson-copy').get_text(' ',strip=True):err('machine-readable text mismatch')
+  if article.get('datePublished')!=record['datePublished'] or article.get('articleSection')!=record['section']:err('reprint metadata mismatch')
  # Same visible attribution and publication date across formats, no fake scheduled datePublished.
  if s.select_one('.prose') and any(o.get('@type')=='Article' for o in g):
   o=next(o for o in g if o.get('@type')=='Article');meta=s.select_one('.meta').get_text(' ',strip=True)
