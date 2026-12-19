@@ -22,7 +22,7 @@ for p in D.rglob('*.html'):
  if not p.relative_to(D).as_posix().startswith('articles/'):
   # Apply the article-body rules to attributed reprints. Keep checking editorial wrappers.
   if p.relative_to(D).as_posix().startswith('handbook/'):
-   for body in s.select('article.lesson-copy'):body.decompose()
+   for body in s.select('article.lesson-copy, ol a[rel~=bookmark]'):body.decompose()
   for n in s.select('.prose'):scan(str(p.relative_to(D))+':editorial body',n.get_text(' ',strip=True),editorial)
 raw={};raw_meta={}
 for p in (R/'content').rglob('*.md'):
