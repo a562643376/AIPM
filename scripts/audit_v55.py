@@ -25,7 +25,8 @@ for x in rels:check(x in idx.get(x['from'],{}).get('outgoing',[]) and x in idx.g
 for x in read('intents.json'):check(set(x['content_ids'])<=raw.keys(),'intent ref '+x['id'])
 for x in read('handbook.json'):check(x['source_id'] in S and x['content_id'] in raw,'handbook ref '+x['source_id'])
 for x in read('revisions.json'):check(x['content_id'] in raw and x['body_sha256']==h(public_body(x['content_id'],raw[x['content_id']][1])) and x['revision']==raw[x['content_id']][0]['revision'],'revision mismatch '+x['content_id'])
-children=[c for d in read('taxonomy.json') for c in d['children']];check(len(children)==33 and sum(c['count'] for c in children)==len(raw),'taxonomy count')
+import handbook
+children=[c for d in read('taxonomy.json') for c in d['children']];check(len(children)==33 and sum(c['count'] for c in children)==len(raw)+len(handbook.load(R)),'taxonomy count')
 for c in children:
  if c['count']:check(bool(c['path']) and (D/c['path']/'index.html').is_file(),'missing subdomain '+c['id'])
  else:check(not c.get('path'),'empty subdomain has URL '+c['id'])

@@ -9,7 +9,7 @@ def load(root):
     assert len(docs)==1887 and len({v[1] for v in docs.values()})==1887
     return docs
 
-def render(root,page):
+def render(root,page,domains):
     docs=load(root)
     children=defaultdict(list)
     paths={v[1]:'/handbook/'+k+'/' for k,v in docs.items()}
@@ -21,9 +21,11 @@ def render(root,page):
     def links(k):
         return '<ol>'+''.join('<li><a rel="bookmark" title="{}" href="{}/">{}</a></li>'.format(html.escape(docs[c][0]),c.split('/')[-1],html.escape(docs[c][0])) for c in children[k])+'</ol>'
     page('handbook/',name,'言e实验室的 260 篇课程文章与 1,627 篇延伸阅读，按课程整理。','page.html',body=links(''))
+    labels={d['id']+'/'+c['id']:c['name'] for d in domains for c in d['children']}
+    mapping=json.loads((root/'scripts/lesson_categories.json').read_text())
     for k,(title,url,desc,body) in docs.items():
         parent,sep,_=k.partition('/')
-        crumbs=[dict(name=name,path='handbook/')]
+        crumbs=[dict(name='全部文章',path='articles/'),dict(name=labels[mapping[parent]],path='knowledge/'+mapping[parent]+'/')]
         if sep:
             crumbs.append(dict(name=docs[parent][0],path='handbook/'+parent+'/'))
         s=BeautifulSoup(body,'html.parser')
@@ -36,7 +38,7 @@ def render(root,page):
             if not a.get_text(strip=True):a['aria-label']=a.get('title') or title
         credit=f'<p>作者 · 言e实验室　<a href="{html.escape(url)}" title="查看言e实验室原文" rel="external noopener">转载自言e实验室官网</a></p>'
         more='<h2>延伸阅读</h2>'+links(k) if children[k] else ''
-        page('handbook/'+k+'/',title,desc,'page.html',crumbs=crumbs,body=credit+'<article class="lesson-copy">'+str(s)+'</article>'+more)
+        page('handbook/'+k+'/',title,desc,'page.html',section='articles/',crumbs=crumbs,body=credit+'<article class="lesson-copy">'+str(s)+'</article>'+more)
 
 def verify(docs,path,soup):
     key=path[len('handbook/'):-len('/index.html')]
@@ -46,3 +48,18 @@ def verify(docs,path,soup):
     text=lambda s:re.sub(r'\s+','',s.get_text())
     return (soup.h1.get_text(strip=True)==title and soup.find('a',href=url)
             and text(soup.select_one('.lesson-copy'))==text(BeautifulSoup(body,'html.parser')))
+
+def cards(root,domains,base):
+    labels={d['id']+'/'+c['id']:c['name'] for d in domains for c in d['children']}
+    mapping=json.loads((root/'scripts/lesson_categories.json').read_text())
+    docs=load(root)
+    assert set(mapping)=={k for k in docs if '/' not in k}
+    valid={(d['id'],c['id']):d['name'] for d in domains for c in d['children']}
+    result=[]
+    for key,(title,source,description,_) in docs.items():
+        domain,sub=mapping[key.split('/')[0]].split('/')
+        path='handbook/'+key+'/'
+        result.append(dict(type='article',category=domain,subcategory=sub,
+                           category_name=valid[domain,sub],title=title,path=path,
+                           url=base+path,description=description,original_publisher='言e实验室'))
+    return result

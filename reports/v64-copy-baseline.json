@@ -1,7 +1,7 @@
 {
-  "page_count": 76,
+  "page_count": 397,
   "scope": "V6.4 approved author and brand presentation; two redundant credit lines removed. All original sources, URL and media inventories preserved.; restore all 308 WeChat articles from complete local source documents and their 4447 image placements; 21 deduplicated new articles and one title update; retire 63 historical articles and confirm 29 site publication dates; publish recovered variant manuscripts on 2026-12-16",
-  "candidate_sha256": "aa4db0fcbeac5e312dc976c71beaa6c45fb699e4989d3bfce6be33d1a3f3597f",
+  "candidate_sha256": "3636eb69751f0e354e0fe9616c40ab36db65abb96f353d568a629f3cd5f36969",
   "content_overrides": {
     "articles/wx-2247491139-1/index.html": {
       "schema": "b526b4a333c8044f8c43f4417b120f9bb9d2e98bc541113c9aa79134fcd5b0cb",
@@ -5710,7 +5710,7 @@
       "schema": "ac876e064f46fa74f956451741d5a71d069d9730e92b5b10c996fe6fc070f8ad"
     }
   },
-  "release_sha256": "9318ccddce7bb59282a8fe784f3e6d94232683ff166a77bcc1e6d2771d1c7e69",
+  "release_sha256": "985904b4e5e71e0e98f012e508ec048c631377aee2c19df7f23c150787eb4032",
   "word_schema_sha256": "275386bbf77793c0cf21132f3633e1ffdda6766850fe632197b1ee365580e69c",
   "editorial_article_count": 60
 }

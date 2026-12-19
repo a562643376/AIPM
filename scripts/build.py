@@ -42,12 +42,15 @@ for e in ENT:
     assert not target or target in byid
     assert all(s in smap for s in e.get('source_ids',[]))
 for f in FACT:assert f['entity_id'] in emap and all(s in smap for s in f['source_ids'])
+import handbook
+reprints=handbook.cards(R,DOM,BASE)
+catalog=items+reprints
 for d in DOM:
-    d['count']=sum(x['category']==d['id'] for x in items)
-    d['indexable_count']=sum(x['category']==d['id'] and not x.get('archive_only') for x in items)
+    d['count']=sum(x['category']==d['id'] for x in catalog)
+    d['indexable_count']=sum(x['category']==d['id'] and not x.get('archive_only') for x in catalog)
     d['path']='knowledge/'+d['id']+'/'
     for c in d['children']:
-        ls=[x for x in items if x['category']==d['id'] and x['subcategory']==c['id']]
+        ls=[x for x in catalog if x['category']==d['id'] and x['subcategory']==c['id']]
         c['count']=len(ls);c['indexable_count']=sum(not x.get('archive_only') for x in ls);c['path']=d['path']+c['id']+'/' if ls else None
 HAND=[public_handbook(x) for x in load(R/'knowledge/handbook.yaml')];INTENTS=load(R/'knowledge/intents.yaml');ER=load(R/'knowledge/entity-relations.yaml');REVISIONS=load(R/'knowledge/revisions.yaml')
 for r in REVISIONS:r['body_sha256']=hashlib.sha256(byid[r['content_id']]['body'].encode()).hexdigest()
@@ -262,7 +265,7 @@ for x in items:
     full.update({'scheduled_at':x.get('scheduled_at'),'date_kind':x.get('date_kind'),'source_published_at':x.get('source_published_at'),'attribution':x.get('attribution'),'author_kind':x.get('author_kind'),'author_entity':x.get('author_entity'),'seo_title':x.get('seo_title'),'canonical_strategy':x.get('canonical_strategy'),'original_publisher':x.get('original_publisher'),'source_ids':x.get('source_ids',[]),'about_entities':x.get('about_entities',[]),'mention_entities':x.get('mention_entities',[]),'index_policy':'archive_noindex' if x.get('archive_only') else 'self_canonical','publication_review':x.get('publication_review','pending'),'body_html_sha256':hashlib.sha256(b.encode()).hexdigest()})
     dump('data/content/'+x['id']+'.json',full)
 page('', 'AI产品经理说',SITE_DESCRIPTION,'home.html',domains=DOM,counts=Counter(x['type'] for x in items),wiki=wiki,articles=articles,topics=topics)
-for path,title,desc,listing in [('wiki/','百科','产品经理相关职业、品牌与专业概念介绍。',wiki),('articles/','文章','AI产品经理文章：行业动态、产品方法、技术解析、项目实践与职业发展。',articles),('topics/','课程与专题','AI产品经理课程介绍、学习指南与实践专题。',topics)]:
+for path,title,desc,listing in [('wiki/','百科','产品经理相关职业、品牌与专业概念介绍。',wiki),('articles/','文章','AI产品经理文章：行业动态、产品方法、技术解析、项目实践与职业发展。',reprints+articles),('topics/','课程与专题','AI产品经理课程介绍、学习指南与实践专题。',topics)]:
     chunks=[listing[i:i+12] for i in range(0,len(listing),12)] or [[]]
     pages=[{'label':str(j+1),'path':path if j==0 else path+'page/'+str(j+1)+'/','current':False} for j in range(len(chunks))]
     for i,chunk in enumerate(chunks):
@@ -274,13 +277,23 @@ if archive_file.exists():
     archive_body='点击文章标题查看公众号原文。\n\n'+'\n'.join(f'- [{v["title"]}]({v["url"]})（{v["published_at"][:10]}）' for v in archived)
     page('articles/source-archive/','往期公众号文章','部分往期文章未收录全文，可通过这里查看原文。','page.html',section='articles/',crumbs=[{'name':'文章','path':'articles/'},{'name':'往期公众号文章','path':None}],body=md(archive_body),indexable=False)
 page('knowledge/','主题分类','按行业、产品方法、AI技术、产品架构、应用、项目实战、职业发展与行业趋势分类浏览。','archive.html',crumbs=[{'name':'主题分类','path':None}],children=DOM)
+def category_pages(path,title,desc,template,listing,**kw):
+    pages=[dict(path=path if not i else f'{path}page/{i+1}/',label=str(i+1)) for i in range((len(listing)+23)//24)]
+    for i,q in enumerate(pages):
+        suffix=f' · 第{i+1}页' if i else ''
+        page(q['path'],title+suffix,desc+suffix,template,listing=listing[i*24:i*24+24],
+             total_items=len(listing),current_page=i+1,
+             pages=[dict(v,current=i==j) for j,v in enumerate(pages)] if len(pages)>1 else [],
+             previous_page=pages[i-1]['path'] if i else None,
+             next_page=pages[i+1]['path'] if i+1<len(pages) else None,**kw)
 for d in DOM:
     ls=sorted([x for x in items if x['category']==d['id']],key=lambda x:(str(x.get('published_at') or x.get('scheduled_at') or ''),x['id']),reverse=True)
-    page(d['path'],display_label(d['name']),d['description']+'。','archive.html',crumbs=[{'name':'主题分类','path':'knowledge/'},{'name':display_label(d['name']),'path':None}],listing=ls,indexable=bool(d['indexable_count']),domains=DOM,children=d['children'])
+    ls=[x for x in reprints if x['category']==d['id']]+ls
+    category_pages(d['path'],display_label(d['name']),d['description']+'。','archive.html',crumbs=[{'name':'主题分类','path':'knowledge/'},{'name':display_label(d['name']),'path':None}],listing=ls,indexable=bool(d['indexable_count']),domains=DOM,children=d['children'])
     for c in d['children']:
         if not c['path']:continue
         child=[x for x in ls if x['subcategory']==c['id']]
-        page(c['path'],display_label(c['name']),c['description']+'。','archive.html',crumbs=[{'name':'主题分类','path':'knowledge/'},{'name':display_label(d['name']),'path':d['path']},{'name':display_label(c['name']),'path':None}],listing=child,indexable=bool(c['indexable_count']))
+        category_pages(c['path'],display_label(c['name']),c['description']+'。','archive.html',crumbs=[{'name':'主题分类','path':'knowledge/'},{'name':display_label(d['name']),'path':d['path']},{'name':display_label(c['name']),'path':None}],listing=child,indexable=bool(c['indexable_count']))
 # Standalone editorial knowledge navigation, not an additional content model or inflated article count.
 hand_body='## 阅读说明\n\n本手册整理自言e实验室的13份资料。岗位研究基于2026年7月18日北上深杭公开招聘信息，仅反映当时情况。2199条为去重岗位样本，其中主表有1704条有效薪资样本；月薪采用招聘薪资区间中点统计，并非实际收入。文中学员经历仅供参考。\n'
 for h in HAND:
@@ -317,8 +330,7 @@ for rid,record in inverse.items():
     dump('data/relations-by-id/'+rid+'.json',record)
 dump('data/intents.json',INTENTS);dump('data/handbook.json',HAND);dump('data/revisions.json',REVISIONS)
 dump('data/index.json',[idx(x) for x in items])
-import handbook
-handbook.render(R,page)
+handbook.render(R,page,DOM)
 # XML sitemaps: indexable canonical HTML only; partition by content type.
 NS='http://www.sitemaps.org/schemas/sitemap/0.9';ET.register_namespace('',NS);IM='http://www.google.com/schemas/sitemap-image/1.1';ET.register_namespace('image',IM);byurl={x['url']:x for x in items}
 files=[]
