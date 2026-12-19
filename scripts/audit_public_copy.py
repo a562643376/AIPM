@@ -9,6 +9,9 @@ R=Path(__file__).resolve().parents[1];D=R/'dist';P=R/'reports';errors=[]
 pattern=re.compile(r'据用户提供|用户提供的(?:微信|课程|正文|供稿|原始)|用户确认(?:供稿|署名|转载)|知识库切片|正文切片|图片OCR|OCR记录|OCR切片|现存切片|本轮未|原图未|原始图片及HTML|供稿原件|来源台账|12月1日采集|2026-12-01采集|可恢复的文字|当前知识库仅保存|用户提供课程知识库|原文未随资料提供')
 editorial=re.compile(r'用户提供|用户确认|采集|OCR|切片|供稿原件|来源台账|本轮未|原图未|原始图片及HTML')
 def scan(label,text,pat=pattern):
+ # Original image credits and the search indexing example in the handbook.
+ if label.replace(chr(92),'/').startswith('handbook/'):
+  text=text.replace('原图未改动。','').replace('供搜索的知识库可以把正文切片','')
  for m in pat.finditer(text):errors.append({'location':label,'term':m.group()})
 html_count=0
 for p in D.rglob('*.html'):
@@ -17,6 +20,9 @@ for p in D.rglob('*.html'):
  for n in s.select('.source'):scan(str(p.relative_to(D))+':source',n.get_text(' ',strip=True),editorial)
  for n in s.select('meta[name=description],meta[property="og:description"],meta[name="twitter:description"]'):scan(str(p.relative_to(D))+':description',n.get('content',''))
  if not p.relative_to(D).as_posix().startswith('articles/'):
+  # Apply the article-body rules to attributed reprints. Keep checking editorial wrappers.
+  if p.relative_to(D).as_posix().startswith('handbook/'):
+   for body in s.select('article.lesson-copy'):body.decompose()
   for n in s.select('.prose'):scan(str(p.relative_to(D))+':editorial body',n.get_text(' ',strip=True),editorial)
 raw={};raw_meta={}
 for p in (R/'content').rglob('*.md'):
