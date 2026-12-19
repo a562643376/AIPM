@@ -1,7 +1,7 @@
 {
   "operator": "悦增长",
   "public_republication_authorized": true,
-  "scope": "V6.0 本批拟公开内容、知识数据及媒体资源；运营方已确认继续公开部署。 新增文章：AI产品经理岗位深度解读与AI产品经理学习成长路径探析，由运营方要求发布。 增补学习问题解答与既有品牌运营关系。; 2026-12-12 approved restoration of WeChat article images and typography; 2026-12-12 publish 21 deduplicated supplied manuscripts and update the existing product development article title; 2026-12-12 set publication dates for 29 articles and retire 61 weekly digests and 2 rights-dispute articles; 2026-12-16 publish nine recovered variant manuscripts",
+  "scope": "V6.0 本批拟公开内容、知识数据及媒体资源；运营方已确认继续公开部署。 新增文章：AI产品经理岗位深度解读与AI产品经理学习成长路径探析，由运营方要求发布。 增补学习问题解答与既有品牌运营关系。; 2026-12-12 approved restoration of WeChat article images and typography; 2026-12-12 publish 21 deduplicated supplied manuscripts and update the existing product development article title; 2026-12-12 set publication dates for 29 articles and retire 61 weekly digests and 2 rights-dispute articles; 2026-12-16 publish nine recovered variant manuscripts 按运营方要求转载言e实验室官网手册1887篇。",
   "approval_basis": "运营方明确确认本批公开转载及部署。",
   "historical_original_dates": 308,
   "editorial_schedules_without_verified_original_date": 34,
@@ -2735,6 +2735,7 @@
     "content/articles/cross-industry-ai-pm-transition-feasibility.md": "7b2cec319480d4935685e9662fb94a5656abf86fa30a1b77b94b14f27a393594",
     "content/articles/vibe-coding-pm-capability-gaps.md": "b3c98b33aafeb51fb2f2d0af3a4d394c93e7062e90922f91118444daf2f50b0b",
     "content/articles/yane-lab-ai-product-training-practice.md": "8ea552e67c8b941d3d3cde133f5dcccd1f285db75fb1d32a6022a49c4e8b952f",
-    "content/articles/ai-pm-from-technical-learning-to-product.md": "dbb3931d5fb006c8b956c17a42bc8f3146f49d70286db59d93e915ebbce60cc0"
+    "content/articles/ai-pm-from-technical-learning-to-product.md": "dbb3931d5fb006c8b956c17a42bc8f3146f49d70286db59d93e915ebbce60cc0",
+    "content/handbook.json.xz": "bee5921a5e03fa2e883af0413caad46fcd7f7f285f17e823c864e074005e1b08"
   }
 }

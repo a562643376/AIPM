@@ -317,6 +317,8 @@ for rid,record in inverse.items():
     dump('data/relations-by-id/'+rid+'.json',record)
 dump('data/intents.json',INTENTS);dump('data/handbook.json',HAND);dump('data/revisions.json',REVISIONS)
 dump('data/index.json',[idx(x) for x in items])
+import handbook
+handbook.render(R,page)
 # XML sitemaps: indexable canonical HTML only; partition by content type.
 NS='http://www.sitemaps.org/schemas/sitemap/0.9';ET.register_namespace('',NS);IM='http://www.google.com/schemas/sitemap-image/1.1';ET.register_namespace('image',IM);byurl={x['url']:x for x in items}
 files=[]
