@@ -15,6 +15,8 @@ def check(ok,msg):
 import handbook
 lessons=handbook.load(R)
 lesson_paths={'handbook/index.html'} | {'handbook/'+k+'/index.html' for k in lessons}
+courses=json.loads((R/'content/course-landings/courses.json').read_text(encoding='utf8'))
+course_paths={'courses/index.html'} | {f"courses/{course['slug']}/index.html" for course in courses}
 for f in sorted(D.rglob('*.html')):
  path=f.relative_to(D).as_posix();seen.add(path);s=BeautifulSoup(f.read_text(),'html.parser');prose=s.select_one('.prose');counts['pages']+=1
  if not s.select_one('main#main') or len(s.select('main'))!=1:errors.append(path+' main landmark')
@@ -45,6 +47,11 @@ for f in sorted(D.rglob('*.html')):
  rec={'schema':h(str(s.find('script',type='application/ld+json').string)),'tdk':h(str(s.title)+str(s.find('meta',attrs={'name':'description'}))+str(s.find('meta',attrs={'name':'keywords'}))+str(s.find('meta',attrs={'name':'robots'}))+str(c)),'prose_text':h(re.sub(r'\s+','',prose.get_text(' ',strip=True))) if prose else None,'heading_anchors':[(x.get('id'),x.get_text(' ',strip=True)) for x in s.select('.prose h2,.prose h3,.prose h4,.prose h5,.prose h6')],'media_count':len(s.select('.prose img')),'table_count':len(s.select('.prose table'))}
  if path in lesson_paths:
   check(handbook.verify(lessons,path,s),path+' handbook content mismatch')
+ elif path in course_paths:
+  check(bool(s.select_one('header.site-header') and s.select_one('footer.site-footer')),path+' shared site navigation')
+  if path!='courses/index.html':
+   check(len(s.select('.course-landing h1'))==1,path+' course title')
+   check(bool(s.select_one('.course-landing #outline') and s.select_one('.course-landing #wechat-consultation')),path+' course sections')
  elif path not in content_pages:
   copy_records[path]=rec if not args.release else {k:v for k,v in rec.items() if k in ('prose_text','heading_anchors','media_count','table_count') and not (path=='about/index.html' and k=='prose_text')}
   if args.release and path=='about/index.html':
@@ -62,7 +69,7 @@ for f in sorted(D.rglob('*.html')):
     check(bool(operator) and ('网站运营主体：'+operator+'。') in text and '经授权转载自言e实验室的历史文章' in text and '网站运营主体尚待正式确认' not in text,path+' approved operator disclosure')
    else:check(json.dumps(rec[k],ensure_ascii=False)==json.dumps(old.get(path,{}).get(k),ensure_ascii=False),path+' regression '+k)
  raw=f.read_bytes();sizes.append((len(raw),len(gzip.compress(raw)),path));check(len(raw)<=150000,path+' HTML exceeds 150 KB budget')
-check(seen==set(old)|lesson_paths,'URL inventory changed')
+check(seen==set(old)|lesson_paths|course_paths,'URL inventory changed')
 if not args.release:check(len(word_schema)==copy_baseline.get('editorial_article_count',29) and hashlib.sha256(json.dumps(word_schema,sort_keys=True,separators=(',',':')).encode()).hexdigest()==copy_baseline['word_schema_sha256'],'Word article schema regression')
 check(len(copy_records)==copy_baseline['page_count'],'public copy page count')
 copy_digest=hashlib.sha256(json.dumps(copy_records,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()

@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block page_assets %}
+<link rel="stylesheet" href="{{ rel('assets/course-landing/course.css') }}">
+<script src="{{ rel('assets/course-landing/consultation.js') }}" defer></script>
+<script src="{{ rel('assets/course-landing/course-layout.js') }}" defer></script>
+<script src="{{ rel('assets/course-landing/course-content-tabs.js') }}" defer></script>
+{% endblock %}
+{% block main_class %}course-main{% endblock %}
+{% block content %}{{ course_body|safe }}{% endblock %}

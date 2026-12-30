@@ -114,6 +114,13 @@ def page(path,title,desc,template,section='',crumbs=None,item=None,listing=None,
         publisher_id=BASE+'#site-operator'
         schema[0]['publisher']={'@id':publisher_id}
         schema.append({'@type':'Organization','@id':publisher_id,'name':operator})
+    if template == 'course-landing.html':
+        course_id=canonical+'#course'
+        provider_id='https://aipmclass.com/#org'
+        schema.append({'@type':'Organization','@id':provider_id,'name':'言e实验室','url':'https://aipmclass.com/'})
+        schema.append({'@type':'Course','@id':course_id,'name':title,'description':desc,
+                       'url':canonical,'provider':{'@id':provider_id}})
+        schema[1]['mainEntity']={'@id':course_id}
     if crumbs:schema.append(breadcrumb(crumbs))
     if listing:
         schema.append({'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i+1,'url':c['url'],'name':c['title']} for i,c in enumerate(listing)]})
@@ -223,7 +230,16 @@ def page(path,title,desc,template,section='',crumbs=None,item=None,listing=None,
     if canonical:
         web['keywords']=ctx['keywords']
         web['isAccessibleForFree']=True
-    write(out,env.get_template(template).render(**ctx));registered.append({'path':path,'url':canonical,'indexable':indexable,'group':item['type'] if item else 'pages','title':title,'description':desc,'updated':str(item['updated_at']) if item and item.get('updated_at') else None})
+    rendered=env.get_template(template).render(**ctx)
+    if template in ('course-landing.html','course-directory.html'):
+        soup=BeautifulSoup(rendered,'html.parser')
+        for link in soup.select('a[href]'):
+            if not link.get('title'):
+                link['title']=link.get_text(' ',strip=True)
+            if not link.get('rel'):
+                link['rel']='bookmark'
+        rendered=str(soup)
+    write(out,rendered);registered.append({'path':path,'url':canonical,'indexable':indexable,'group':item['type'] if item else 'pages','title':title,'description':desc,'updated':str(item['updated_at']) if item and item.get('updated_at') else None})
 
 def render_body(x):
     soup=BeautifulSoup(md(x['body']),'html.parser');toc=[];used=set();last_level=1
@@ -373,6 +389,14 @@ for rid,record in inverse.items():
 dump('data/intents.json',INTENTS);dump('data/handbook.json',HAND);dump('data/revisions.json',REVISIONS)
 dump('data/index.json',[idx(x) for x in items])
 handbook.render(R,page,DOM)
+course_source=R/'content/course-landings'
+courses=json.loads((course_source/'courses.json').read_text(encoding='utf8'))
+page('courses/','言e实验室实战课程','查看言e入局营与言e破局营的适合人群、课程大纲及学习安排。',
+     'course-directory.html',courses=courses)
+for course in courses:
+    slug=course['slug']
+    page(f'courses/{slug}/',course['title'],course['description'],'course-landing.html',
+         course_body=(course_source/f'{slug}.html').read_text(encoding='utf8'))
 # XML sitemaps: indexable canonical HTML only; partition by content type.
 NS='http://www.sitemaps.org/schemas/sitemap/0.9';ET.register_namespace('',NS);IM='http://www.google.com/schemas/sitemap-image/1.1';ET.register_namespace('image',IM);byurl={x['url']:x for x in items}
 files=[]
