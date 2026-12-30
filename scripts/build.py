@@ -81,6 +81,7 @@ env=Environment(loader=FileSystemLoader(R/'templates'),autoescape=select_autoesc
 LABELS={'行业与职业认知':'行业与岗位','AI产品专业方法':'产品方法','AI技术知识':'AI技术','AI产品架构':'产品架构','业务场景与应用':'行业应用','项目与工程实践':'项目实战','职业成长与学习':'职业发展','行业研究与趋势':'行业趋势','职业体系':'岗位方向','知识技术':'知识库与检索','工程机制':'AI工程','实践工具':'开发工具','求职发展':'求职与面试','在职进阶':'能力进阶'}
 def display_label(name):return LABELS.get(name,name)
 env.globals['label']=display_label
+env.globals['brand_entries']=json.loads((R/'deploy/brand-entries.json').read_text(encoding='utf8'))
 nav=[('首页',''),('百科','wiki/'),('文章','articles/'),('专题','topics/'),('关于','about/')];siteid=BASE+'#website';registered=[]
 write=lambda p,t: (p.parent.mkdir(parents=True,exist_ok=True),p.write_text(t,encoding='utf8'))
 def dump(p,o):write(OUT/p,json.dumps(o,ensure_ascii=False,separators=(',',':')))
