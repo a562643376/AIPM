@@ -1,0 +1,18 @@
+{% macro entity_link(name, label=none) -%}
+{% set destinations = {
+    '言e实验室': ('https://aipmclass.com/', '访问言e实验室官网', 'external'),
+    '言e入局营': ('courses/ruju/', '查看言e入局营课程详情', 'bookmark'),
+    '言e破局营': ('courses/poju/', '查看言e破局营课程详情', 'bookmark')
+} -%}
+{% set destination, title, relation = destinations[name] -%}
+<a href="{{ rel(destination) }}" title="{{ title }}" rel="{{ relation }}">{{ label or name }}</a>
+{%- endmacro %}
+
+{% macro link_mention(text, name) -%}
+{% if name and name in text -%}
+{% set before, match, after = text.partition(name) -%}
+{{ before }}{{ entity_link(match) }}{{ after }}
+{%- else -%}
+{{ text }}
+{%- endif %}
+{%- endmacro %}

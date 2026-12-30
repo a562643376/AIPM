@@ -1,6 +1,6 @@
-{% extends 'base.html' %}
+{% extends 'base.html' %}{% from 'entity-links.html' import entity_link, link_mention with context %}
 {% block content %}
-<section class="page-intro"><h1>{{ title }}</h1><p>{{ description }}</p></section>
+<section class="page-intro"><h1>{{ link_mention(title, '言e实验室') }}</h1><p>{{ description }}</p></section>
 <div class="prose page-body"><ul>
 {% for course in courses %}
 <li><a href="{{ rel('courses/' ~ course.slug ~ '/') }}" rel="bookmark" title="{{ course.title }}">{{ course.title }}</a><p>{{ course.description }}</p></li>
