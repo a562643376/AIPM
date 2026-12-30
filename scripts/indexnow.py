@@ -17,6 +17,16 @@ def validate_manifest(m,base):
   if not u.startswith(base) or urlsplit(u).query or urlsplit(u).fragment or not re.fullmatch('[0-9a-f]{64}',h):raise ValueError('invalid manifest entry')
  return m
 
+def previous_for_base(manifest, base, initial=False):
+ # The first deployment on a new domain can still serve the old site's artifact.
+ if initial and manifest.get('base_url') != base:
+  old_base=manifest.get('base_url')
+  if not isinstance(old_base,str) or urlsplit(old_base).scheme!='https' or not urlsplit(old_base).netloc:
+   raise ValueError('invalid previous release base')
+  validate_manifest(manifest,old_base)
+  return None
+ return validate_manifest(manifest,base)
+
 def get(url):
  with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'AIPM-Publisher/1.0'}),timeout=15) as r:
   if r.geturl()!=url:raise ValueError('unexpected redirect')
@@ -26,7 +36,7 @@ def main():
  ap=argparse.ArgumentParser();ap.add_argument('command',choices=['capture','plan','submit']);ap.add_argument('--previous',type=Path,default=P/'previous-release.json');ap.add_argument('--initial',action='store_true');a=ap.parse_args();new=json.loads((D/'data/index-manifest.json').read_text());base=new['base_url'];endpoint=base+'data/index-manifest.json';P.mkdir(exist_ok=True)
  if a.command=='capture':
   validate_manifest(new,base)
-  try:old=validate_manifest(json.loads(get(endpoint)),base)
+  try:old=previous_for_base(json.loads(get(endpoint)),base,a.initial)
   except urllib.error.HTTPError as e:
    if e.code!=404 or not a.initial:raise
    old=None
