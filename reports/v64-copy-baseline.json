@@ -1,7 +1,7 @@
 {
-  "page_count": 422,
-  "scope": "V6.4 approved author and brand presentation; two redundant credit lines removed. All original sources, URL and media inventories preserved.; restore all 308 WeChat articles from complete local source documents and their 4447 image placements; 21 deduplicated new articles and one title update; retire 63 historical articles and confirm 29 site publication dates; publish recovered variant manuscripts on 2026-12-16; 2026-12-31 approved archive additions: 156 new articles and refreshed regression baselines; 2026-12-31 approved archive additions: 156 new articles and refreshed regression baselines; 2026-12-31 approved archive additions: 156 new articles and refreshed regression baselines; 2026-12-31 approved archive additions: 156 new articles and refreshed regression baselines",
-  "candidate_sha256": "7e6964b23b4ee4d004b2f73b2b666cc262e4d68ad724f6cc4961bac33d55204a",
+  "page_count": 437,
+  "scope": "V6.4 approved author and brand presentation; two redundant credit lines removed. All original sources, URL and media inventories preserved.; restore all 308 WeChat articles from complete local source documents and their 4447 image placements; 21 deduplicated new articles and one title update; retire 63 historical articles and confirm 29 site publication dates; publish recovered variant manuscripts on 2026-12-16; 2026-12-31 approved archive additions: 156 new articles and refreshed regression baselines; 2026-12-31 approved archive additions: 156 new articles and refreshed regression baselines; 2026-12-31 approved archive additions: 156 new articles and refreshed regression baselines; 2026-12-31 approved archive additions: 156 new articles and refreshed regression baselines; 2026-12-31 approved archive additions: 156 new articles and refreshed regression baselines; 2026-12-31 approved archive additions: 156 new articles and refreshed regression baselines; 2026-12-31 approved archive additions: 156 new articles and refreshed regression baselines; 2026-12-31 approved archive additions: 156 new articles and refreshed regression baselines",
+  "candidate_sha256": "810f650723e38521fafdacbb61bd5777ae40563f520996435ea54629930b1015",
   "content_overrides": {
     "articles/wx-2247491139-1/index.html": {
       "schema": "17991c5cdfa5b1ada3f01f5e64b128916527bbc639daa24d6ca0ffd944d8d536",
@@ -5710,7 +5710,7 @@
       "schema": "97b00f0d4b9a9eb887119ffafc1bc214357315f26a372495d698300ba3290cef"
     }
   },
-  "release_sha256": "9417c77e140429a9acaa812c30742f984244870f0400720360de48812a32ea01",
-  "word_schema_sha256": "14b35647b9c82676e80ebbf1419a591af4c479d11adbae67777cdc9e191089e3",
-  "editorial_article_count": 216
+  "release_sha256": "6edf7ed0abc222ed459cd387c6d86b62616705ecf3c6d39fc83f8c9b9fd10888",
+  "word_schema_sha256": "2035caea7efae970550e622ea871b48142fbc890e1d2fe0500752d3c21f41e83",
+  "editorial_article_count": 294
 }

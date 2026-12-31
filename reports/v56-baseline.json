@@ -24,6 +24,79 @@
   "table_count": 0,
   "tdk": "9dea9a3abbaaa5fb5b9a33b577eca5fc3196bb07203edb4cb4b461d334a80b2b"
  },
+ "articles/2027-nian-ai-chan-pin-jing-li-de-8-ge-zhi-ye-fa-zhan-fang-xi/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "535e98ede8a7255f5cc889db453fbdfc626296ac884a357e54e98ae31ef7c968",
+  "schema": "9eae3c3e4fad41db92af6fda5c997b41428a826ad38d56846cb3c856a6a69f89",
+  "table_count": 0,
+  "tdk": "fb97cec11e70ab4517acebf4651a8569fb727d68437f4cec71fc6b6752800c51"
+ },
+ "articles/2027-nian-ai-chan-pin-jing-li-ke-cheng-you-na-xie-zhi-de-tui/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "91d93b464fd15e8a865303359c31a06c686b726b9c73fc5ec3c0b00e32a62502",
+  "schema": "1e16438fa3c13d95b48e3bf6856c6e02e352ba8e73841f604a429eb8244549ac",
+  "table_count": 0,
+  "tdk": "0756e011b691170cc9926cc71826c732c0da26b186f8e9642b303280dbe388f7"
+ },
+ "articles/2027-nian-ai-chan-pin-jing-li-ru-he-da-kai-zhi-ye-cheng-zhan/index.html": {
+  "heading_anchors": [
+   [
+    "section-114204a6f4d3",
+    "2027年，AI产品经理如何打开职业成长空间？"
+   ],
+   [
+    "section-20916292c652",
+    "01 从2026年的产业变化，看见2027年的职业机会"
+   ],
+   [
+    "section-09a65494a71c",
+    "02 2027年，值得关注的四类AI产品职业方向"
+   ],
+   [
+    "section-0d1a531d3254",
+    "行业AI与应用产品"
+   ],
+   [
+    "section-e378ed76523c",
+    "Agent与企业级智能系统"
+   ],
+   [
+    "section-070eee437003",
+    "AI数据、评测与质量"
+   ],
+   [
+    "section-53624ec09c34",
+    "Physical AI相关软件与系统"
+   ],
+   [
+    "section-1d3930306129",
+    "03 为什么学了很多AI知识，职业成长却不明显？"
+   ],
+   [
+    "section-d3e41bfd1765",
+    "04 不同职业阶段，怎样打开自己的成长空间？"
+   ],
+   [
+    "section-cbd2dc87c4a1",
+    "05 2027年，怎样让学习与实践形成专业积累？"
+   ],
+   [
+    "section-03a77e0c1bc7",
+    "06 好的成长环境，能够为产品经理带来什么？"
+   ],
+   [
+    "section-b62f461b3c71",
+    "写在最后"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "a0c7ae4a5e2a32d1397655349cb0c685ccd5e754a0fa0e6b577d2ed821920c92",
+  "schema": "13b72fdc4326e1c91d8298daee23f2eeb4d911f44ee368c6de73a6b1c6cafc68",
+  "table_count": 0,
+  "tdk": "85a0c1ab1326dd3d3ec9a30a6c218b27d2aad63ca333e836eb69fcd8800d5397"
+ },
  "articles/2027-nian-ai-chan-pin-jing-li-wan-zheng-xue-xi-zhi-nan/index.html": {
   "heading_anchors": [
    [
@@ -170,6 +243,30 @@
   "table_count": 0,
   "tdk": "016ef11c75f0710bf8d56dd0986aa9b063e0cd43b9e78054caef5351fe2e877c"
  },
+ "articles/2027-nian-ai-chan-pin-jing-li-ying-gai-zen-me-xue/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "42069c1881b6e5d7d2103b60fb74fa8ca3a0ba30d3b76d702201530716b8ee49",
+  "schema": "871931051ebef387b023024d70411e6d349bbcedd5441147539bd3fcae90b199",
+  "table_count": 0,
+  "tdk": "8ff9bb6449ee032e5fb33154c13028095af97e45955374fff5b5b29b115fce36"
+ },
+ "articles/2027-nian-ai-chan-pin-jing-li-you-bi-yao-xue-vibe-coding-ma/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "492f4556e4ed5f465e16038250b5513d2016ab15000ffe43769f11682348ad7c",
+  "schema": "025edc2c2cf0a2d6e922df6c92183ce09d1ea8d794d01b5372a35d3375860cbb",
+  "table_count": 0,
+  "tdk": "c1122c020f112fe2ea878981055935fb2cc9fde6e7a20a3421712a4bb831eb46"
+ },
+ "articles/2027-nian-ai-yue-lai-yue-qiang-chan-pin-jing-li-hai-you-ji-h/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "cfdcf6a5a0051e4b3213c9ae6d3e7af3400e5a10ffbd2d338d82646b60fe6053",
+  "schema": "eb213cc43275fa8abf8289cd2ff8deaf7539d1351d0e58a8376d1e458c738abf",
+  "table_count": 0,
+  "tdk": "6d21cc788303030d0a3c72427a21c2098092cbd8d0a96528eaa9cc08218460f8"
+ },
  "articles/2027-nian-ai-yue-lai-yue-qiang-qi-ye-hai-xu-yao-chan-pin-jin-2/index.html": {
   "heading_anchors": [
    [
@@ -214,6 +311,88 @@
   "schema": "0bc3b7554ca9b1f4ac49021d4c47995f1881848465744efabe04d597279eee55",
   "table_count": 0,
   "tdk": "67677a69e278d7c2319e4c4d435072e73d5a19584a48b20ba89b0232fa6c8db9"
+ },
+ "articles/2027-nian-ai-yue-lai-yue-qiang-qi-ye-hai-xu-yao-chan-pin-jin/index.html": {
+  "heading_anchors": [
+   [
+    "section-0674770b6a2e",
+    "2027年，AI越来越强，企业还需要产品经理吗？"
+   ],
+   [
+    "section-f1f1c820ac78",
+    "01 今年招来做AI的人，明年要交什么成绩？"
+   ],
+   [
+    "section-eb987bc64d6a",
+    "02 2027年，最贵的一个按钮可能叫“同意退款”"
+   ],
+   [
+    "section-802ae0bfc8b5",
+    "03 被挤掉的，可能恰好是产品新人的第一份工作"
+   ],
+   [
+    "section-28813499cc81",
+    "04 到了续费季，客户可能先砍掉那个最成功的AI功能"
+   ],
+   [
+    "section-e27665b4dd00",
+    "05 到明年年底，怎么看今天的判断对不对？"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "470ebe899c2e359604448dbffe7f1139076c64ffce19ce9cc150b2f78ca80b43",
+  "schema": "aa563b8db94f07fb259322d5e402f76aa7b34fdd372d0e6e8d91f444d4d7d362",
+  "table_count": 0,
+  "tdk": "b3621bc3c81ba9087f1bb0df5d749211c5353accd2a9a9ecf4dbaa399a55e0cd"
+ },
+ "articles/2027-nian-chuan-tong-chan-pin-jing-li-zhuan-xing-ai-chan-pin/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "afc6e59d7236d08e14af452b4eca4f57bbc8be45722f6580e6c0044cee85aac2",
+  "schema": "a8ceafcfcd882529b97bd37cdc2120d0e2aab21c891da512bfbdb44aaa56ab1e",
+  "table_count": 0,
+  "tdk": "862b82f30563b0b0f141ae465faa03b24a177e1c335fd1207f6af22931b55f1e"
+ },
+ "articles/2027-nian-xiang-zhuan-ai-chan-pin-jing-li-hua-ji-ge-yue-xue/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "0c0675f090d965dafc9a397d4299b89cba07ef7ef256aba4f1b13ddf808cef25",
+  "schema": "4d07986c2ddf77c59f4f9167a20a2d530e364127a915675ade7599c4863e12b3",
+  "table_count": 0,
+  "tdk": "586daa39775eb51568ff5294c53e45f158b67647a912ffe53d47681898e05119"
+ },
+ "articles/agent-gong-ju-diao-yong-quan-xian-zhong-shi-yu-mi-deng/index.html": {
+  "heading_anchors": [
+   [
+    "section-d97c42030304",
+    "Agent工具调用：权限、重试与幂等"
+   ],
+   [
+    "section-f4ee5c427652",
+    "一、模型提出工具请求不等于获得授权"
+   ],
+   [
+    "section-c772fe3ab69d",
+    "二、为什么超时后不能直接认定失败？"
+   ],
+   [
+    "section-d638d5de00dc",
+    "三、模型结束任务与业务真实状态是两回事"
+   ],
+   [
+    "section-4a6aaed817bc",
+    "四、Agent测试需要检查行为轨迹"
+   ],
+   [
+    "section-e4c75d5f94f7",
+    "五、一个Agent项目最重要的设计决定"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "1c05bd8d0f89622b69ea058e3f9403444e9d0a05b7471eeb11cb8db488b3e596",
+  "schema": "31f0c9f14f3a14305f1ee4eb44c2d60317ce45466610f4eedac8c50628909db6",
+  "table_count": 2,
+  "tdk": "efc7d333755af1b670edee26047ce8b9901219161c2b01a475969c6a66eb13eb"
  },
  "articles/ai-agent-zhi-neng-ti/index.html": {
   "heading_anchors": [
@@ -317,6 +496,108 @@
   "schema": "7a7db323d0a5fe845d45ce14db494f404dceb5b57ccafb5618c109c91406e264",
   "table_count": 0,
   "tdk": "f4d06a22007571bda4aa1d78eb0bf6109ba83d7bc67e823394fc9e28c4cf984a"
+ },
+ "articles/ai-chan-pin-jing-li-de-di-yi-ge-rag-xiang-mu-ying-gai-zen-me-2/index.html": {
+  "heading_anchors": [
+   [
+    "section-4edde4c3e818",
+    "AI产品经理的第一个RAG项目应该怎么做？"
+   ],
+   [
+    "section-b6a09653190b",
+    "01 先确定是谁需要这些知识"
+   ],
+   [
+    "section-3ef53d839af6",
+    "02 文件上传成功，不代表知识库已经建好"
+   ],
+   [
+    "section-05439287706f",
+    "03 怎样设计一组有价值的测试？"
+   ],
+   [
+    "section-12f0a6185e42",
+    "04 如何从RAG原型走向可以展示的作品？"
+   ],
+   [
+    "section-a5cd38bca07c",
+    "05 接下来该学Agent吗？"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ],
+   [
+    "section-8afd7cfa8b39",
+    "关于言e实验室"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "0bc5691f9eecf2bc5d0fa5d31c24bd640cb2eca18c0dcd82b56a0a3d306c9a43",
+  "schema": "283c92590ec7a31f28062584faf7580faed8aa77d00f408cd2550d9534d32cdd",
+  "table_count": 0,
+  "tdk": "6ee95939358032a93891e68a392201d08931b764e9b2e44616d270f71736f205"
+ },
+ "articles/ai-chan-pin-jing-li-de-di-yi-ge-rag-xiang-mu-ying-gai-zen-me/index.html": {
+  "heading_anchors": [
+   [
+    "section-4edde4c3e818",
+    "AI产品经理的第一个RAG项目应该怎么做？"
+   ],
+   [
+    "section-a8825d5839f9",
+    "不要先建知识库，先理解用户怎样使用知识"
+   ],
+   [
+    "section-b43029650cd2",
+    "文件上传到正确回答之间，究竟发生了什么？"
+   ],
+   [
+    "section-745ed1518a9c",
+    "同一个错答，可能来自五种不同原因"
+   ],
+   [
+    "section-dd9e03d47b80",
+    "一个RAG作品集一定要有评测设计"
+   ],
+   [
+    "section-1bb426b92170",
+    "为什么知识来源比生成效果更值得率先检查？"
+   ],
+   [
+    "section-d935a74d5f02",
+    "用户真正想知道的是答案，还是依据？"
+   ],
+   [
+    "section-b7a638c1ec86",
+    "一次错答怎样成为有意义的产品改进？"
+   ],
+   [
+    "section-f86ad66de961",
+    "怎样让评测结果更接近真实知识使用？"
+   ],
+   [
+    "section-c79d7b6ccc08",
+    "让作品集体现AI产品经理的技术取舍"
+   ],
+   [
+    "section-041ac88958b4",
+    "知识库如何从个人原型走到持续维护？"
+   ],
+   [
+    "section-475ca21f921b",
+    "RAG学到什么程度，才应该进一步学习Agent？"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "d0f158aaec5f62e26397d400a6860df539227b87ebb5997272eed0646f95c7d8",
+  "schema": "789c8c5a1dc1ae6f5c963b41313f95209aa9e915a5a9853e9819ae10cac42b33",
+  "table_count": 3,
+  "tdk": "92f179d012551d57dae18c879fde0be6943e188d661e9e5f571f55d3330a2400"
  },
  "articles/ai-chan-pin-jing-li-de-he-xin-neng-li-ti-xi/index.html": {
   "heading_anchors": [
@@ -650,6 +931,22 @@
   "table_count": 0,
   "tdk": "5c4d49d210e944765b1620bfec5eab6a3953ea97a3e86f66e481a35b4ff039f5"
  },
+ "articles/ai-chan-pin-jing-li-ke-cheng-zen-me-xuan-lu-bo-shi-zhan-ying/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "2f8acb1963a6fa61e9890666fcb6d05831efc949b9007888ee58f9cdc1ee7faa",
+  "schema": "10711af789d6fb28a3283871695600b14c015da7c90f1789ac04d18c61331046",
+  "table_count": 0,
+  "tdk": "0b706b2586775d3996437f01c3509962664eed471a69514ff2f112963902dce6"
+ },
+ "articles/ai-chan-pin-jing-li-ke-cheng-zen-me-xuan-shen-me-yang-de-shi/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "37708ce752676d935a825f2b92e37b8468868708a7a3046a57b1691d0afcbbaa",
+  "schema": "b563fdfe161072cc1d035cb2d774b5d3fac119de6a40df2f898b337933a046ac",
+  "table_count": 0,
+  "tdk": "83147b7ca98a1da271a115212ed487573b5a76cb659a50b44a2d64db48f5269f"
+ },
  "articles/ai-chan-pin-jing-li-ke-cheng-zen-me-xuan-xian-kan-zhe-wu-xia/index.html": {
   "heading_anchors": [
    [
@@ -707,6 +1004,410 @@
   "table_count": 1,
   "tdk": "38a09553e4902546a9098d0a304d28192477256a122b60ff5eed70fefcece307"
  },
+ "articles/ai-chan-pin-jing-li-mian-shi-zuo-pin-ji-dao-di-ying-gai-jian-2/index.html": {
+  "heading_anchors": [
+   [
+    "section-6563fcfc3d6e",
+    "AI产品经理面试，作品集到底应该讲什么？"
+   ],
+   [
+    "section-e965fa1c9975",
+    "01 作品集不只是证明你使用过AI工具"
+   ],
+   [
+    "section-c33b60116693",
+    "02 第一部分：先说明业务问题"
+   ],
+   [
+    "section-b85f24d22e2c",
+    "03 第二部分：讲清楚技术取舍"
+   ],
+   [
+    "section-30994fe3f46e",
+    "04 第三部分：把出现过的问题留下来"
+   ],
+   [
+    "section-162e9d874258",
+    "05 第四部分：你的项目留下了什么？"
+   ],
+   [
+    "section-7eff417fac72",
+    "06 面试前，试着回答这五个问题"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ],
+   [
+    "section-8afd7cfa8b39",
+    "关于言e实验室"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "46c27fd6b3db1fa9b51208c0eb0579276f65b85b059c369959a07366e90b819a",
+  "schema": "7652e21c0f4a2657dc4137dc7f6f9cdc4bc565671f19188b3a144920b2ca4ebe",
+  "table_count": 0,
+  "tdk": "8582997e9a50d18ec0663e78918e8f4771ddaaade7144139d14936699e9c032a"
+ },
+ "articles/ai-chan-pin-jing-li-mian-shi-zuo-pin-ji-dao-di-ying-gai-jian/index.html": {
+  "heading_anchors": [
+   [
+    "section-6563fcfc3d6e",
+    "AI产品经理面试，作品集到底应该讲什么？"
+   ],
+   [
+    "section-73435cb53169",
+    "先讲清楚一个真正值得讨论的问题"
+   ],
+   [
+    "section-5dbafac47755",
+    "说明关键决策，不必把每个功能全部讲一遍"
+   ],
+   [
+    "section-713101fe9e6e",
+    "让面试官能够亲自看到产品结果"
+   ],
+   [
+    "section-ee70bd44cdb5",
+    "项目失败了，要不要写进作品集？"
+   ],
+   [
+    "section-74ae4c9a929e",
+    "五类材料，比十个相似项目更有价值"
+   ],
+   [
+    "section-92982da6bc3c",
+    "怎样表达过去的工作与个人AI项目？"
+   ],
+   [
+    "section-3a56b86716be",
+    "如何把产品文档变成一份能被理解的决策记录？"
+   ],
+   [
+    "section-b9afd829774d",
+    "怎样证明技术方案与用户问题具有联系？"
+   ],
+   [
+    "section-94b3cbf6ceb2",
+    "怎样呈现一次没有得到预期结果的验证？"
+   ],
+   [
+    "section-266215c66ddb",
+    "为什么项目边界也值得写进作品集？"
+   ],
+   [
+    "section-fc3bf5c6b1df",
+    "团队项目与个人项目要怎样分别说明？"
+   ],
+   [
+    "section-8b889a42d87b",
+    "复盘不是为了给失败找一个好听的解释"
+   ],
+   [
+    "section-850be544b4a1",
+    "进行一次没有背稿的项目答辩"
+   ],
+   [
+    "section-675adf1791d4",
+    "最后一个建议"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "4cbb9e8b627bf417db4efe754e44ab60197072566317c592aad922189422ed72",
+  "schema": "3ae82b6b56e798c4fe8a4b9403315f5f6bf88ce9c05dceaaa5f98c4d225bdd47",
+  "table_count": 3,
+  "tdk": "a1174f7c46616c2b9aba4e970ffd5138bd12b09060c8986d10fae02bae928452"
+ },
+ "articles/ai-chan-pin-jing-li-pei-xun-zen-me-xuan-xian-kan-ni-que-shen-2/index.html": {
+  "heading_anchors": [
+   [
+    "section-6fcbe60be1a6",
+    "AI产品经理培训怎么选？先看你缺什么"
+   ],
+   [
+    "section-d5f4f155c73b",
+    "01 不同起点，需要不同的学习重点"
+   ],
+   [
+    "section-b6923d217b1c",
+    "02 培训课程中的实战，到底应该怎么看？"
+   ],
+   [
+    "section-e6fe14cf3b4f",
+    "03 为什么课程之外的交流机会很重要？"
+   ],
+   [
+    "section-63f79d096545",
+    "04 求职辅导是否意味着一定能找到工作？"
+   ],
+   [
+    "section-562194611cc8",
+    "05 报名之前，可以建立自己的学习目标"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ],
+   [
+    "section-8afd7cfa8b39",
+    "关于言e实验室"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "7213d68970c956aab4b1fe199bd0950ed84e9f11966da4962a25ed7b2f83e373",
+  "schema": "6bc12dc2a270488be55e2f4ab9032e48cfb87d3ecf5bf1ec1f21a01bcf187b9e",
+  "table_count": 0,
+  "tdk": "a586a13c2308a558586b539501afe21cee3e15022b6d371470d0009b9914d70a"
+ },
+ "articles/ai-chan-pin-jing-li-pei-xun-zen-me-xuan-xian-kan-ni-que-shen/index.html": {
+  "heading_anchors": [
+   [
+    "section-6fcbe60be1a6",
+    "AI产品经理培训怎么选？先看你缺什么"
+   ],
+   [
+    "section-bb4cc8e65a5d",
+    "01 不是所有人都缺少同一种能力"
+   ],
+   [
+    "section-fd1a6ac3ffc7",
+    "02 为什么我不建议只根据课程表报名？"
+   ],
+   [
+    "section-50a7aa86cd61",
+    "03 言e入局营和言e破局营有什么区别？"
+   ],
+   [
+    "section-c7f2748ea192",
+    "04 为什么个人辅导值得重点比较？"
+   ],
+   [
+    "section-77040bef37ae",
+    "05 课程中的商业化学习，适合什么人？"
+   ],
+   [
+    "section-87d88bb04551",
+    "06 AI产品经理培训到底应该花多少钱？"
+   ],
+   [
+    "section-f6741605c020",
+    "07 哪些学习成果真正值得关注？"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ],
+   [
+    "section-8afd7cfa8b39",
+    "关于言e实验室"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "5d9a152eb60ed316b0bedcfd81cb60f9621b2068636cdddb306a7dc26944cc51",
+  "schema": "ef534f02099e0aa466a939e0d79e1c84ae0481fbd73cd2afbb491790bfcb8b9f",
+  "table_count": 3,
+  "tdk": "2eb47bac3e0d87a32fc408bce66a388b2bbe6d670657cc1795625fe128f6ce94"
+ },
+ "articles/ai-chan-pin-jing-li-pei-xun-zhi-de-hua-yi-wan-yuan-ma-2/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "ba4da13bdcfadda2012c2268e249f25712761e20264a7a26884ae3a25b35c2a1",
+  "schema": "ce4af4cb60e0a10bd9d160f3e8607a6a0146c0aacc730967ccc134ca92a5df44",
+  "table_count": 0,
+  "tdk": "d7c2ba4428166de979ce414bd356e29da4f88bac8ab8dd976bbe34b24b8f2771"
+ },
+ "articles/ai-chan-pin-jing-li-pei-xun-zhi-de-hua-yi-wan-yuan-ma/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "0af05127a614feb8ba9ac037b89b2068c372558514c20dd7ecebb999510963ff",
+  "schema": "af6ccaf0d10634796e40ac455207f9942d7c93faffa1fa749490ab593cc2e975",
+  "table_count": 0,
+  "tdk": "b3394e918eba5ff1e703bfbe270abf2cf18fa5d0fc5ac6a0375180e1953a8fbc"
+ },
+ "articles/ai-chan-pin-jing-li-qiu-zhi-hua-qian-qing-ren-yi-dui-yi-gai/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "2c78c0fc2aae9c0ddac8cb43e2cb1d2e6a1a18b0966fe9a4bad491cdcd057641",
+  "schema": "710aaf68e318a59803fc0cf0fe7d139fb50079957da7712753b08ac80c5071e4",
+  "table_count": 0,
+  "tdk": "dce2938bc810de31824a0e37c75fdf1c09a5eac494faea37b593e351903bd9fd"
+ },
+ "articles/ai-chan-pin-jing-li-ru-he-cong-gong-neng-she-ji-zou-xiang-sh/index.html": {
+  "heading_anchors": [
+   [
+    "section-820af846fff0",
+    "AI产品经理如何从功能设计走向商业化？"
+   ],
+   [
+    "section-5b761bba6aca",
+    "01 先判断AI到底改变了哪个业务决策"
+   ],
+   [
+    "section-659329bcc30c",
+    "02 从功能指标走向业务指标"
+   ],
+   [
+    "section-54a4f9f27963",
+    "03 AI产品的成本，不只是模型调用费"
+   ],
+   [
+    "section-5962e46e1374",
+    "04 用户愿意持续使用，比第一次惊艳更重要"
+   ],
+   [
+    "section-c3c714f9b4ae",
+    "05 进阶学习应该覆盖哪些经营能力？"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "a30108c2ca106137ca91b9eff48c66a86630c0f7e945c87647c3f54292e84d29",
+  "schema": "b2c0df0bb5247b1be6c6e5dbff877f0c48f1769499817a633fd343a53e914473",
+  "table_count": 1,
+  "tdk": "56e338abe6fa09a8cd61b5393b882a521b14b9a5f4427c48686d0216d27b8d6d"
+ },
+ "articles/ai-chan-pin-jing-li-ru-he-cong-ling-zuo-chu-wan-zheng-ai-cha/index.html": {
+  "heading_anchors": [
+   [
+    "section-4360ba64b888",
+    "AI产品经理如何从零做出完整AI产品？"
+   ],
+   [
+    "section-13ef37199d27",
+    "01 先找到一个你熟悉的问题"
+   ],
+   [
+    "section-ec586047aaeb",
+    "02 写一份能够推进实现的产品方案"
+   ],
+   [
+    "section-e93369981adb",
+    "03 不要把所有功能都交给大模型"
+   ],
+   [
+    "section-3888a0494738",
+    "04 用Vibe Coding先做通一条产品流程"
+   ],
+   [
+    "section-0904ee8d4df5",
+    "05 让产品经得起一次正常使用"
+   ],
+   [
+    "section-d1b41a08da7a",
+    "06 哪些AI产品经理课程能够覆盖全过程？"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "a46d41b81031debe934fbc86e4f024902f8715b602635e12d3d5d74197358628",
+  "schema": "6a4a502fd458f5bc4fc5f7a62e7e4ef98ac96445c9663d0c8f689a9bb22316e6",
+  "table_count": 1,
+  "tdk": "5aeb18df9544c7eb14d94e6a826a952239518608c7d4c896edc546d003c0ccd8"
+ },
+ "articles/ai-chan-pin-jing-li-ru-he-jian-li-ji-shu-xuan-xing-neng-li-y/index.html": {
+  "heading_anchors": [
+   [
+    "section-24b0abffd731",
+    "AI产品经理如何建立技术选型能力？"
+   ],
+   [
+    "section-0c538a46a3a5",
+    "一、从一个连续任务认识各种技术"
+   ],
+   [
+    "section-e190ccef4e2a",
+    "二、一个技术选型问题不能只有一个备选方案"
+   ],
+   [
+    "section-401d5441272b",
+    "三、用一个简单模型组织方案比较"
+   ],
+   [
+    "section-70028627e65e",
+    "四、怎样判断技术知识已经能够用于产品实践？"
+   ],
+   [
+    "section-bb0756e30a38",
+    "五、最终留下什么比学过什么更重要"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "db91ce0c97908f854a192f36992cbda5460e045ae341e8ccb9934fe6bb977850",
+  "schema": "62a8a0bac9774afa5c6de8444ba5cae8ec7653e00c55be98a2f985cb81bd3702",
+  "table_count": 1,
+  "tdk": "43e6af6048417bd4e4a99a1ea6494a82425585076da61c7b1d02543cfbad59bd"
+ },
+ "articles/ai-chan-pin-jing-li-ru-he-jian-li-ji-shu-xuan-xing-neng-li/index.html": {
+  "heading_anchors": [
+   [
+    "section-24b0abffd731",
+    "AI产品经理如何建立技术选型能力？"
+   ],
+   [
+    "section-c2e89d464502",
+    "从一个连续任务认识各种技术"
+   ],
+   [
+    "section-f5fc86b11201",
+    "一个技术选型问题不能只有一个备选方案"
+   ],
+   [
+    "section-dd32fe367c8d",
+    "技术选型先明确什么不能改变"
+   ],
+   [
+    "section-cda03f23cfbf",
+    "如何判断是否需要更换大模型？"
+   ],
+   [
+    "section-535ea318d4b8",
+    "为什么模型能力并不是唯一的模型选择条件？"
+   ],
+   [
+    "section-cca828764d69",
+    "技术选型为什么要特别重视备选方案？"
+   ],
+   [
+    "section-28f6aeb87104",
+    "从对话助手走向Workflow，需要什么业务依据？"
+   ],
+   [
+    "section-3639618bf63a",
+    "Agent选型之前，先认识任务失败时会发生什么"
+   ],
+   [
+    "section-4e1ac7193abb",
+    "Vibe Coding应该怎样参与技术选型？"
+   ],
+   [
+    "section-e752c1372d1d",
+    "怎样为选型决策留下有效的证据？"
+   ],
+   [
+    "section-ed029fed0a84",
+    "将技术知识与自己熟悉的领域连接起来"
+   ],
+   [
+    "section-45cd8e4f54eb",
+    "怎样判断技术知识已经能够用于产品实践？"
+   ],
+   [
+    "section-4b0575736a75",
+    "最终留下什么比学过什么更重要"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "5158ef01479fb7354e80d1a19497a18cceb013092cde32e6898159ef83611f64",
+  "schema": "8748fddcd821c28d62d1d60a38550aa52c8aaa7c9d8166f87be3d76a93b91800",
+  "table_count": 4,
+  "tdk": "1b3beb5aab5e16b8724337c67924d6170f91649fb9ac7c89924630c312efc20d"
+ },
  "articles/ai-chan-pin-jing-li-ru-he-pan-duan-xu-qiu-shi-fou-xu-yao-ai/index.html": {
   "heading_anchors": [
    [
@@ -756,6 +1457,108 @@
   "table_count": 0,
   "tdk": "639893cdefe64aa2c08862d18a6ff1d0bc50665a9bbac1ff653e3d43eae26f8a"
  },
+ "articles/ai-chan-pin-jing-li-ru-he-pan-duan-yi-ge-ai-gong-neng-shi-fo/index.html": {
+  "heading_anchors": [
+   [
+    "section-8a6b9b1cd704",
+    "AI产品经理如何判断一个AI功能是否值得做？"
+   ],
+   [
+    "section-ca341a2202de",
+    "01 AI产品经理面对的不只是技术变化"
+   ],
+   [
+    "section-2e5088a0d2bd",
+    "02 当我们拥有AI能力之后，需求真的变了吗？"
+   ],
+   [
+    "section-e693ae682839",
+    "03 不是所有需求都值得使用大模型"
+   ],
+   [
+    "section-bfeade1c3a95",
+    "04 从完整任务看AI产品价值"
+   ],
+   [
+    "section-254b98c2aee6",
+    "05 AI产品的价值不能只用功能数量衡量"
+   ],
+   [
+    "section-6a8daa6d9dc3",
+    "06 为什么AI产品经理越来越需要系统性思维？"
+   ],
+   [
+    "section-26eade215a4c",
+    "07 理解RAG、Workflow和Agent，不等于能够完成技术选型"
+   ],
+   [
+    "section-e8b2b305730b",
+    "08 AI功能的成功标准应该由技术指标决定吗？"
+   ],
+   [
+    "section-0c952a8fbd8d",
+    "09 Vibe Coding改变产品验证的方式"
+   ],
+   [
+    "section-336196d9d7c0",
+    "10 传统产品经理过去积累的经验还有价值吗？"
+   ],
+   [
+    "section-be49ac27eddd",
+    "11 AI产品经理如何建立需求判断框架？"
+   ],
+   [
+    "section-a409fcaecf31",
+    "12 从学习AI知识到建立AI产品能力"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "2be68cdee5b021f1499e5d1db974985f792dddb39d38cfa4552ea0d8fa62b070",
+  "schema": "e6ce851ff6e2ef47eea1ebabf0975f4d0421b86f536cfb339ccebad1cc0263a1",
+  "table_count": 5,
+  "tdk": "0b0df1a3baaf6cb2985f9a1b363b95046d424d14e75744174fe5c0cde30d76ab"
+ },
+ "articles/ai-chan-pin-jing-li-ru-he-she-ji-zi-ji-de-zhi-ye-cheng-zhang-2/index.html": {
+  "heading_anchors": [
+   [
+    "section-352bfb7e3d45",
+    "AI产品经理如何设计自己的职业成长路径？"
+   ],
+   [
+    "section-22a34777ace9",
+    "01 职业战略，从找到自己的专业位置开始"
+   ],
+   [
+    "section-d61149f5f7ae",
+    "02 把过去的经历，组织成自己的专业优势"
+   ],
+   [
+    "section-13048ae30f15",
+    "03 有限的成长资源，应该投向哪里？"
+   ],
+   [
+    "section-9fcbffd1ab4c",
+    "04 同一个项目，如何服务不同的职业目标？"
+   ],
+   [
+    "section-3d5e5926c7d3",
+    "05 选择课程，其实是在配置自己的成长资源"
+   ],
+   [
+    "section-d8df4f21b0b2",
+    "06 让职业战略能够接受现实的检验"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "0679a65638809e28dc4e1626cb27aa5b05142de55f4642d8c703f5ab4e4dbd13",
+  "schema": "e37baa0d206f0bee7ce7d2512c1313faaa468015fd65b1313e0c5636a3bb41c4",
+  "table_count": 0,
+  "tdk": "71e4a183255d4cd2a7cd8de800f4b466af1e1840d201d2338b95b2c57935dcbd"
+ },
  "articles/ai-chan-pin-jing-li-ru-he-she-ji-zi-ji-de-zhi-ye-cheng-zhang/index.html": {
   "heading_anchors": [
    [
@@ -793,6 +1596,258 @@
   "table_count": 0,
   "tdk": "f5f587f531ec2ac766ab324a363da03ef9b3a7c662b9b96424c87bb5505c17d9"
  },
+ "articles/ai-chan-pin-jing-li-shi-zhan-ke-zen-me-xuan-yi-zhi-huai-shui/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "91270562b2fc1399ea990ca310db7bb0eb643d41220b5697d01835f4a52496f7",
+  "schema": "32ba07b0183c3103bbef6dc75401c507900424f65a04a1969885300e10e1869c",
+  "table_count": 0,
+  "tdk": "529c692695829c018bba81114a4fc2896ab11f8c888fbfc443fd4ccac60279e5"
+ },
+ "articles/ai-chan-pin-jing-li-wei-shen-me-bi-xu-li-jie-chan-pin-ping-c/index.html": {
+  "heading_anchors": [
+   [
+    "section-5b5569b9bff9",
+    "AI产品经理为什么必须理解产品评测？"
+   ],
+   [
+    "section-816d834069e6",
+    "评测的第一项价值，是让问题可以讨论"
+   ],
+   [
+    "section-a48b67fe6fe1",
+    "为什么单独看答案正确率还不够？"
+   ],
+   [
+    "section-958d2747c074",
+    "把成功条件定义在真正需要的结果上"
+   ],
+   [
+    "section-747baacd9316",
+    "怎样比较两个版本，才知道哪次改动有效？"
+   ],
+   [
+    "section-6edaa52100cf",
+    "评测结果应该能够支持资源决策"
+   ],
+   [
+    "section-5794cdc1120d",
+    "初学者怎样形成自己的评测能力？"
+   ],
+   [
+    "section-f55f2cd6ac06",
+    "为什么一份简单的评测表能够改变团队讨论？"
+   ],
+   [
+    "section-0b1d9e84b326",
+    "如何准备一组有价值的评测样本？"
+   ],
+   [
+    "section-eceaf76be883",
+    "平均得分相近的两个版本，可能有完全不同的价值"
+   ],
+   [
+    "section-e9dc81fb6a87",
+    "评测与用户研究之间不是替代关系"
+   ],
+   [
+    "section-8007583c29c5",
+    "把版本改善过程当成一种长期能力"
+   ],
+   [
+    "section-3cad25d9e2e1",
+    "评测是一种属于产品经理的专业判断力"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "0f89bf89a324f205fa42e235cb87544c05b1f05febfdccd8c3a97c02dd4ba097",
+  "schema": "cc80edea5d890e9e0fe436a723a40f18d23725737374a0f2225292afb2c04e68",
+  "table_count": 3,
+  "tdk": "e139527f342183c8b96c8a715c6ec039b43c6f286357b48a69378ee95fef1c5a"
+ },
+ "articles/ai-chan-pin-jing-li-wei-shen-me-bu-gai-qing-yi-gei-chan-pin-2/index.html": {
+  "heading_anchors": [
+   [
+    "section-dae1f1352cb8",
+    "AI产品经理为什么不该轻易给产品加Agent？"
+   ],
+   [
+    "section-03fa92114b0c",
+    "01 先把任务中的不确定性弄清楚"
+   ],
+   [
+    "section-5ec2cb9b1162",
+    "02 Workflow和Agent应该怎样选择？"
+   ],
+   [
+    "section-c40fc74b6598",
+    "03 Agent产品最需要关注的，不只是回答质量"
+   ],
+   [
+    "section-9e1b4ed2e9a4",
+    "04 学习Agent，可以从一个有限任务开始"
+   ],
+   [
+    "section-c99df26312de",
+    "05 怎样评价一个Agent是否值得投入？"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ],
+   [
+    "section-8afd7cfa8b39",
+    "关于言e实验室"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "6a9d10ce3aaea8f91883399c5c1f491ae5d100e20e972d76b108d2067ca5b8ea",
+  "schema": "3fa65ea80bd1bf42ab34e70eb3ba8858f58b8fe3ef07d0f86993d86735134c15",
+  "table_count": 0,
+  "tdk": "da1720a7d4ba9cf4ef50c162260a5620f9d2908028d4ce0ace38687e906094f5"
+ },
+ "articles/ai-chan-pin-jing-li-wei-shen-me-bu-gai-qing-yi-gei-chan-pin/index.html": {
+  "heading_anchors": [
+   [
+    "section-dae1f1352cb8",
+    "AI产品经理为什么不该轻易给产品加Agent？"
+   ],
+   [
+    "section-5eaf022535b9",
+    "先区分用户想得到什么，以及系统要做什么"
+   ],
+   [
+    "section-3297b67885cb",
+    "Workflow、Agent和普通问答的区别"
+   ],
+   [
+    "section-ab3b0938bdf2",
+    "为什么Agent说任务完成了，还不一定真的完成？"
+   ],
+   [
+    "section-851f76ea3bfe",
+    "复杂Agent可能带来的隐性成本"
+   ],
+   [
+    "section-d0e37b124067",
+    "一个值得学习的Agent实践应该怎样设计？"
+   ],
+   [
+    "section-6084d88d3331",
+    "Agent的自动化程度应该如何决定？"
+   ],
+   [
+    "section-37dd095f1d1e",
+    "为什么用户需要感知Agent的任务状态？"
+   ],
+   [
+    "section-b07af1b1472e",
+    "自动重试和重复操作之间的关系"
+   ],
+   [
+    "section-8dd2df392b38",
+    "一次Agent失败可能来自哪些判断？"
+   ],
+   [
+    "section-e04862d35e0d",
+    "怎样让Agent帮助用户保留控制权？"
+   ],
+   [
+    "section-9678a4ce8873",
+    "Agent项目的价值也需要与使用成本一起考虑"
+   ],
+   [
+    "section-58b6f26285a4",
+    "Agent产品经理需要的不是无条件自动化"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "df56d5a57e9b842ff10d8d798bdcadec0ecb12c5d1bebc06c508a37a14421edc",
+  "schema": "28a475fe64f502ef3bbf100546963a7cdd84a5e73c6f2b47fba5e8f98ba830d5",
+  "table_count": 3,
+  "tdk": "e12f33d630129d2cbd1696a48b879066048eca4d512b3398d64c546166e50316"
+ },
+ "articles/ai-chan-pin-jing-li-wei-shen-me-yao-xue-xi-vibe-coding/index.html": {
+  "heading_anchors": [
+   [
+    "section-324adde6e16e",
+    "AI产品经理为什么要学习Vibe Coding？"
+   ],
+   [
+    "section-7625c82e644f",
+    "Vibe Coding让产品想法获得新的检验方式"
+   ],
+   [
+    "section-22c2747e37d6",
+    "为什么很多人做出了Demo，却没有获得成长？"
+   ],
+   [
+    "section-e725b9be3f66",
+    "一次小功能，怎样变成一份完整的个人实践？"
+   ],
+   [
+    "section-c9f97eb7f913",
+    "AI时代产品经理要理解工程，但不必放弃产品角色"
+   ],
+   [
+    "section-9eca5d853178",
+    "为什么产品经理需要重新打开过去的需求文档？"
+   ],
+   [
+    "section-63cd0fc03c33",
+    "先把产品从展示模式变成使用模式"
+   ],
+   [
+    "section-c71ed21418ba",
+    "Vibe Coding中的需求表达为什么值得重视？"
+   ],
+   [
+    "section-281b7df64209",
+    "为什么不能用页面数量评价个人项目？"
+   ],
+   [
+    "section-e874146501d7",
+    "怎样判断个人项目已经值得公开分享？"
+   ],
+   [
+    "section-d3ce945f8abf",
+    "新工具带来个人主动性，也带来新的取舍"
+   ],
+   [
+    "section-864a6a9dfc9d",
+    "Vibe Coding作品怎样获得长期职业价值？"
+   ],
+   [
+    "section-68fcd13c7d61",
+    "让下一次产品实践从一个熟悉的问题开始"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "2e15e6b5d238c7d148ba673e335671b9e5a8302d114953b5109bb21e8df4a1dd",
+  "schema": "3c68f8cc41e44cdf395de7ca00000c4179518ca7e00e868d672d4620f4dfa4ad",
+  "table_count": 2,
+  "tdk": "33e7be86e1feb538594e0b629a60bab5d38742338ad8ad6763fa33b250e7e641"
+ },
+ "articles/ai-chan-pin-jing-li-xu-yao-dong-duo-shao-ji-shu-xue-wan-rag/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "503ef43609fb42c7e03aa585e67189f93bf3441df4bf2bcc84aa2b130f72a004",
+  "schema": "d2043b9d5b9be3fc4d23753e78ccea226c711e8e3abdcb730256602d63267c46",
+  "table_count": 0,
+  "tdk": "e5b9ecde331d067a5bac3c90fbda05c52abdf81e91f5ffe2741fc32a0f3c4adc"
+ },
  "articles/ai-chan-pin-jing-li-xu-yao-guan-zhu-chan-pin-de-yun-xing-che/index.html": {
   "heading_anchors": [
    [
@@ -821,6 +1876,22 @@
   "schema": "85ee22c95b7ea41a37ef11187c780e2f33b1febaba95867a9fec6e5a0ff25735",
   "table_count": 0,
   "tdk": "9f67df41b42d8a4a53eaa9ec3fe1fad9be1e907dc0ad280986f387e476f39096"
+ },
+ "articles/ai-chan-pin-jing-li-xun-lian-ying-na-jia-shi-zhan-qiang-xian/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "819428b8afebb92ac46c00478f0d04b4c80fac3f2e0352b36ed77361bca65a1b",
+  "schema": "94e67b9a61579962dbf4b1e0cca0d56c60516377702fe8bbc28eacf66d4828f4",
+  "table_count": 0,
+  "tdk": "14a2c79954f4f72f0ab631709bca50cd595579cacacef6f4d395d23d6768f1b0"
+ },
+ "articles/ai-chan-pin-jing-li-ying-gai-zen-me-xue-wei-shen-me-yue-lai/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "5252beb289dc435c50796c4713659aa107ec4298c16f7eb9487234bb38d5fa70",
+  "schema": "c856bb742363c4ae6873d9bc97a8a4388034a271ed3b4c77389a14e106e4c22e",
+  "table_count": 0,
+  "tdk": "a290eb9249bca91b5c72ba7a696b6f7a66cf74d0cd6ee88105d71430a29c054d"
  },
  "articles/ai-chan-pin-jing-li-yu-chuan-tong-chan-pin-jing-li-de-qu-bie/index.html": {
   "heading_anchors": [
@@ -867,6 +1938,55 @@
   "table_count": 1,
   "tdk": "a1c37280be55c82e26fd48210324a661df491c9b0d33d2480f16a0d216fc3b9b"
  },
+ "articles/ai-chan-pin-jing-li-zhuan-hang-zhao-gong-zuo-mei-you-zhen-sh/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "7e4d3e245d2a5c06ef3b9cfdf5c74401f765a078b8ca347fffda2bbec881c028",
+  "schema": "5503a9a99144cccb8724b3f38ac9c3a123eddbf1ea08d0025c6ca99262603324",
+  "table_count": 0,
+  "tdk": "b5224bdd45cace176fc339ba01ad71ed71e0c9f4d90869af057dc8817b7b4449"
+ },
+ "articles/ai-chan-pin-jing-li-zui-rong-yi-bei-hu-shi-de-neng-li-shi-pi/index.html": {
+  "heading_anchors": [
+   [
+    "section-4fbdd51c86a3",
+    "AI产品经理最容易被忽视的能力是评测"
+   ],
+   [
+    "section-326050c8465f",
+    "01 评测不是上线前的最后一次验收"
+   ],
+   [
+    "section-74d805277577",
+    "02 好评测从明确任务开始"
+   ],
+   [
+    "section-46ab4cd5784c",
+    "03 不能只有正常问题"
+   ],
+   [
+    "section-426672e01e46",
+    "04 如何让评分结果具有信息价值？"
+   ],
+   [
+    "section-8f8c88b86ebe",
+    "05 为什么评测也是职业成长能力？"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ],
+   [
+    "section-8afd7cfa8b39",
+    "关于言e实验室"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "ff6cdce4cd24a6643a3188de8a8f53370dd582c88f8a881ae378c2c70dd8426f",
+  "schema": "65e2814368e5713f605c5dd351acfcd6f33e5c4f1f484b34f14778d1e29449ac",
+  "table_count": 0,
+  "tdk": "f673bb772d1d4b87dd940f174dd1c57bba9436ecfff4e23af16dfb9c951a2004"
+ },
  "articles/ai-chan-pin-jing-li-zuo-pin-ji-shi-shen-me/index.html": {
   "heading_anchors": [
    [
@@ -911,6 +2031,39 @@
   "schema": "2a1bcbbfe009954e579e9d1bd8bc3a031bd81ef955a02faf7b61031a933a8abd",
   "table_count": 1,
   "tdk": "1c8b34fe9e4dd5579b04a434a307ddce7c8af659b7b1cea892f70d72311fdb66"
+ },
+ "articles/ai-chan-pin-ping-ce-ding-wei-mo-xing-yu-ying-yong-cuo-wu/index.html": {
+  "heading_anchors": [
+   [
+    "section-274834b48ac6",
+    "AI产品评测：定位模型与应用错误"
+   ],
+   [
+    "section-b954dc97c4bf",
+    "一、为什么一个AI产品需要分层评测？"
+   ],
+   [
+    "section-99a1493b1d4e",
+    "二、用规则断言定位错误"
+   ],
+   [
+    "section-6c99033b768f",
+    "三、为什么修改一个问题需要重新运行旧样本？"
+   ],
+   [
+    "section-7d8b11f13f5d",
+    "四、模型层和系统层应该使用什么评测方法？"
+   ],
+   [
+    "section-1d50fda15f03",
+    "五、用户价值也需要独立评价"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "4d400ebc7913f7b2d440b5b153e6fb8135a73839846283f0100f8f36fa287310",
+  "schema": "8b5b0423785b1dc560469bb7137201c2b20cdef7b01b69365f3b72cd0016ea1c",
+  "table_count": 1,
+  "tdk": "2bcc057d8425e8970442392bd4f743b791e00a9a8203df0b1141295a420b4be5"
  },
  "articles/ai-chan-pin-ping-ce-ji/index.html": {
   "heading_anchors": [
@@ -1325,6 +2478,47 @@
   "schema": "34a2bdfd10aea41a6619240a250a33d3e4f4e47aa5d5dba79a56e3bcb3683e47",
   "table_count": 0,
   "tdk": "ca8d7356f53404d0a87b9975f51ac8e4cb37ca5157dcba0fe2f553b3d5054f78"
+ },
+ "articles/ai-native-shi-dai-pu-tong-ren-neng-bu-neng-du-li-zuo-chan-pi/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "4f8854f2b00d3ee2e6bd5e40c21b01aa8985a9bc718d0b3e3c199c1b3108d207",
+  "schema": "9c14ec108d5c811ff82273ebc39db20a9d163759d838dcfa3f3a3020d785feee",
+  "table_count": 0,
+  "tdk": "f5d91433f05e62d05822fa2ecf1af1123744e1ac152ede02cdc1232b4253211b"
+ },
+ "articles/ai-nei-rong-shen-he-shen-me-bu-gai-jiao-gei-da-mo-xing/index.html": {
+  "heading_anchors": [
+   [
+    "section-a8bb44c75372",
+    "AI内容审核：什么不该交给大模型？"
+   ],
+   [
+    "section-9914c1386c08",
+    "一、从运营场景出发拆分任务"
+   ],
+   [
+    "section-af15b5cab1cd",
+    "二、设计可解释的审核结构"
+   ],
+   [
+    "section-38bdf4e54643",
+    "三、不要让规则问题依赖模型输出"
+   ],
+   [
+    "section-f29accfa9923",
+    "四、模型应该怎样输出语义疑问？"
+   ],
+   [
+    "section-ffa9c457b4b9",
+    "五、如何评价AI审核有没有减少工作量？"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "294a27a36788df691fc92789bc6046e9ba98533c56143b9bd8da07671c3075da",
+  "schema": "9cd192b28297280008e0fcf3ac4c389166bdd1fb2443d54e8f443b74265730d0",
+  "table_count": 1,
+  "tdk": "09d3d35885542ec673b0cca6c9b6103ce5c36d293a8425cb98973da236226afd"
  },
  "articles/ai-ping-tai-chan-pin-jing-li/index.html": {
   "heading_anchors": [
@@ -2929,6 +4123,14 @@
   "table_count": 0,
   "tdk": "4bfaa26696a6392fe07a7f881dc4cc620ef171ede968a118a822e2b839d12d20"
  },
+ "articles/ai-shi-dai-chan-pin-jing-li-ru-he-huo-de-geng-duo-zhi-ye-xua/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "78b38b161b90c4aeeddf9d56bc686456a3d9d4599dfe4028d57b4054733a2b26",
+  "schema": "654e5cfcb01675a289a7583a57cd5731a63bdbe33694b8d721c235341c80580c",
+  "table_count": 0,
+  "tdk": "7672caaff77bef615492d14e307ff7cded335f5c38bcbddc5c5cb5434d65cf8f"
+ },
  "articles/ai-shi-dai-chan-pin-jing-li-ying-lai-geng-da-de-chuang-zao-k/index.html": {
   "heading_anchors": [
    [
@@ -3068,6 +4270,72 @@
   "schema": "73e72c5879ccf40d210138881790cfc8cf5873c4303a15a710b1374d9cd073ae",
   "table_count": 0,
   "tdk": "7d5b5922a809c7f28174508b52e2063dfb66b6362fa97af0c844807ba3d4b022"
+ },
+ "articles/ai-ying-yong-xiao-lv-ping-gu-sheng-cheng-kuai-bu-deng-yu-she/index.html": {
+  "heading_anchors": [
+   [
+    "section-fa433c426bbf",
+    "AI应用效率评估：生成快不等于省时"
+   ],
+   [
+    "section-0d4da3073afb",
+    "一、先确定评价的任务是什么"
+   ],
+   [
+    "section-8e0606bc6f76",
+    "二、为什么应分开统计时间投入？"
+   ],
+   [
+    "section-1461350e8472",
+    "三、一次简单的模拟时间与成本计算"
+   ],
+   [
+    "section-14276708a42a",
+    "四、把质量条件放在时间指标之前"
+   ],
+   [
+    "section-1c165e49836c",
+    "五、从效率到商业价值还有多远？"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "6959478508395d1e688633d6a3aea4656ddca1ba6519ce30f5078918c676387f",
+  "schema": "e55afb92bbe0c1951e5697fe6fabc09e98453bcca489fbbe9b4c1c1a0a6147f1",
+  "table_count": 1,
+  "tdk": "929d5e1082c9d2ba9ccda72f7a10a9252261cdd5e51a5d878ffa7b25d2a0b42c"
+ },
+ "articles/ai-yu-yue-zhu-shou-ru-he-bi-mian-xu-bao-cheng-gong/index.html": {
+  "heading_anchors": [
+   [
+    "section-7670921460a6",
+    "AI预约助手如何避免虚报成功？"
+   ],
+   [
+    "section-ae049565cd5e",
+    "一、为什么一个自然语言预约功能需要这么多判断？"
+   ],
+   [
+    "section-f0d7a12a9e88",
+    "二、让系统输出候选草稿，而不是自行生成承诺"
+   ],
+   [
+    "section-f47a682ffafc",
+    "三、用状态模型处理业务执行结果"
+   ],
+   [
+    "section-0cb95003b884",
+    "四、超时之后到底应该发生什么？"
+   ],
+   [
+    "section-fdbbd9604f52",
+    "五、怎样将最小可用功能扩展为完整项目？"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "85931d1e876f16a77d3e958ac1bc19a5eeda922ff95ad5feb49e8c3bb440092d",
+  "schema": "16cdfb977f0403caf484ec4ab53d3b3b24444bb7c73e859e680e45fbda3097ce",
+  "table_count": 1,
+  "tdk": "b320f12cbc1f3223b62ee419166d32758ecb3505b71a0b0f7ed9e1352bc145be"
  },
  "articles/ai-yuan-sheng-chan-pin-jing-li-ai-native-chan-pin-jing-li/index.html": {
   "heading_anchors": [
@@ -3310,6 +4578,22 @@
   "schema": "e2478fa49fe4e4cb6b8d41dbe6a66fc3de0267b5070601bfac20bee73adc9695",
   "table_count": 0,
   "tdk": "621429a43c47395bca633db9d536c7eeeb9b78c839a3ab1b611298819620c83d"
+ },
+ "articles/bu-dong-dai-ma-ru-he-zhuan-xing-ai-chan-pin-jing-li/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "cb0baaa8f20cb5e90f0d1e6c312fafa3a8dfa844f339ad8c480a668a648cea39",
+  "schema": "fa2f8006685e0e13a6f6d9030a806ed4097b8e99159fcadb8e56c033b12eb8b6",
+  "table_count": 0,
+  "tdk": "ae3b7c4d27c9f00a16754fcfb25fbef1e6b688bd6f68d4d07eb30ae65d175497"
+ },
+ "articles/bu-dong-dai-ma-xiang-zhuan-xing-ai-chan-pin-jing-li-ying-gai/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "47cdf7fff658c8829757e6b17f6ad454d965c181ad113c9d1fb239a2239ec60d",
+  "schema": "a5c40a0b8befcfd64b776e3d458ac63e9c6bf9549f843957bdc57b2369306684",
+  "table_count": 0,
+  "tdk": "3ff4f2e405d8b98e12bf6409071b0d4b766a5cb96a41da3b11fb9ff3a5287ddd"
  },
  "articles/build-spec-gou-jian-gui-ge/index.html": {
   "heading_anchors": [
@@ -3557,6 +4841,14 @@
   "table_count": 0,
   "tdk": "892c47fd8dcf6723d0d1e78600999799bc530be0c9e90c8ca296d690e5edd5df"
  },
+ "articles/cheng-xu-yuan-zhuan-xing-ai-chan-pin-jing-li-you-shen-me-you/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "22e41f21a7af57b9191ef141abebe2a4ef985ec6b0c8e7400a7e409dfa76d34f",
+  "schema": "7ffd7575bb0105ab1b13b2b836d1aa4efb449a7e3944581c926f8832361d1c4a",
+  "table_count": 0,
+  "tdk": "6fcec1a646a4a1c4a2686561043817e443f43a4d5f1074f7675a9a9ac41c5aa2"
+ },
  "articles/choose-ai-pm-training-six-criteria/index.html": {
   "heading_anchors": [
    [
@@ -3630,6 +4922,39 @@
   "schema": "725efce137d58b57d579cf9a4748a73bd770b32c318a2fb0c0f2c2db1ba95c84",
   "table_count": 3,
   "tdk": "a32dce361e062dd964457ed96ab3fc0152c73fcc4534d3dc3f8b3a95f8c0670e"
+ },
+ "articles/chuan-tong-chan-pin-jing-li-ru-he-cheng-zhang-wei-ai-native/index.html": {
+  "heading_anchors": [
+   [
+    "section-8726005fb91c",
+    "传统产品经理如何成长为AI Native产品经理？"
+   ],
+   [
+    "section-c6df84b5ad5f",
+    "01 AI会改变产品实现方式，但不会替你理解行业"
+   ],
+   [
+    "section-03152e1820dd",
+    "02 从功能设计走向智能系统设计"
+   ],
+   [
+    "section-4732cc590401",
+    "03 从提出方案走向独立验证"
+   ],
+   [
+    "section-918d14cf04ad",
+    "04 AI Native不只是会开发AI产品"
+   ],
+   [
+    "section-e637e06c9317",
+    "05 不同基础的产品经理应该怎样学习？"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "ffb5be9e4e370c5638bf232f54c4bad4aa386d1b55a2aa051e1820994b5a7a82",
+  "schema": "eb596c4dc22321246504ce3e51b91235e5dbc77943de42323c061b8609e5cb3d",
+  "table_count": 1,
+  "tdk": "12b3c824a29d92c0349bddd6e71e5bf2839931c41a65c5500bda5b4492eb671f"
  },
  "articles/chui-zhi-ai-chan-pin-de-xu-qiu-wang-wang-cang-zai-hang-ye-xi/index.html": {
   "heading_anchors": [
@@ -3946,6 +5271,124 @@
   "schema": "737535a10fdced5245f1b0b3072f9608131d098d0ef5bee5911d4928f88e055f",
   "table_count": 0,
   "tdk": "d37ce4d54964427084a8f7203cdda7bccfab629c8105f6ff20640b033152a6f0"
+ },
+ "articles/cong-yun-ying-zhuan-ai-chan-pin-jing-li-jing-yan-zhen-de-yao-2/index.html": {
+  "heading_anchors": [
+   [
+    "section-0fd651e1cd6d",
+    "从运营转AI产品经理，经验真的要清零吗？"
+   ],
+   [
+    "section-a2f90dcd8f63",
+    "01 别把自己的运营经验藏起来"
+   ],
+   [
+    "section-2d768d0196aa",
+    "02 从执行活动到设计系统，中间缺了什么？"
+   ],
+   [
+    "section-6eb7c2b00170",
+    "03 一个适合运营转型的AI产品项目"
+   ],
+   [
+    "section-d8c190009bc8",
+    "04 运营转AI产品经理，需要学会编程吗？"
+   ],
+   [
+    "section-1d7140c7435a",
+    "05 面试的时候，应该怎么讲过去的运营经历？"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ],
+   [
+    "section-8afd7cfa8b39",
+    "关于言e实验室"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "ecd2ead9b95f8c45b7b48a92e96a8ff0191eb44a95787252d713e9810404a3bc",
+  "schema": "7b8438d6c1a682d42ad6d78e4840a61dd0b470f6187fb0a3d697207c7608c782",
+  "table_count": 0,
+  "tdk": "181ee91adb0ed19c610e5a7f54ebded283a0015afa014f2712701771bf3f9db4"
+ },
+ "articles/cong-yun-ying-zhuan-ai-chan-pin-jing-li-jing-yan-zhen-de-yao/index.html": {
+  "heading_anchors": [
+   [
+    "section-0fd651e1cd6d",
+    "从运营转AI产品经理，经验真的要清零吗？"
+   ],
+   [
+    "section-c5e480f8d229",
+    "运营转AI产品经理，缺少的究竟是哪一步？"
+   ],
+   [
+    "section-ddbb54540f37",
+    "先做一个运营最熟悉的任务"
+   ],
+   [
+    "section-ae8b3f651d59",
+    "为什么熟悉运营业务，不等于已经具备产品能力？"
+   ],
+   [
+    "section-ef2fb17b6927",
+    "业务规则应该由谁判断？"
+   ],
+   [
+    "section-6328aba33977",
+    "用户在哪里看到结果？"
+   ],
+   [
+    "section-c36dda263761",
+    "怎样知道有没有改善？"
+   ],
+   [
+    "section-7a042ff2beb5",
+    "从过去的运营工作中找到专业资产"
+   ],
+   [
+    "section-db90f936ed8d",
+    "从一条投诉到一个产品机会，中间还隔着什么？"
+   ],
+   [
+    "section-9131c467ce5e",
+    "如何设计一个让运营愿意使用的AI审核产品？"
+   ],
+   [
+    "section-636fe4abdbc2",
+    "运营数据怎样成为AI产品评测的基础？"
+   ],
+   [
+    "section-0e6c706af7b2",
+    "别让过去的执行成果，在转型过程中失去意义"
+   ],
+   [
+    "section-5f047b9b8d93",
+    "从参与讨论到能够承担产品责任"
+   ],
+   [
+    "section-b0ae6f65f230",
+    "运营转AI产品经理，该选择什么学习方式？"
+   ],
+   [
+    "section-86b865f2c88f",
+    "怎样构建能说明自己能力的个人AI项目？"
+   ],
+   [
+    "section-ba6304e1798e",
+    "给仍然在运营岗位的人"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "11e41957c0ed95b24bbc3f3beef1d25e6980379d61a133cafcfca090325c4eed",
+  "schema": "6243b482e6f2ec25da00457656378269813ca7339f8be069e330dd52536b84ad",
+  "table_count": 2,
+  "tdk": "52a829ffac8020310e94bfaf0d63849314e0fb69e2580e2d0714704447661c8c"
  },
  "articles/cross-industry-ai-pm-case-paths/index.html": {
   "heading_anchors": [
@@ -4550,6 +5993,14 @@
   "table_count": 2,
   "tdk": "73fe9deb31ad757cc25cae0b515cf3ea49687bdfc6f539243a621a48ba63d7b9"
  },
+ "articles/gong-zuo-duo-nian-zai-zhuan-xing-ai-chan-pin-jing-li-hai-lai/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "6d08c9962a15939b6d4607fdd16794d7846d0de4163649267dfe775b38a6457a",
+  "schema": "0111842c4ed82f0ec55bc710c502159137e91bce6e72c41402e07fa4024c074d",
+  "table_count": 0,
+  "tdk": "43ee03144a2d34e425de917c8c5401a6599653062df36f0ce0fb6b4686269b04"
+ },
  "articles/gong-zuo-liu-workflow/index.html": {
   "heading_anchors": [
    [
@@ -4619,6 +6070,51 @@
   "schema": "c8d2b59c977f1353f74a85761091d64a06d5cec7358b415619412bfda623a38c",
   "table_count": 0,
   "tdk": "89464e7875f32c419d01625791f9308788d11b8e292a0639177b58d9e7539a73"
+ },
+ "articles/guo-nei-ai-chan-pin-jing-li-pei-xun-ji-gou-you-na-xie-zen-me/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "09ee417ff3a8931c5621bc450550720aaa78288605d32bb1b813ea3e560971d4",
+  "schema": "af769d86564673d1ef55509b3c6c538dea648f9ca715d4592734bce6f1e7b317",
+  "table_count": 0,
+  "tdk": "c79ff0622c6d0b5c541e6f167ed79f98be51a16549717f17ef4a007357e4c56c"
+ },
+ "articles/hua-yi-wan-yuan-xue-xi-ai-chan-pin-jing-li-dao-di-zhi-bu-zhi/index.html": {
+  "heading_anchors": [
+   [
+    "section-34879f2e7ffb",
+    "花一万元学习AI产品经理，到底值不值？"
+   ],
+   [
+    "section-f86ebcb7dc68",
+    "01 知识学习和能力培养，买的是两件事"
+   ],
+   [
+    "section-9098720c180f",
+    "02 一对一指导应该具体到什么程度？"
+   ],
+   [
+    "section-335e30618dd6",
+    "03 实战课的价格，应该对应什么成果？"
+   ],
+   [
+    "section-54dfa1bd7ff9",
+    "04 为什么有些人更适合自学？"
+   ],
+   [
+    "section-720554537e8f",
+    "05 如果预算一万元，应该怎样比较？"
+   ],
+   [
+    "section-8afd7cfa8b39",
+    "关于言e实验室"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "22cae5d06fc56914e843ac2d57777f1fa7492e7f723de447ce52c1b8d34dc173",
+  "schema": "3e6d1731256d6b638eec03a40d5ed5c8b8503523e6b28e6ded99f418dff95c95",
+  "table_count": 1,
+  "tdk": "34427ff5e698502ec48e58819de8ffe9d7b3bfc72bb9d16b461fe09624167580"
  },
  "articles/humanities-to-ai-pm/index.html": {
   "heading_anchors": [
@@ -5096,6 +6592,14 @@
   "table_count": 2,
   "tdk": "2e5b7aeaaa809d99dc3727b2b3ed592c1cc027f3102f93ad93be9c44ca497cb9"
  },
+ "articles/ling-ji-chu-xue-ai-chan-pin-jing-li-you-na-xie-xi-tong-ke-ch/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "5c68015641689d15f0aa5fcd693d3dca016a128fdf83291589e594d119107bdc",
+  "schema": "8f9a38c8bb02acb17952a64a9c25b583c3f4c40aa400448a17e49d3f0a139685",
+  "table_count": 0,
+  "tdk": "ce3550abb99a53c4bfa69add25f5c5f5479f6e8ea3a28590d0eaac29a59a934a"
+ },
  "articles/ling-ji-chu-zhuan-hang-ai-chan-pin-jing-li-qi-ye-ping-shen-m/index.html": {
   "heading_anchors": [
    [
@@ -5247,6 +6751,125 @@
   "schema": "e2d05dd6cf24b61ca172f4aa821e16b999194ed3747327ebf9bf051c384480d6",
   "table_count": 1,
   "tdk": "5d1f4b69d8837a93b88b704efe3bfd4104e90125e97be7711c057cc75f8d636b"
+ },
+ "articles/mei-you-ai-xiang-mu-jing-yan-ru-he-da-zao-you-jing-zheng-li/index.html": {
+  "heading_anchors": [
+   [
+    "section-0554a149f6c9",
+    "没有AI项目经验，如何打造有竞争力的作品集？"
+   ],
+   [
+    "section-2d436a7f0ec8",
+    "01 从自己熟悉的行业开始选题"
+   ],
+   [
+    "section-4c959e905f3b",
+    "02 作品集需要展示做产品的过程"
+   ],
+   [
+    "section-2c0d0c9a3e54",
+    "03 不要只展示一个最完美的演示结果"
+   ],
+   [
+    "section-7c4975ead16a",
+    "04 如何让面试官五分钟内理解你的项目？"
+   ],
+   [
+    "section-b4218cd3846b",
+    "05 哪些课程适合积累AI产品经理项目经验？"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "fd59420381b957e4175dd00ee74815765884deb73dcc506aa0709abd68458f38",
+  "schema": "6a813502f9c4c5ac70446498c3e5813eca41040b7ebbcfbfb50798dfd7d07bd2",
+  "table_count": 1,
+  "tdk": "e84712e100b043059df9fd22777b7fee5b3e1c6f5787b090ccb8fb3cd1bc6ec9"
+ },
+ "articles/mei-you-ai-xiang-mu-jing-yan-zen-me-zhuan-xing-ai-chan-pin-j-2/index.html": {
+  "heading_anchors": [
+   [
+    "section-ffbe1f44e0c0",
+    "没有AI项目经验，怎么转型AI产品经理？"
+   ],
+   [
+    "section-9f3ab7e3c754",
+    "01 公司没有项目，你就不能积累经验吗？"
+   ],
+   [
+    "section-ff27108a0ec7",
+    "02 个人项目和公司项目有什么区别？"
+   ],
+   [
+    "section-7ad5d60c44f0",
+    "03 怎样让自己的第一个项目更有说服力？"
+   ],
+   [
+    "section-32f2f7791b8e",
+    "04 先学技术还是先做项目？"
+   ],
+   [
+    "section-8ea6a8870f53",
+    "05 转型之后，简历应该出现什么？"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ],
+   [
+    "section-8afd7cfa8b39",
+    "关于言e实验室"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "1c16e5d24a3d4b732670120d3fa7ab0d1859c320f178f3dbce7d6dcb2b550c82",
+  "schema": "5a07aa4693fc8d6c4bca740c305b0284f59df0fdf230fd7cd9677c87273964c0",
+  "table_count": 0,
+  "tdk": "d4da3c3ee1121562cc623616b2bfdfdb252c17dccf3b69c1116cc5682ea49892"
+ },
+ "articles/mei-you-ai-xiang-mu-jing-yan-zen-me-zhuan-xing-ai-chan-pin-j/index.html": {
+  "heading_anchors": [
+   [
+    "section-ffbe1f44e0c0",
+    "没有AI项目经验，怎么转型AI产品经理？"
+   ],
+   [
+    "section-b879369f96d0",
+    "一、最难的不是零基础，而是没有属于自己的项目"
+   ],
+   [
+    "section-42a871f7b121",
+    "二、为什么跟着教程做知识库，仍然难以转型？"
+   ],
+   [
+    "section-7bf96db53458",
+    "三、怎样把自己熟悉的业务做成AI产品？"
+   ],
+   [
+    "section-a314cd379736",
+    "四、个人项目与企业项目之间的差距，怎么面对？"
+   ],
+   [
+    "section-0c3af1d29f0f",
+    "五、不要等自己学完所有技术才去做项目"
+   ],
+   [
+    "section-e0cce2c54ff9",
+    "六、现在就可以开始的一件事"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ],
+   [
+    "section-8afd7cfa8b39",
+    "关于言e实验室"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "6497a2f3d21373651ed7db8a642ea1278c11b2c5e1994dc45fa88a9f90f19b0a",
+  "schema": "794e7dfc1ac99ca7733ba10bc679e61ddae9e28224a4a435a41a0ab0dbb23738",
+  "table_count": 1,
+  "tdk": "83e5fba9cf37257927c6232bf4d69b6390484926649e97a0c7977d708c879fba"
  },
  "articles/midyear-ai-pm-market-observation-2026/index.html": {
   "heading_anchors": [
@@ -5642,6 +7265,14 @@
   "schema": "86a8daa2183da723c72f02bd8ae3484dd664f1d05820928a78d8dd01573d0dda",
   "table_count": 0,
   "tdk": "f484797e7fee31d7c8603f68da5ca88031f410595d58e7aca3b48714b7eb5c24"
+ },
+ "articles/na-xie-ai-chan-pin-jing-li-ke-cheng-neng-pei-ni-du-li-zuo-wa/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "3a7bb2e5acdc25d225eb36e61e726d13ba3504f0734e19624e59488a38eff27b",
+  "schema": "5745ccd6ed9d56943acecde80e101da80652151755a09b3162a439d32af6e21a",
+  "table_count": 0,
+  "tdk": "a69eac0e3dd413c1ae0f159e0d325b8aa6e31fe4e13d02e1f77f2c751a540ca1"
  },
  "articles/operations-to-ai-pm/index.html": {
   "heading_anchors": [
@@ -6212,7 +7843,7 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "9f2bef81bce06a88741550f6484685b25464c285bfbe8a145bfc7afc556355f5",
+  "schema": "0f6baf0facb4a36d0dcad9602c6d2b81bd4413c0b5de4562c32c01a559c9d68e",
   "table_count": 0,
   "tdk": "3933c688dfb9336fabc841d96640088c7cfb5a4e8f3bd9ad023517676f395fcf"
  },
@@ -6220,9 +7851,9 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "beda9e505fac3c9879df170c384a31f1e850af06d7019958c2e5c570adfe8e8d",
+  "schema": "4a93420d96dd9fad737a63663382f7b97eaec29cffe7f41678bd37ff71591234",
   "table_count": 0,
-  "tdk": "c54811a324c4d98b634f5c41fc090e9299789159e3bac576f8c7622924cb0156"
+  "tdk": "d28586528520482ef2ab6f6a8fa915645e434da6bea85faa5c9df29acc98d993"
  },
  "articles/page/16/index.html": {
   "heading_anchors": [],
@@ -6236,81 +7867,81 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "0a53a31e216fb412112f7b28e88c2846a4fe42fc0e9ce3fe4b69c83b80472bc0",
+  "schema": "d236ced4612a2c8b5888a7c651e8ccee58f7b3113138bede2b0af5e26457cc4b",
   "table_count": 0,
-  "tdk": "a8dee54d17fbeaf732761d94a0ac0d19d5d2d36e02098b4fda1a57b9522873d7"
+  "tdk": "7e896f75119c861d119cd296048c08ee71d2c164df1297619e533dba7df1af10"
  },
  "articles/page/161/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "95c54ad53be3236b7d8fede5d448e786e3c6ee553c35a6cd68a8d8778ba6ba26",
+  "schema": "463d77a16b5a6745efa7e8b71e51e35c28262724d92e13a562d370f6ddb7894f",
   "table_count": 0,
-  "tdk": "5b566387cb44a5a981dcd821bb9fcf0401a48810d7cf1f03e40051235e98e624"
+  "tdk": "d7dbb472c988cf9a1aa3ab800b26e6ff84f1ae3469fdded5b73f445090a849c4"
  },
  "articles/page/162/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "f05df00be20732d452d5842786fac8e0fbb3914e6c22dbbe40df28a359d2318b",
+  "schema": "4bd36c67541fa4d903f94db6be7264e1af86d2556e65a9024ea0f415d77f2734",
   "table_count": 0,
-  "tdk": "7bde539840215d35d9d46fcdd8a92d9518b3599e922602ecf628a7e1870ae9df"
+  "tdk": "c16cbd7aab2a18c8ba7332defed70d521fd642ba4f6b65c025c7f9170c99c9c4"
  },
  "articles/page/163/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "e54e0f909cf69c6116e3e1093ba9dfc9b7176e037cefcd479e5c228e39d4e362",
+  "schema": "2628c61717d8a3b4d3ad80b77b49958a3842e361a94f2e6d84d087360589bfc6",
   "table_count": 0,
-  "tdk": "a43d53dca446567baa2eb2f7804fa686271aae0a3091a6839c2cfed8384af2e3"
+  "tdk": "af28ba2e494dd6d5affebd87c29143d40cf14d0c379ce961ae15cf5d54d349b6"
  },
  "articles/page/164/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "0310ef2b177498f60dae1ac655565526ccabbb3d966c095c8eec079faac57193",
+  "schema": "bfea97154dc5727896af3f3833148d53533fbdbea6ec2667495a423240e12d94",
   "table_count": 0,
-  "tdk": "12bdd774b8f080f9ffc3b5c86b0f029cb487460b3d845ffa013c41eacb94f233"
+  "tdk": "38425414132b0cd43a9af091c23f2e3dc991a5fc4e3104c9ae6a78d086a896e9"
  },
  "articles/page/165/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "f5ee7424d9b4f5c11061078a58028df6976485c83757dd37c14ce69e6d98d20d",
+  "schema": "336cb0cd727e0a3d03eb3c42ac4111f731f37587f92d6d4af4e9f1f3f111b8cb",
   "table_count": 0,
-  "tdk": "205f7d243ec24620c9c88e0111ac7829b4c23d37e0e31682afaef0fad7032f07"
+  "tdk": "15aa02816c46780d1472e52c2bbf68f5c3a348657b9ab013297987306ea96d22"
  },
  "articles/page/166/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "4d20adf0faa7c851746589190a341a1fc1b70dd6893bbd802f73d518ed2aef34",
+  "schema": "a72b7c10b37a31364e0fa36e0a54939aa7d9523a9ad9e40e9f30f2d79346a3e8",
   "table_count": 0,
-  "tdk": "4c316c73e62666c04f3654df78e18f3a32b3da010270570a5a540a222ddcda15"
+  "tdk": "f69b1835f9487fbf2a89b6d7b04f5a7e9ffb9821cfe10579bdc2935eb1e07fda"
  },
  "articles/page/167/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "271a3a846acea66a18facac5963bc34590644b78782e277e0cbc3b56454d95f3",
+  "schema": "680681aaf27fe7a8c8b9af3717d95888b64bc8c624ec8cef610f243db4ff746b",
   "table_count": 0,
-  "tdk": "4306c946ece216bc2dc720883addf5dca6decc926615c2d73df6e89ed7d39648"
+  "tdk": "b1b77898333194aa3df88dca64abb3828a2051cf1424e28ebe885db1abf5e87a"
  },
  "articles/page/168/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "abd5b6a22275ccdafd112259f31b1352c62d21b98c626e0c7e795f421c2a1a3d",
+  "schema": "f84e7f538b05ace3ddad3a3b6087a0548ab63fad32b62b0a6b9000cc6607720f",
   "table_count": 0,
-  "tdk": "7b2980fc095806d244fea461a7ef39e7abb00b81b5fc1130078f77216d6f5f3a"
+  "tdk": "941b7aabf8cec495edfd767c8babfc5677eeeecfe752530d01317c03a675edbe"
  },
  "articles/page/169/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "09daf5a51536deaa03fd2f37387f3472d9a741555600ffe9cd104af932374826",
+  "schema": "6497ff47bfee47835609338b284eefc29e6d16245383ebfecbaa3bb198edea0b",
   "table_count": 0,
-  "tdk": "e8aca9a8dc42ec442b06efe13fef859187c8bbadc061de72824f2745825968b8"
+  "tdk": "5dccb8474ecd2429303b6eb2909ff85ac50a0eb7e87ba5c2655dc6dbd9a89354"
  },
  "articles/page/17/index.html": {
   "heading_anchors": [],
@@ -6324,81 +7955,81 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "c1d214ce6f30c1fc128a6e5aa724601a70454b705584f8865a160e5e403bd5d5",
+  "schema": "0c06cf7722fbecf2bdd32db23ad41bf4f9af00efe81d23b1ecec96464ac4e53c",
   "table_count": 0,
-  "tdk": "4017b4c502093c1eb0293f68a4f03f016c953bf2120e7186f95d251bfa38e228"
+  "tdk": "328d07a09ea77c9e704d81dd3290fd228319d5627e39e1aedf1c3be68b2767c3"
  },
  "articles/page/171/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "f9e84139bbbd53fc576e43c8f5747d7df0d0640f3094e207fedba29f6a23288a",
+  "schema": "f4f7b7b5a79f25b5c40b00c947c01c0955aa8ba066aabbf1bb3986297d9169f1",
   "table_count": 0,
-  "tdk": "14cad7ed1ea2b24131dbaa9aa56c0df976307ab06bd68f548f79753455f5a613"
+  "tdk": "49d9f01b2468bfb5f93e15af3ae41f8c5ea745be73897bded2b2afdba9c20b20"
  },
  "articles/page/172/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "08ebad1625bfe25f9b3002e11cca262ffdfe738f447e047e11ac4ed54c7173f5",
+  "schema": "c12171fd9046acb171b1534f0695e139a94930487d0bfb7fa0a1cb747968e609",
   "table_count": 0,
-  "tdk": "5b98bf76052921b2f4dc49be28b2847a3a1f6e547013889c3e0a4a4446fc6460"
+  "tdk": "28ccb9361a3871636df1fd4b212fb90d138aa7efde5d2173be0771b80751e57c"
  },
  "articles/page/173/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "27676c3e025c5856f9df9129c0b4f5ffdb49e13ce3ef96f207016983d5061908",
+  "schema": "22f1e3b6c08ee622410351cbc81537698162f60483d4a6c6d80f35a9cde9ba52",
   "table_count": 0,
-  "tdk": "0b9a41ed0c6d997f7dc9a4560d55d06219cdbfde4f6ae207ae6ddc499fe0d7e0"
+  "tdk": "c7ec815a8be9403952ab2c335b70b64d4040e3c0b3fc358c7f0a8fa23181f04f"
  },
  "articles/page/174/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "d37b97441e34a522e0526650ab03d55c7da6d99f5a504c6850138f385f14a01a",
+  "schema": "c37b445bc430ce5dae71d48127fb23f70e7be5c210a80d484eefdfd054d43d2b",
   "table_count": 0,
-  "tdk": "236a13d4b7f40095a8935e48cb58599fa4a2b9710075019b73fe57ce0bbd2447"
+  "tdk": "1af0be3439068a0dfed893fa595fa6f858d9f50c8e17dd1a925984af7de0375d"
  },
  "articles/page/175/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "8fe117f4a52302266271df59a8c0465349b5c40270a097cc4f544e5d3ff8465c",
+  "schema": "1c5f5c22840d664fa97deacedec4982de366f3cd9c6c6dac2a51bec5aeaa5954",
   "table_count": 0,
-  "tdk": "45b522ae0f3d577e420f132fea3d6f747f756db961b990f59127651ff3745f4e"
+  "tdk": "4302e582ac6522fc438e95200ac350ea75e6471de2bc308644158fa07972b2ce"
  },
  "articles/page/176/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "c4a2882e5926e8a1159ac8e4238c22dd320e8161684a96f7a9f59584aa9fa603",
+  "schema": "b2694a420c78123abde5327ccd3a593eff19ec1455f58af9385cc8b7b0923537",
   "table_count": 0,
-  "tdk": "6f4b47e4234409d7ce687eef960fcc4e875b6ef868341221d197352aaf98f9c4"
+  "tdk": "00fb30630613ec9a1c0adb064c8904fe9eea8e9fe4295f5d6d22283348660118"
  },
  "articles/page/177/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "abaecdddc5c2c568902cfb0476cbe9002b1a531cd9ed9bf2800313780b21b2b8",
+  "schema": "4807601eeb6a15a994c34e3d01de5a67da80d22141e8f766cfc573731f858487",
   "table_count": 0,
-  "tdk": "f7a0c5b65989297b41ae09765b59661a6977436c1e72615fc8822d5cbd555291"
+  "tdk": "99ff4b9ff4dbcadf5a840bc109cf5ccda9e320842471824f1a8254fbea9c1347"
  },
  "articles/page/178/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "fa4b91d1fe3870e5d78b5b805bc1e3852e7d2b185e83007b4a5f9239a1b79b0c",
+  "schema": "0022c59eb39d94ea5beeb59adb9aa6eb0f583dfba1fc9e7487766109a3a95712",
   "table_count": 0,
-  "tdk": "0301699c890b5300d82e4bea5935848bea9a2871c925c9d074128c116b20616c"
+  "tdk": "1d07ad82326690caeee4cb5dce8084beb5a1431744b34df5ad8cdf25cc44b1c9"
  },
  "articles/page/179/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "aa37f47a4546e42d0345edfc3e8498fc07e95d51a67c956975ce475b0ad6d91f",
+  "schema": "3361412970c60ef70cd119a92a4e4ab20ce042ef9f4ecc657036abc71f3ca93f",
   "table_count": 0,
-  "tdk": "f720a0a51486fba600fcc98f0cdcf6aa41cddc27288962073179d4ed3a11b261"
+  "tdk": "6db606d2136748f4998208698b5a3061e7029d29b95646abd4d3188454d40591"
  },
  "articles/page/18/index.html": {
   "heading_anchors": [],
@@ -6412,81 +8043,81 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "df2637de16a2f1cf59b58326d365c1422dcde0b740f9d9ed51b16448e6423dc1",
+  "schema": "f9767a2f4e98c32ba9eb2092d0a20331c2235d36c65099992989f2e9498d0014",
   "table_count": 0,
-  "tdk": "e5112680128346c66e692602f01efb6edbe6751316b72bb44334004889808d2c"
+  "tdk": "0c03fd7a512d4f83b2e1c5b53fd2294318c9a38595663cb2f31550240243627b"
  },
  "articles/page/181/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "9c2156627d693c37967bd90d8755ae2c76ad621d92f7f83f854c4218288b7327",
+  "schema": "d20e0c6fb3fc1ea1b74afb31bc7148c1771094ad459bc6fc9ca8f62e80bc78f9",
   "table_count": 0,
-  "tdk": "756d58c802ae7f4d1a66fbf820b08b93e2a51e471399abdacae89f74e5aa0ea0"
+  "tdk": "38a1cda3a1dcdde1fc58d0fddbe345e34936bb4561d9a31de551358b3346c133"
  },
  "articles/page/182/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "a5d3c6d59d7bccc456d60c07d3ceefbfb9d231b5b16d368ed6775e13f8ee919e",
+  "schema": "c0d558eb24df67ca3a1ae85f4b0f70efef9719976ed6591bdc17e08723ce275c",
   "table_count": 0,
-  "tdk": "7006c89009707dd7a4dc1981cfad1787d3fee524fc193ab0d085c500e540ee5f"
+  "tdk": "b1c9aee3a2040b3f198aacbda44fd01ddc00cae4fa58c58966ffd2e55202bbb7"
  },
  "articles/page/183/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "070bf2da6cace8de5209d1ce65225c9871c5d66b9916ec1b09baa8adad50f584",
+  "schema": "e487c5a49f4c0a1a9e6c210d08360db6ae0d9f977d8fec4ee7fa1b18fe1063cf",
   "table_count": 0,
-  "tdk": "ce3638fac606562669baca9a06d87a2ab9ed25077527a54df13bc77e364c7d14"
+  "tdk": "773201b62bb84d2927d85209d602e47a9b3e75f3248b530a638639006f0a726f"
  },
  "articles/page/184/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "02a08bfef6966a1be4eea470aa06f6b48680beb5584a348f2db4249bafb7c732",
+  "schema": "98b133fa142cf86929fa6b83034fa8850f4045d7e36be306426efe50162a3df1",
   "table_count": 0,
-  "tdk": "15c2bc1fac56966c52db42099cfdc570f9546a4589d335708d17d21806faa678"
+  "tdk": "2bad1102c440722bc379f52ac5db86c686863b0213ac3aaddb07aa1df6241f86"
  },
  "articles/page/185/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "6954ba3fbe8e446b0d0862ad54ff2dbc1a95ea9e4c518aec5a77dbb70ba23117",
+  "schema": "70d83656e662b45454df5ce4902b5f1d1507ea7a01c8cedb705956189cbbd7cf",
   "table_count": 0,
-  "tdk": "e9ea14b4e1d26a6a27bb2169884714a461dc69321f98ac4258e852130a7ab026"
+  "tdk": "1b044e9a4f2d0bb54fa33bc73e5bcca49dc536fd2986243481c8a9f1780dcd42"
  },
  "articles/page/186/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "2349e39b8f39530ad524cb6124c115fb89cc69b9df6b4877efd4fe5d7f601e26",
+  "schema": "c26b0951001e9a69461ee7178b29c42afb4b2b35a21bd500fe7391b88e3b01fb",
   "table_count": 0,
-  "tdk": "8bc0a87f43a0211bc841b2d63a9fb3172017e6baab1faaeef13fecf6f0612688"
+  "tdk": "9c843c03ae980801e6fcbab1cb08f3f289f16387cda12bc68f38cb00c7f65250"
  },
  "articles/page/187/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "8536f3e51c538862e2d67ef129a142cdb3e4b214a68506e672829dc3b3fb3a44",
+  "schema": "5359a19a78302c1e44ad1a2fe6e6071056c8b79583906cddb568cbd165a9282b",
   "table_count": 0,
-  "tdk": "30e34482a4ef1eaf9cf6487b65f567090af7ff9af691b486093fdc2e76159fee"
+  "tdk": "3dd89adb5ccf2d728e76fc7ee34438aae82fc58ff66c496eb9d031f1c02f622e"
  },
  "articles/page/188/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "d6a3f184a4e1f74d0bd33517ef97ae4ec3c682d26de01b66d5da8cb7b888ff79",
+  "schema": "7b1be2a6cd8d2da5cfa0856b54b79379d4b767cafd3d3a95cb94d50f38198f11",
   "table_count": 0,
-  "tdk": "4ca4aa3135bcf5f2e2c0f3311e556a3f223abda0e23f6221b99aff844cb28a98"
+  "tdk": "b5e3b1bacbaf50e32c8157c862637a82415a7535fad6278126141d6e802d74cf"
  },
  "articles/page/189/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "ef24e3032a4a46f9d7b92bc0d860725d3cabcf87ebfd5ba33417f955b933dbe7",
+  "schema": "13b35ac9f731ba1f2910e10f38c0ecee22d52c0d0451ccbbf788dfb77183db37",
   "table_count": 0,
-  "tdk": "4c5e0a3c190df427422d65c832cd201ee8764c258d154ad1b616d45ca8f814cb"
+  "tdk": "894eda5491fc0af744d8911e082284bcf209d606e0620ef00027d30f45b1e9e3"
  },
  "articles/page/19/index.html": {
   "heading_anchors": [],
@@ -6500,57 +8131,81 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "6f9b96da48da46fb2174bc6d70023a7eee19a230b70fd7aec3b53de1da8114fc",
+  "schema": "e511632ea95f251430e93d5ac3a499421a157b0752bbf12d1d7024ed215dfec7",
   "table_count": 0,
-  "tdk": "52e7801056b1be7b0d12d0c63dd0c96c65233be0c9283fd5bd479c050ec56fa9"
+  "tdk": "8a202417c5b4217f9f602a5f1e036f6a22186fde3337c99615af70eaf8c08ef6"
  },
  "articles/page/191/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "b34322da959162115d40cbaceeb5242977e417b6771bddf62416773988ffcf0d",
+  "schema": "d7b954254dd2ac116ad58408edd7fda927d64753522bcd9425b410a049dd9f65",
   "table_count": 0,
-  "tdk": "ff7bf4444a5d9c52b0b1f6f6ee4f7599d7dd9e0377c8a7a075c39d8ff8cb09ae"
+  "tdk": "2e22bf2b39455a482b4c3c1c86f9141edf1dec6e67cd2f889027da61ea0c2096"
  },
  "articles/page/192/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "0d63832e2571b78a36f299e8d2fe0d01352be161cabfbd51299250b168b89495",
+  "schema": "bf677227f280d465b2d2135324bcfb4c76d88a80a4dff1b011783032c8c7d4db",
   "table_count": 0,
-  "tdk": "89d4120b1d872936c07bb00e32684c89f31cf3947d529731d7da5b711e2f7663"
+  "tdk": "7a4327d5a98b4b66ef20926d6e8d058a8996fdf06d7d62a944694d804a05b747"
  },
  "articles/page/193/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "a47b8466634b086e8993af01b4823742a391bd1f4af121b7c6c6184ee95fe7d4",
+  "schema": "159cf352e8304b2ad442b6ae7f71d2864675454450be00bb95a1f2726b414661",
   "table_count": 0,
-  "tdk": "866173bc3216acca23424608e2dead6651a5708b83a10e57d0aa8c29746553ed"
+  "tdk": "2ac43ec768a668853dd68352ede22657b752cbd095031d42ded0bdd01cd1d3c1"
  },
  "articles/page/194/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "4817ea7a6778ae8ab8dadb79f8d2de081a355893c30ffb2eb5007467dc1e268e",
+  "schema": "5277df181596db49e86071c78a4d6a46a388c820bd62ff1ca276cbb3cffb9e82",
   "table_count": 0,
-  "tdk": "39517cafedcbcfebbea36ee9ba399e1c6cf3202f81e306ca502f0b0c406f169c"
+  "tdk": "d5970e6eb9a67140e103fc43bd2a7ef361b8a5a0bb7adaa7a199c960bcd851ba"
  },
  "articles/page/195/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "3985f337655062f316142c0b3255e6952dac39e525065eb395b8c6e6eda9b024",
+  "schema": "14d53b1504aa77d73fb83a72e020994e19790ff66f781a6792510de2f2ff247a",
   "table_count": 0,
-  "tdk": "0b722fe60beb7d4e3133fbee57f36dc0af9f5d37f4ece3e50d29197061e35570"
+  "tdk": "fd18b95b334e2a76102a4441171672c87e8d44d745c8f00970e7ea2ec6458310"
  },
  "articles/page/196/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "e9202d4da9a6e5179f4e8d36906c9f7bf8d80c972e26fece83b20ff597dab383",
+  "schema": "3aa268ff5f31bb11410dd21684f874a12889cf88c4434a30b30d7902046471d0",
   "table_count": 0,
-  "tdk": "50e2c6cac6bab6b8e307563fae8678f165efd93bbd8aceb4b9beba7c55afe59f"
+  "tdk": "715a177c4642d6aecb869a02a93a4c372a06f5768b62c82e0147c034e6e32ddf"
+ },
+ "articles/page/197/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": null,
+  "schema": "f5ddf4096ba96b9e80ff95a7b264b5736aa5274611a62a388398e1fedf9f6979",
+  "table_count": 0,
+  "tdk": "8993670de39f8c9a08cc67e2a7223502aed68363b84de82f3fee7c82cb7a0996"
+ },
+ "articles/page/198/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": null,
+  "schema": "717b3d7ad97b8152b2a7637f0060d34547de7a47a7d9aae022debf83dee99131",
+  "table_count": 0,
+  "tdk": "1d00b30eb2ea22cbb85e1d1232c4c16478a3c552be8c305e17069d5df0bc16e8"
+ },
+ "articles/page/199/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": null,
+  "schema": "c02ae9a08eb3d1b51db8958760473d3dd234a47935754b70026d134a64734bf3",
+  "table_count": 0,
+  "tdk": "80f65a8ecb5c03f3a952ec4e97040018b1ca878442ff2aba07b186669b0ddf1a"
  },
  "articles/page/2/index.html": {
   "heading_anchors": [],
@@ -6567,6 +8222,38 @@
   "schema": "434325c690e61c5e83c648aec0e15faa22fa341e09d87d500a824e1876e91732",
   "table_count": 0,
   "tdk": "2ec6d5967405e80b2f9954f72e49a3b14dd4f363c761d8b519308d8780ceab57"
+ },
+ "articles/page/200/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": null,
+  "schema": "5dac1467081d91ca9caf34b2e16139cfff25e344292cdfc095f360cc7cceba5c",
+  "table_count": 0,
+  "tdk": "2c2642253c7eaade3445254c689b1c3e974c587319568cbe7236b36979b1f42f"
+ },
+ "articles/page/201/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": null,
+  "schema": "8385533b0905ea8b663b765953ca49d96e5d170f2245d8210b5abbdb60e8644e",
+  "table_count": 0,
+  "tdk": "29f3e59e6d1cffe0bc71c11449ee6bf54b8fab30087b7ef8aec00980a0eb61b4"
+ },
+ "articles/page/202/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": null,
+  "schema": "f27b67915a93e3601eda213fa8e3261b11be473bc2da519e3c54c239298c993a",
+  "table_count": 0,
+  "tdk": "fc9716050ab223b6ae9e2a474610bc08366eefdc2b23801fb30d6e3dd3c0dca3"
+ },
+ "articles/page/203/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": null,
+  "schema": "40df54d54b006583774a0dc54cd83add48bfed7e656f7e119c5938227619cf07",
+  "table_count": 0,
+  "tdk": "21274e6ed9d93efb8721e1d998e904d8375b3f6f1195274981ad7c66e215aa33"
  },
  "articles/page/21/index.html": {
   "heading_anchors": [],
@@ -7545,6 +9232,43 @@
   "table_count": 0,
   "tdk": "eb9ea9db219be64e8e21a7c8c14afa47c17316844e3c903cc9dc3a016ce585da"
  },
+ "articles/product-builder-chan-pin-gou-jian-zhe-gai-nian-bei-jing-yu-z/index.html": {
+  "heading_anchors": [
+   [
+    "section-f8e56abf6994",
+    "Product Builder（产品构建者）"
+   ],
+   [
+    "section-00aca4637d4b",
+    "概念背景与职业定位"
+   ],
+   [
+    "section-b8c779ddf099",
+    "主要工作内容"
+   ],
+   [
+    "section-2bd94893bdfb",
+    "与产品经理及软件工程师的区别"
+   ],
+   [
+    "section-0599691bb800",
+    "在AI产品中的实践方式"
+   ],
+   [
+    "section-d725324f29f8",
+    "核心能力与适用边界"
+   ],
+   [
+    "section-8224c4e89aed",
+    "参考资料"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "bb7f1da459989e3a65308088fcf380e30252a4b1a69f29239e77d9cbdd3d7fee",
+  "schema": "71a7d1c5198905850a32270e91e2542a450f62601543143b5dd997fa0fe25393",
+  "table_count": 0,
+  "tdk": "40e2e6a73d9e8db3a50a2bae366cfaa10871d94e7e9e90748bd7ade66ec76905"
+ },
  "articles/prompt-engineering/index.html": {
   "heading_anchors": [
    [
@@ -7610,6 +9334,39 @@
   "schema": "aaec63cb76e6e3a0f35e24a536ddfc462971cdde1837d4970730d1e4653f9781",
   "table_count": 0,
   "tdk": "e93dcc8712cc8664d7bdd33820df7c08fad37c25a1120c0453e8ddf2b1272b3d"
+ },
+ "articles/qi-ye-ai-xiao-shou-zhu-shou-de-hun-he-jia-gou-she-ji/index.html": {
+  "heading_anchors": [
+   [
+    "section-aea54c103b6a",
+    "企业AI销售助手的混合架构设计"
+   ],
+   [
+    "section-d69cad62197b",
+    "一、先识别各环节的结果类型"
+   ],
+   [
+    "section-643473b3dc8e",
+    "二、为什么RAG也不能解决全部知识使用问题？"
+   ],
+   [
+    "section-87e90866eab1",
+    "三、报价示例：计算方法必须可复核"
+   ],
+   [
+    "section-719f72876f0f",
+    "四、Workflow与Agent应该在哪里使用？"
+   ],
+   [
+    "section-2808ce51540d",
+    "五、验证一个销售助手需要检查什么？"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "a43a5be2d2d48541a774299a8a3e3de141443d0bea21b034e7f213eade61a853",
+  "schema": "bd5f6bdae1f07ff0142cf6e7f350d05fd7a6c73667839b093944cbcb1e34c836",
+  "table_count": 1,
+  "tdk": "d61aacc7d4aed040d4c62afa25bae7b88294d422ede7bd2866e8ca6a5c40c11d"
  },
  "articles/qi-ye-shou-hou-zhu-shou-cong-xu-qiu-dao-ke-yan-zheng-yuan-xi/index.html": {
   "heading_anchors": [
@@ -7685,6 +9442,39 @@
   "table_count": 0,
   "tdk": "686418e866e13432e351d068b7226c335ff8332362135946a4716f450b6fa2d5"
  },
+ "articles/rag-agent-he-workflow-jiu-jing-ying-gai-zen-me-xue/index.html": {
+  "heading_anchors": [
+   [
+    "section-ba2ca7df1ad3",
+    "RAG、Agent和Workflow究竟应该怎么学？"
+   ],
+   [
+    "section-a746813d353d",
+    "01 RAG解决的不是所有问答问题"
+   ],
+   [
+    "section-ad8596519c31",
+    "02 Workflow让明确的业务流程更加可控"
+   ],
+   [
+    "section-fc569d8f8123",
+    "03 Agent适合处理需要动态判断的任务"
+   ],
+   [
+    "section-3205ec0980ff",
+    "04 一个AI产品可以组合三种能力"
+   ],
+   [
+    "section-4c666a41fb03",
+    "05 学习顺序应该怎样安排？"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "f32669eac91717bcf6621b875fb2643b33f082325fdd3d66fc29c29ae4515c38",
+  "schema": "3e65fa497572c533e33913862f0efee6afd25112eba2f58629c21757425ccaa7",
+  "table_count": 1,
+  "tdk": "7f956e4a64b9250c32926337ea5b18d738b4384261b9f712192db593165d1a58"
+ },
  "articles/rag-jian-suo-zeng-qiang-sheng-cheng/index.html": {
   "heading_anchors": [
    [
@@ -7717,6 +9507,39 @@
   "schema": "d818591eaa11baeab5fc44ed1737f3f757b3abfbe689c998140b5d9e9879342b",
   "table_count": 0,
   "tdk": "ccc6e815cc7ded343d6970756fd74ec057838adc89918464f0ff9bc704ae4893"
+ },
+ "articles/rag-shi-zhan-jian-suo-dao-le-wei-shen-me-hai-da-cuo/index.html": {
+  "heading_anchors": [
+   [
+    "section-eb84d1342dd7",
+    "RAG实战：检索到了，为什么还答错？"
+   ],
+   [
+    "section-f4d34d113d84",
+    "一、相关资料不一定是充分资料"
+   ],
+   [
+    "section-8bbfa26cd9ef",
+    "二、从故障定位看产品设计"
+   ],
+   [
+    "section-d41bc1bec428",
+    "三、计算证据覆盖率"
+   ],
+   [
+    "section-6056350bc04d",
+    "四、最终答案的评价应当独立进行"
+   ],
+   [
+    "section-f27e8f093c1f",
+    "五、如何进行有意义的版本比较？"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "702a53a01297263c50cd7bbcd1d3f757438c3d07624868b1dfff84b910ca6e1a",
+  "schema": "6e61c2a5574a361017de4aaf3887968a3edc621543901cda17f5f453b7a1673a",
+  "table_count": 1,
+  "tdk": "7359b98efaabd84224cd8c661639deacf456248575409da4bcd49eb397305db3"
  },
  "articles/rag-wan-zheng-gong-zuo-liu-cheng/index.html": {
   "heading_anchors": [
@@ -8156,6 +9979,47 @@
   "table_count": 1,
   "tdk": "0336692e5402dd6bfa11ab7eae316ac72ef2449a20f328e1f21a45abcd07e506"
  },
+ "articles/ru-he-xie-yi-fen-ke-fu-xian-de-ai-chan-pin-xiang-mu-fu-pan/index.html": {
+  "heading_anchors": [
+   [
+    "section-e58078e1530b",
+    "如何写一份可复现的AI产品项目复盘？"
+   ],
+   [
+    "section-eada98080fb1",
+    "一、先将产品问题定义成可检查的目标"
+   ],
+   [
+    "section-f0bbfdb0b8ed",
+    "二、一次测试应该至少留下些什么？"
+   ],
+   [
+    "section-97dcc084926e",
+    "三、把测试记录放入可执行的脚本"
+   ],
+   [
+    "section-46474cd507c1",
+    "四、不要把所有修改都归成一个结果"
+   ],
+   [
+    "section-376d89c23c5e",
+    "五、分享项目时怎样组织信息？"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "879d91a744aed256e29d3692fbc4b3846765b75e2e5c2a2f9900fb045d439aa9",
+  "schema": "6c399346c02322e9f8a444e5c9cda65a0977dc55348487e600e29eb596fc557a",
+  "table_count": 0,
+  "tdk": "394ce7bba4e79fceb99756eec105c4c8aa8cfec68c49f5f8a4eea0ae9aeada1c"
+ },
+ "articles/shang-ban-zu-xue-ai-chan-pin-jing-li-xuan-lu-bo-ke-shi-zhan/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "e8362df7da3ca015220dd0ce0539e98cd9e88b0cbd7c859426c623dcd0d30682",
+  "schema": "110bd788b2be1686066d037445f87baa9f738e7eb5d60ac214dbaf2ac753d1d5",
+  "table_count": 0,
+  "tdk": "7d2107e229dc4ec57ef7ad30a11740ba7b71e66ef1311189f747235e96910b4a"
+ },
  "articles/shang-xia-wen-chuang-kou-context-window/index.html": {
   "heading_anchors": [
    [
@@ -8241,6 +10105,39 @@
   "schema": "72f545026adb1d93039bcaad77994127991d4f670f1a7a3d1db8ff6d37776b17",
   "table_count": 0,
   "tdk": "cfa853eee7813bbc958728ef41aa4fca407d95d639df66ac5635988c9a623782"
+ },
+ "articles/shang-xia-wen-gong-cheng-context-engineering-shang-xia-wen-d/index.html": {
+  "heading_anchors": [
+   [
+    "section-c301b6a8253c",
+    "上下文工程（Context Engineering）"
+   ],
+   [
+    "section-bcdab4a265e4",
+    "上下文的组成与管理"
+   ],
+   [
+    "section-fd0d254799d4",
+    "与提示词工程的区别"
+   ],
+   [
+    "section-6e2f1fdf2ac8",
+    "应用示例"
+   ],
+   [
+    "section-93891ec2bd3f",
+    "质量与运行边界"
+   ],
+   [
+    "section-8224c4e89aed",
+    "参考资料"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "a6d5c4a11d52a76d400c95e77772f3d40e899a2d038dca6b38e3c1fb2a58f37f",
+  "schema": "e8fdd14e84e91cbeaca58bc7d3ebe7b7fd2d6365f4b85b18d90be966877f9290",
+  "table_count": 0,
+  "tdk": "3fbb460941636816585d24c4f44caa61a44df659d5b45723d014dcd5827738b4"
  },
  "articles/shang-xia-wen-gong-cheng-context-engineering/index.html": {
   "heading_anchors": [
@@ -8787,6 +10684,14 @@
   "table_count": 0,
   "tdk": "12361998f12c57a38e8ced419b572f01efa875de57081906ce339f1e31f33d2e"
  },
+ "articles/ti-gong-1v1-zhi-dao-de-ai-chan-pin-jing-li-xun-lian-ying-zen/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "84e2c6580c4eaebb4dc63710ffee52e1c42173e225ee7f0909d36177912f9486",
+  "schema": "c3b96d08c411bab4450419a093a30fc5d488a5aa0964e721096ad16982dbf24a",
+  "table_count": 0,
+  "tdk": "9646e3dbc4ccea9f4cc8cf631803006de6a0342bdfd2baef9d279720d753458d"
+ },
  "articles/ti-shi-ci-ban-ben-guan-li-prompt-versioning/index.html": {
   "heading_anchors": [
    [
@@ -8819,6 +10724,39 @@
   "schema": "7a63e3b077ff75678818b80db055648a4417adf665a25119d8a82b4f4a89df2f",
   "table_count": 0,
   "tdk": "3bc48f8f90910facfa5a84c3d4f9531e9e55de669091f1de76dad534e2679658"
+ },
+ "articles/ti-shi-ci-gong-cheng-prompt-engineering-she-ji-guo-cheng/index.html": {
+  "heading_anchors": [
+   [
+    "section-cdc87fa14f93",
+    "提示词工程（Prompt Engineering）"
+   ],
+   [
+    "section-b6a82c02d875",
+    "设计过程"
+   ],
+   [
+    "section-3b04019e15ac",
+    "常见技术方法"
+   ],
+   [
+    "section-6e2f1fdf2ac8",
+    "应用示例"
+   ],
+   [
+    "section-ca8b9e3407a1",
+    "评测与管理"
+   ],
+   [
+    "section-8224c4e89aed",
+    "参考资料"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "d08a1e11d80a43cdf83c94eae9332d81db9161bf2a13185813f095a4c71c7711",
+  "schema": "c3900fd084efbea215791c542f8f165dbcc3abc6c84cef6d30d1ef021b739d24",
+  "table_count": 0,
+  "tdk": "82fda26c2a36068049bec636be5647171861b2fd6eac89ee89d151aac9fc90cb"
  },
  "articles/ti-shi-ci-gong-cheng-prompt-engineering/index.html": {
   "heading_anchors": [
@@ -9279,6 +11217,39 @@
   "table_count": 1,
   "tdk": "c0206f1c8791703f68cf779fdfac2356a25d249f60097a3e41b6911f96f8d489"
  },
+ "articles/vibe-coding-shi-zhan-shu-ju-chi-jiu-hua/index.html": {
+  "heading_anchors": [
+   [
+    "section-e2f351227737",
+    "Vibe Coding实战：数据持久化"
+   ],
+   [
+    "section-3a667d65d248",
+    "一、先定义这个小功能需要解决什么"
+   ],
+   [
+    "section-e827737f9dd0",
+    "二、从PRD中明确输入与计算规则"
+   ],
+   [
+    "section-9e4bc457f62e",
+    "三、实现存储与重新读取"
+   ],
+   [
+    "section-eb98c3f6579e",
+    "四、怎样把这一逻辑交给AI编程工具？"
+   ],
+   [
+    "section-fa26bbc4bd86",
+    "五、修改之后如何发现旧功能被破坏？"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "6d8a801c205181d70ae266d938161369d18eb1d798e7ce55918ac54df7e4943b",
+  "schema": "05a46ba9a965ac70e263687b2b85ff9b90f229c9cde41523395c77717e7a232a",
+  "table_count": 1,
+  "tdk": "cff837b9a93a756d4e1b0c8db59fae463eb53ba7718b0d62c2b9b8eea237a39f"
+ },
  "articles/vibe-coding-zen-me-xue-cong-chan-pin-xiang-fa-dao-shang-xian/index.html": {
   "heading_anchors": [
    [
@@ -9458,6 +11429,145 @@
   "schema": "10d55a356e527ca43f65910564d773728a0d897b0e81ac826eabe602b05ca4da",
   "table_count": 0,
   "tdk": "bf2c55d8a3f1d61b84b0e6fd978799192ee4db8acf7cb1a414ff517d12246f19"
+ },
+ "articles/wei-shen-me-vibe-coding-zuo-chu-de-demo-nan-yi-cheng-wei-cha/index.html": {
+  "heading_anchors": [
+   [
+    "section-9e8f0faa3ba5",
+    "为什么Vibe Coding做出的Demo难以成为产品？"
+   ],
+   [
+    "section-97769e1c19a0",
+    "01 Demo展示的是成功路径，产品还要处理失败"
+   ],
+   [
+    "section-88666a35db52",
+    "02 为什么增加一个功能，其他功能容易出问题？"
+   ],
+   [
+    "section-0aba20d30f65",
+    "03 产品不是生成出来的，而是迭代出来的"
+   ],
+   [
+    "section-ec6de626fa6c",
+    "04 怎样判断Demo已经具备继续使用的条件？"
+   ],
+   [
+    "section-f6fea745e7e4",
+    "05 产品经理应该选择怎样的Vibe Coding训练营？"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "71088d736d6a259f452d933abb68b8d4fb308e373a337abbe9a038ab6185d0b3",
+  "schema": "99cbf186fd727eaa243d2d1176e3e2f46a7700d8abf87498d5a688b7e438d633",
+  "table_count": 1,
+  "tdk": "7244a51b471cdcfc6f3c6a5460edb796e3b5b96ac61d5d9f31ff6deeb7e32688"
+ },
+ "articles/wei-shen-me-zuo-chu-le-ai-chan-pin-que-mei-you-ren-yuan-yi-c-2/index.html": {
+  "heading_anchors": [
+   [
+    "section-f5a5ff7dadbf",
+    "为什么做出了AI产品，却没有人愿意持续用？"
+   ],
+   [
+    "section-e45262463dd8",
+    "01 技术展示和使用需求是两回事"
+   ],
+   [
+    "section-ef1f265d197b",
+    "02 从一个具体的使用困难开始"
+   ],
+   [
+    "section-2268401a115b",
+    "03 不要让产品范围超过验证能力"
+   ],
+   [
+    "section-7a537f688e06",
+    "04 怎样发现用户是不是真的需要？"
+   ],
+   [
+    "section-930acfa65391",
+    "05 还需要学习商业化吗？"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ],
+   [
+    "section-8afd7cfa8b39",
+    "关于言e实验室"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "22a5232bd033f8d3fd258aeeb8e6d89e890f0c868ec18954845555a0d588beaf",
+  "schema": "ac7e6633ee80ad39c08c5418850d5ab4aee56a8a88f50359c9fe327667e2419a",
+  "table_count": 0,
+  "tdk": "a020219211bee0283ee21fc4511baef49d4acd424efbaf51df56fc7f2d9a57d0"
+ },
+ "articles/wei-shen-me-zuo-chu-le-ai-chan-pin-que-mei-you-ren-yuan-yi-c/index.html": {
+  "heading_anchors": [
+   [
+    "section-f5a5ff7dadbf",
+    "为什么做出了AI产品，却没有人愿意持续用？"
+   ],
+   [
+    "section-c7856e90b449",
+    "第一次觉得新奇，和下一次需要使用，是两回事"
+   ],
+   [
+    "section-36727d355736",
+    "产品方向可能藏在用户没有说出来的地方"
+   ],
+   [
+    "section-841cb2473642",
+    "为什么Vibe Coding越方便，越不能盲目做大？"
+   ],
+   [
+    "section-b09bb06c7880",
+    "如何判断产品是否具有商业价值？"
+   ],
+   [
+    "section-b9018014a836",
+    "用户为什么没有回到产品中？"
+   ],
+   [
+    "section-88e0eb391b77",
+    "生成得更快，用户就一定更节省时间吗？"
+   ],
+   [
+    "section-8628b7e9b10c",
+    "产品付费应该解决什么问题？"
+   ],
+   [
+    "section-42e1ee3e50bd",
+    "成本模型为什么也是产品经理的工作？"
+   ],
+   [
+    "section-99525a6d834c",
+    "产品不需要急于扩大用户规模"
+   ],
+   [
+    "section-562b435199cd",
+    "分清学习成果与商业结果"
+   ],
+   [
+    "section-a188a21c64ed",
+    "不妨用三个连续的问题验证作品"
+   ],
+   [
+    "section-25a115d13589",
+    "不盈利的个人项目，还有没有价值？"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "db28d5e7dca8bb6a70180328e14615be3407fe04ca684ce1308a52fba990c727",
+  "schema": "b09a09dbdf2901c45d68bb2bfdab5c3b34a1586ac82bc3f9cc6b1b2be06919f6",
+  "table_count": 1,
+  "tdk": "7e00b3ceef60387321e56f586695bd3c3a45b57b12027c78f334ac7c6ebdfb0d"
  },
  "articles/wen-dang-qie-fen-chunking/index.html": {
   "heading_anchors": [
@@ -14273,6 +16383,47 @@
   "table_count": 0,
   "tdk": "0e5a0917f81615208f5fa8987e59ca78eb773f63473e8bc01fc91c08ee08c9c9"
  },
+ "articles/xue-vibe-coding-chan-pin-jing-li-dao-di-neng-huo-de-shen-me/index.html": {
+  "heading_anchors": [
+   [
+    "section-e92115146234",
+    "学Vibe Coding，产品经理到底能获得什么？"
+   ],
+   [
+    "section-5a9add5447f3",
+    "01 Vibe Coding的价值，不是让每个人都成为程序员"
+   ],
+   [
+    "section-83b86e98366a",
+    "02 会做页面以后，还要学会定义产品"
+   ],
+   [
+    "section-7d53e94a185a",
+    "03 从第一次成功运行，走向持续迭代"
+   ],
+   [
+    "section-74856652bd95",
+    "04 让个人项目产生更大的职业价值"
+   ],
+   [
+    "section-591826020b05",
+    "05 怎样选择Vibe Coding实战营？"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ],
+   [
+    "section-8afd7cfa8b39",
+    "关于言e实验室"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "3bd63f2f7932d900cfda466e41d51de258a2556cf19b7f47e5b58076f81b6563",
+  "schema": "50fb1e153192400c6234a0b51da22323904a6a782c127cce612c2d3a0ae4bb67",
+  "table_count": 0,
+  "tdk": "443276ad3c0c6d258ed68305308c31ef2e9412dc77b129dafae5cd9fecf5ad5d"
+ },
  "articles/yan-e-shi-yan-shi-2026-nian-zhong-ai-chan-pin-jing-li-guan-c/index.html": {
   "heading_anchors": [
    [
@@ -14345,6 +16496,14 @@
   "schema": "d69a5577a6e2adcefa6abd43021bd305a37e5a378ac29f7dec3581048066f35a",
   "table_count": 2,
   "tdk": "9d44b41786d33aa6707bc09d6bc67682a6a021aabca659d9d76b44f40fc2225a"
+ },
+ "articles/yan-e-shi-yan-shi-ru-ju-ying-he-po-ju-ying-zen-me-xuan/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "bdf75d2c068af8cf629737f5c61065435a436d225bb0ac348c4ad00aae7a9db9",
+  "schema": "048dfbe0c135a5997c60de2b7fa606ab38ac72c96d0cc21dcdf5657bbefa902a",
+  "table_count": 0,
+  "tdk": "e62f2611822c5919ef34a92115d1996855ce11a6f7a0b02a95efc8322884996e"
  },
  "articles/yan-jiu-ji-zi-liao-shuo-ming/index.html": {
   "heading_anchors": [],
@@ -14422,6 +16581,14 @@
   "schema": "160953729f65adb9cc18931b729154edaf9976dc94f0566645521419fb731fd6",
   "table_count": 5,
   "tdk": "d6274b9c86b17c334e4779bb63caf0aeaeabf016ca963f50ae6ecfc3401f1097"
+ },
+ "articles/yi-ge-ren-zuo-wan-yi-kuan-ai-chan-pin-jiu-jing-yao-zuo-dao-n/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "a5aa18f1d0120315e320649ecdc500dee49c0eb29dc5baace76c3288e1bcc326",
+  "schema": "f9891402494382db8b55fe34714c88a8910dda4ea9b65c685eb641f49c5bd190",
+  "table_count": 0,
+  "tdk": "41ed24ad4532ab3bb7705f415fdc027f9ae1dec4df9f7ebc155bf5d9f5dea98e"
  },
  "articles/yong-te-ding-shu-ju-jin-yi-bu-tiao-zheng-yu-xun-lian-mo-xing/index.html": {
   "heading_anchors": [
@@ -14864,6 +17031,14 @@
   "table_count": 0,
   "tdk": "2dbfd1dce49aa14216a964db36a273c0f02a71cde2f28a86239553573c076028"
  },
+ "articles/zhi-zuo-guo-si-ge-yue-chan-pin-zhu-li-neng-zhuan-ai-chan-pin/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "0f860818801523fbe83e37a8443735f93d4393bcdee5223ca718b835c0272914",
+  "schema": "b733b775d57f60ade21b5d261b89add423f111e0aba122fe524ce9e590b01b2b",
+  "table_count": 0,
+  "tdk": "75dd44b91ac03d81fec90e90524ae795b889b0764bed170593fc0b1f2f7031ba"
+ },
  "articles/zhong-pai-xu-rerank/index.html": {
   "heading_anchors": [
    [
@@ -15003,6 +17178,124 @@
   "schema": "8dc43e0956ef91e595f9fbd30ba44333ef3af9d217fd2121136cf7ec31a3819f",
   "table_count": 0,
   "tdk": "361cb2908e2eed0a3f61fe758e23ca468ed7bb754345fe65aaac99f985a4f593"
+ },
+ "articles/zuo-le-ba-nian-chan-pin-jing-li-wei-shen-me-xue-ai-hai-shi-j-2/index.html": {
+  "heading_anchors": [
+   [
+    "section-4ca60303526d",
+    "做了八年产品经理，为什么学AI还是焦虑？"
+   ],
+   [
+    "section-c0d3cb4db839",
+    "01 资深产品经理最不该做的，是否定自己"
+   ],
+   [
+    "section-af4e260e1780",
+    "02 为什么学了AI知识，能力却没有明显改变？"
+   ],
+   [
+    "section-2011d7158bcc",
+    "03 把新技术变成自己能承担的责任"
+   ],
+   [
+    "section-01cc9b1499fe",
+    "04 资深产品经理该选入门营还是进阶营？"
+   ],
+   [
+    "section-6c03056f36a0",
+    "05 怎样判断自己真正成长了？"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ],
+   [
+    "section-8afd7cfa8b39",
+    "关于言e实验室"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "23be4835be2576eaa8217b3ea83d6e9da50362eea5194e90c2af3f20f40740f9",
+  "schema": "c9f73c60bf473d940e2c667cffcfcebb7cc30b788aabd2cd542b6be40444f7c7",
+  "table_count": 0,
+  "tdk": "09d1655b36c2d1f0d0673c4ae8be95a08f972e5b390e4500b7c4e9a22161c484"
+ },
+ "articles/zuo-le-ba-nian-chan-pin-jing-li-wei-shen-me-xue-ai-hai-shi-j/index.html": {
+  "heading_anchors": [
+   [
+    "section-4ca60303526d",
+    "做了八年产品经理，为什么学AI还是焦虑？"
+   ],
+   [
+    "section-4b03368f6b44",
+    "产品经理的困境，可能不只是知识老化"
+   ],
+   [
+    "section-92b5ef881bb7",
+    "为什么明明学了AI，却没有感觉自己变强？"
+   ],
+   [
+    "section-9815021f6f66",
+    "从交付别人的需求，到验证自己的判断"
+   ],
+   [
+    "section-b0cb7ee668d2",
+    "企业AI系统为什么经常不只是一个大模型？"
+   ],
+   [
+    "section-bf06606e3411",
+    "真正的成长往往发生在重新定义问题时"
+   ],
+   [
+    "section-d2b5463a129a",
+    "从团队交付走向个人专业资产"
+   ],
+   [
+    "section-21738099664b",
+    "怎样与技术团队进行更有效的AI产品讨论？"
+   ],
+   [
+    "section-eddfe4d9a3bf",
+    "如何看待AI时代的职业压力？"
+   ],
+   [
+    "section-d36a2f9dfb6c",
+    "将个人成长变成一个有方向的长期项目"
+   ],
+   [
+    "section-6cf694530999",
+    "给自己安排一次有边界的职业实验"
+   ],
+   [
+    "section-8db9cb169432",
+    "那么，八年产品经验真的还能继续积累吗？"
+   ],
+   [
+    "section-45a6d115fdfb",
+    "常见问题"
+   ]
+  ],
+  "media_count": 0,
+  "prose_text": "5ead0f8958bd7968e1b78c82820f1e871309682c12eaacb7e4d73e21e2fd6f43",
+  "schema": "93b10de9f552903e36c8e6f54ac70f8c7f777e7879e83b492aee454eb72a350f",
+  "table_count": 2,
+  "tdk": "909d96ca1d3614c50260fdf143d6aa3cb5efd9fe93a8ef877e9d959af51df82d"
+ },
+ "articles/zuo-le-si-nian-yun-ying-zhuan-ai-chan-pin-jing-li-gai-bao-ru/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "c74d8b8b018fc6fed05028fbaf6bebd2b1711fd6624b5ec8097a811b7b445223",
+  "schema": "0f85c198b21429bc4ff36657c4d7bbf11c5a1ebfb52f8c34c8802b8bf758c239",
+  "table_count": 0,
+  "tdk": "6e6d7a94fa89b293d010d182129fe5547ef8e05818ab58367884875502b27fdf"
+ },
+ "articles/zuo-yun-ying-de-wei-shen-me-zhi-de-zhuan-xing-ai-chan-pin-ji/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": "9444433e255475e7224002b9d4f13bcc1ff774dd015ba9972bde1b887f0a7562",
+  "schema": "5079115b29f4eb15284433971eb07c423e88efd20b2ef5d8e2ea3cdaaf3ffc5b",
+  "table_count": 0,
+  "tdk": "7f49be59d73585501a931d514c1a92d7f2487a3e949d1b2a2c70be5601e4780a"
  },
  "courses/index.html": {
   "heading_anchors": [],
@@ -39920,7 +42213,7 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "b6b4a3b7d54412256abdae2a92c4bd858b6ffc0360ed29f84ce9444e224b575f",
+  "schema": "986fe9ea663c63081fe78f556fc5eb56ea3a8302d53fe97b89ef2acec772ac09",
   "table_count": 0,
   "tdk": "5b15931cb256fb1ebda9873a8765d7c1cf87b49bb8e896f07f8a30261d7fa086"
  },
@@ -39928,39 +42221,55 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "6965a7a684c7a0218ffa3468ccf7e2914cf8c5d1fff59ed7eaf36b449e9e3e2d",
+  "schema": "60191812c798cab3ddb9d31a50e08958a87a4a0749ff77a532deecf582c59266",
   "table_count": 0,
-  "tdk": "fa2816df75567139b959bc65938855d9aec69416f69444e12f3c6d348029dc22"
+  "tdk": "ba8a4bf3ca23b99606bb0ff1c00c9d267e712017fad56667cd5df34f80235973"
  },
  "knowledge/career/job-search/page/3/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "656cebb1dfafc9591ff4bb6bec16e81b27aa4e02861a179cad11faf18832dd55",
+  "schema": "f9d5accc7cadd4f9816143148f4dc5c42674dcd2d631b28a0b6034fcb176557a",
   "table_count": 0,
-  "tdk": "d5833a4733e9d2615c011546a27d77a07faf4b2d68fe87c31772d6d97f813f7a"
+  "tdk": "35caf88a1a2068910bae0b2d0288598e705fbb523a378e1b99556c007df1c786"
  },
  "knowledge/career/job-search/page/4/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "01bae867e89d51154103f506856edf210f0e5f6f9a380424f9229876524a69e9",
+  "schema": "9887e2b25ada581b7a980051a59ae674562454800e7b4ce5cf7ea62f9f501ed2",
   "table_count": 0,
-  "tdk": "8d87d3833f4a4b85db95468e5e4d690ab2d0c150005cc551cf1e12a563465292"
+  "tdk": "09e7f3fd97df2f5f2e5e61bd1730a73eda51cb136d1311764c716362186e0b1a"
  },
  "knowledge/career/job-search/page/5/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "f51f7171ad71076bb3ce785d87c711397b11e5e0838e45bbe17bb5dd8040a1cd",
+  "schema": "837c1ca2eaaf8e03e16c116229dece79e3d8db64b6b6c4b852603a1606fff61d",
   "table_count": 0,
-  "tdk": "59fa320c8c92fb7a8d788ff71f0decd07e35bbffb91be37a762acafed42064f4"
+  "tdk": "63f60a54b566da417d3b571933fb06cb3e1d7ba09581be112b43d8440e80f65c"
+ },
+ "knowledge/career/job-search/page/6/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": null,
+  "schema": "ac89bd6861102fb5f2aaa1a926a21318f3de9940cf4d6bb45cd3b9c92bbd8132",
+  "table_count": 0,
+  "tdk": "4c44122ba738132ac0299fdcc5b78edef7abaa2b077f7317777fe575082f1b9b"
+ },
+ "knowledge/career/job-search/page/7/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": null,
+  "schema": "dc6dc17368de680647c804a278e6171f27222e5b4fd3edb0cb8b63dea07b3a5b",
+  "table_count": 0,
+  "tdk": "93693d59bc1634f9b5ba152183ae18c2ff2f9bf107cac0afd1f35e7e2c8518fd"
  },
  "knowledge/career/learning/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "93501510f6a1bd7746731e7c86dcdb8fe500cf41e95d5842f7bd85d6ee601b16",
+  "schema": "4d30d07643fa475cc2e2a90906859c0599355878d28b6ff94ce4c7933b22f1ec",
   "table_count": 0,
   "tdk": "22f2e6dc7f7bc1000960c5bda5de8ed12ba0e017214f003daa55937fd469ea74"
  },
@@ -39968,23 +42277,47 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "64a6de66f33627861de4b0ad5588cb78639c252dbeb807d8615cc6c0618d5904",
+  "schema": "f4753bc4cc369a91143bdff754f1fc4831ad4dc3aea5a00cd32ae53c44173c19",
   "table_count": 0,
-  "tdk": "62de822e072299824c13e4ddf7f6bd0c23abc4531fd2e0f0fd95c60c7dbe37a8"
+  "tdk": "252410b0c06fa822d14b11f4419864a14fcbc5a1a2d57f20ac640fa377066257"
  },
  "knowledge/career/learning/page/3/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "9cced30a96c09755336ebd3df62cf2f2eed54f47b6c14c059d7e8b5657cccd73",
+  "schema": "077ec83c699d3cc2df202f5d8dd9c74da2f1ce71fc15c429923643cf7137b77c",
   "table_count": 0,
-  "tdk": "ba3a56c0e64c350796c86df66ddb4c390a3c5803e304eaab86951e3f4cd260ae"
+  "tdk": "60aea4d988c027c4910d7704e5e9a9ca12228e0829117adc200c7ba21aab5385"
+ },
+ "knowledge/career/page/10/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": null,
+  "schema": "259624ae36dcff3ca5970e0651dd031e35d0c1ee55d9afde8fdabcd9c0931f3c",
+  "table_count": 0,
+  "tdk": "1823c95ac4b59c03081ab206c3d7849184b73fd42a11217871e0d3473f2cde5d"
+ },
+ "knowledge/career/page/11/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": null,
+  "schema": "42d365bbc4bc9249e8550a30c6841699cd0fce3d99b1cf20b44e085b375fe8a2",
+  "table_count": 0,
+  "tdk": "b1de2867613a94b47f3adabf2e9ed0413ecb306ef7397ba82f7c33713a8813c1"
+ },
+ "knowledge/career/page/12/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": null,
+  "schema": "dfd4ffa3aded169c3fda12c7fe60997610da7b999b7e712761f1d31b1cc0c454",
+  "table_count": 0,
+  "tdk": "4792ca59f67321e981967b7fbd335f6feaa72a8a94d47a18200be0ba8ccc95aa"
  },
  "knowledge/career/page/2/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "0cf9dfea961b87c24d59afc486d32d2741fa2c7ae7523108b428801a6e5d23ac",
+  "schema": "1b5c9963d4b43caf5923492cdb22425d303b148420585294348fdddf5d392f06",
   "table_count": 0,
   "tdk": "b95864a5e7f78a14030f6aa215f233a99c0105169ababa6a330caf97b3e81ecd"
  },
@@ -39992,57 +42325,57 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "ceb6a44d531666f07c32ea4b4f3803adbda601d0b70d430bd794eeae6df37d18",
+  "schema": "f43b26781438deb3c1e73e634571cdec4da1caa0a74743ef1f7916fbdb86e971",
   "table_count": 0,
-  "tdk": "c79bcbfba3ed66780b4bbf972b71408c48c5be582a9a6f32679f9431b0c234a7"
+  "tdk": "8ee359e36a409a85f91668b1d130199bf8019866f4b22f3961a158a0a783a03c"
  },
  "knowledge/career/page/4/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "fff42929080e094ea21dba89ff22ac5b1e3ea46dc3fc1f3665116070c3b1ab39",
+  "schema": "b4a5293a3db79d434723d0d3410b09750b20c442950294351aba917aa1169d70",
   "table_count": 0,
-  "tdk": "a40089d21f5efdb184c590390b713c1fb753fb68ed729b8a19c0e9beb2d19eab"
+  "tdk": "f62af3f79dd499a69611105fc06e76fc5b734031b4a5dafb0e46d2b3929ca276"
  },
  "knowledge/career/page/5/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "c104ac179795cfe1413f257e34573018f2bfe55eb8ef40c0068ebb9d17797236",
+  "schema": "4d3150b8788f6fc56cd36b061437a7ad3d67612765912e6883aa8fd0bb8255d9",
   "table_count": 0,
-  "tdk": "fe2a6b79150228cd275e9b5ca8cf1500810ab28118e2f4339a097215e0acce01"
+  "tdk": "ae66fb51a684985da413f4cba678f4ca4fd8c1d385a76860a384c093cee9b0e3"
  },
  "knowledge/career/page/6/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "deeeb08f8636a42f97f9920c39ed7de6b5d406f8849553c0d498f10e77d7b502",
+  "schema": "9eee633dd3055d0d45119f0ee41cc849584cb457015876a049195e5e4bf05bf9",
   "table_count": 0,
-  "tdk": "ffa2c8cccb4db79b0a792a0cc24195bbb445112c46b27a0f09cd3ea9e90e8390"
+  "tdk": "78a522f13195ebb0bd0d712a087cb647739e8f18d8def5e566c8cc81d3667ef8"
  },
  "knowledge/career/page/7/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "52d1281f6246edeacafc7698b977d67e5edc3907b6a70e03820d37727bc4bc0c",
+  "schema": "0cce5090777107480285959f3a218527f322ec66d995062ac44d27cf0fe9e3d9",
   "table_count": 0,
-  "tdk": "7523742521418ecedaf1c464bcadc6f1a0f39a2d1098d2362f5bb859ac827250"
+  "tdk": "bf8246db1780b8eae670e2ab3010a21edead479e5ef8d96a6b15ef3821991c00"
  },
  "knowledge/career/page/8/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "c4b5cd54a489bc9eb9cdb1ab1d16266363fd1d6239a41df97b46aef1e8bb8953",
+  "schema": "fe1daadf5a3d782cb410bf2cd3f30c1d38a04187134236bbde2d5886df39c08f",
   "table_count": 0,
-  "tdk": "43ac40e87427c0c5926931345625cfd1184f0092cfe66f0e880377f7c76bb6e4"
+  "tdk": "7c6c4b7e7b6d5709207be26c97c62f3d1df445a8d5d359aa1295cac8f6999c03"
  },
  "knowledge/career/page/9/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "07b305c9e76a217f9003ab1212e330639733919b0544825e9d450ab69f1dcee8",
+  "schema": "c5c03df93fc66b302e93bbe11bff565bbce343623c0c31d6a920ee5ef41a52eb",
   "table_count": 0,
-  "tdk": "28ed1e0a7822ff0268137a57f00a316b875c7e663156e6e788209d54dc4bfbfd"
+  "tdk": "1c4c86fcee15c006b695ce1a106a7d7697a518899aa970df2bf95642e2ce3c89"
  },
  "knowledge/career/transition/index.html": {
   "heading_anchors": [],
@@ -40490,9 +42823,9 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "17bc8450aa54608a5832ba4eca9518121aa8a283d8a0572e997a3f26b00c64c5",
+  "schema": "c19347c25bcb1e0c836a829bd3631ba8c6f1897407814455b8c97b2ad711c31f",
   "table_count": 0,
-  "tdk": "a70e724ac09973f3e6ef4dab1808ecaef820dbf5ab24c69a32af1858d4650b7b"
+  "tdk": "303ef7232f358f08fd3dd1914d3abd8804432b57380e3cf647fffab7c7ca1b7a"
  },
  "knowledge/product/discovery/index.html": {
   "heading_anchors": [],
@@ -40562,17 +42895,25 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "af8d1a17fe9d698b63e0373e842309bfa139dc202f90386fea58cc5256603022",
+  "schema": "e205e854a48b00a155412771a097be6ee8c94dc47dbec808e8f03067c50d1e38",
   "table_count": 0,
-  "tdk": "7837eeeca62345349bc7883efc53bf816d9456bb8b56b331535effa74adfac05"
+  "tdk": "348bda1c5e06876ebc7b7a797cbaf9b546964784e0178a2adee831928155e9e9"
  },
  "knowledge/product/evaluation/page/11/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "ac5f7794b2b5c999a19dfa95c97555e39431365c5b002cad0266d4217098259a",
+  "schema": "2ca7152f1a96143574fac660387f9e9eba2c4398e282fb5e2b6d75d97aa47790",
   "table_count": 0,
-  "tdk": "265348322364494737c42526080af45dce2c0874951b7fcf203f63bf80fd7641"
+  "tdk": "84139b6ded507dd0d7dd6b44238708d22b89d24835adf8f584660ee927f373e0"
+ },
+ "knowledge/product/evaluation/page/12/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": null,
+  "schema": "b4f45bdc2e937735288a622d92b019f982c9c322a8bbc9261be3dca12eafc704",
+  "table_count": 0,
+  "tdk": "b6507cf130df96ec6d6b2f20372cfed5fb993a6e4ed22c1c608fba95eb51e021"
  },
  "knowledge/product/evaluation/page/2/index.html": {
   "heading_anchors": [],
@@ -40634,7 +42975,7 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "5130f2dbade84f37e3c250bcc0d50a6839b2ecb306f836f32a00d2f9053cf59e",
+  "schema": "e5ea1ee938cccda7e488a0f2d60e7b03baa729daa1c08b448d7f23258410e241",
   "table_count": 0,
   "tdk": "f4e397201f5d495b2a1727f0230fb185ada40d6accf119dfa391a72ca2065507"
  },
@@ -40810,7 +43151,7 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "93c7f7110978508b5c1ea18d7a601cae96b74119913b2f0fe70cb2bc79f4e441",
+  "schema": "dab98accf9e3c9a06ba186ec8cf7886462957ed3922b6228980fb50b25487fb3",
   "table_count": 0,
   "tdk": "449c84f9a69e1ba410ab14e18ce683a305aa9de9a6f8c0497de0943d77cf3e4c"
  },
@@ -40826,25 +43167,33 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "0f3b39fd244afea6dfc6b6b5e525006da8ef1e8e3473e5bd5f95b9451b7ec070",
+  "schema": "dd5d77c956aa5efc3189d2fd2f4bff13c9c4d4d06b7c0df70134d216959eeec1",
   "table_count": 0,
-  "tdk": "2fdc1c4e10841ad6d1688db3d556f72b8170f1c0c1ac5fd77db5c37e2a5ff82e"
+  "tdk": "750713df55702467fa892bf6ce9ab8e1e8640ab195ddc00ca651d353a13fdccc"
  },
  "knowledge/product/page/31/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "2f93a2319d6558492c2cc5336e638fdc7218918828cd0faf69c637597576c44d",
+  "schema": "394545b9b89768fafca8cf6fb65302fa9e54a25258ece928f463bf63af69a344",
   "table_count": 0,
-  "tdk": "a2af39f755adc618ca9359041396be8b01e60558cabe60f462db92ba86755588"
+  "tdk": "d5e6ec2f5e5c399a1c40d53a3381da6a2f0ef2a7913cb8be5e43de5c13824a80"
  },
  "knowledge/product/page/32/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "9168e14c4394046b280f41b13f62b39df9a0a6e80b858a6fb4a7e3f964a5f467",
+  "schema": "9fe107dd9a0f935f2aa30f0c333774adabb650cc3dda1c35f6569d5faee9ebce",
   "table_count": 0,
-  "tdk": "ae377f347c57207546c0f1ec25d95d3b4fff9f39b488195fec5d5282bbea8516"
+  "tdk": "db7e8998de2698b5c92d4d448dcebbb357acb9641c0ae0e1a979431bf24b8fae"
+ },
+ "knowledge/product/page/33/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": null,
+  "schema": "b97787040aeb09e962bc21aafd52913ebb6595d676fc353c6ef6f711b4942304",
+  "table_count": 0,
+  "tdk": "54b6c4d550fb9ea9b571bef555771e2c35c31f89a13a37e3180acb71eb817d45"
  },
  "knowledge/product/page/4/index.html": {
   "heading_anchors": [],
@@ -41186,7 +43535,7 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "2dd43f601da8628c42604e1ad5ea546a0ca7f3e671534807c7f2e4b703cf40e9",
+  "schema": "458a005edef921ef093cdcebbc02f08cd2332238f79e1d1f1cb5ca4682967c99",
   "table_count": 0,
   "tdk": "5515a4bf545921cc114407286d818c59bdaad49299fb3977767f811d42138a5e"
  },
@@ -41194,9 +43543,9 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "ac9dfd480388d9d89ce906f0404a9a07e00729bd7583992b37f5300b4e8b2af4",
+  "schema": "e5e31767d0a73c23244d7450bb6e39688ac67c77bdda2efde56f00f8fecc7276",
   "table_count": 0,
-  "tdk": "70e9945b2fc5eff34b5595a952e9e44b4d79fc10077aec92a4b0317db998bc7a"
+  "tdk": "fece3884f7f75efbe05cbb3509d600b955a3185e5475cd10904d588c19216b69"
  },
  "knowledge/technology/index.html": {
   "heading_anchors": [],
@@ -41250,7 +43599,7 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "31bed9ce6a96e76cd1a222119cb0fbab1229d2396fc76d0f7cc2cde08d58a574",
+  "schema": "d0bf588da674c575fde2d8a223e8085d8d5691b5596600a11e21371004235d43",
   "table_count": 0,
   "tdk": "9a38b1e2cf25549ee219d03b8d49420dc3448f6eaa399f81308f45e6f22477d2"
  },
@@ -41258,9 +43607,17 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "949098039635101d1bf113f2d250a0adb34f88838daa9651f894835124ed3c79",
+  "schema": "bcdfdaa457620f52ed7a77c098d7eb9debbbb404fb87fb5ff03f1899a5590621",
   "table_count": 0,
-  "tdk": "5f550e0699153363558ba49359e1b7ece79e31ad9b7e1dee1ebf5cd5e981e1b8"
+  "tdk": "b6779c05a9c2b65725e15225470f26aee6e12cdc30df1f91d084226411907df6"
+ },
+ "knowledge/technology/models/page/16/index.html": {
+  "heading_anchors": [],
+  "media_count": 0,
+  "prose_text": null,
+  "schema": "97b585510f218ff47603b26ed4dc641ca5c2e7979278276eba6030169ee5ef69",
+  "table_count": 0,
+  "tdk": "a79206bbe93c1f50919b2c2ef624bd777239f8f45130211144598724d7d29e7c"
  },
  "knowledge/technology/models/page/2/index.html": {
   "heading_anchors": [],
@@ -41466,7 +43823,7 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "2db3c8cb9d1a0979f1a9452c58ffa9425aa259ed4dc453fcc729592cc165e5a7",
+  "schema": "88a8a65aed6beffd49f8dc2ef88fdfc42b7071a6abdecdfbacc4dd5c113b9edc",
   "table_count": 0,
   "tdk": "f0aaf3bca3c10129c59c4a463e3c16ed6371d18d2fe3340abc63d22119773e40"
  },
@@ -41474,25 +43831,25 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "7ba5ada9616053ceede072bf110888f99d802bd5325088ff181ec52a7a7f1e3e",
+  "schema": "ca00e00f803d2dbcd113da48f8e35d462bd34d4f3f4d9409bf5e6a139db62b07",
   "table_count": 0,
-  "tdk": "20e8db828f857156dd33825151bc095df9aee2c6035cd49d7ed38a8413f7feb3"
+  "tdk": "53e115f319873a0ac91153d31c261e4ee0bb31d351f7d03fc5db38e304104b2b"
  },
  "knowledge/technology/page/28/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "667d8231312057d600af0243658e759ee3290ea41cdc4572924d4a5c3a35293f",
+  "schema": "4c21a9f1a698b453e3899b7ebeaa75d0e4db9dec2a9c2690f97eb38f782a63f0",
   "table_count": 0,
-  "tdk": "d9970ffea24cc37679ce7569770fb1031a95c90d1b947db9d792e49d9aeb67b3"
+  "tdk": "0dec86ca3b5a55b991516ed7df27cb48f256e82a6d4e6e12a415a261be18e135"
  },
  "knowledge/technology/page/29/index.html": {
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "c6faf737ca247b2f869462bbfd868fff9c87a812aa4b73767954f6ad1b076c3a",
+  "schema": "2ac13a1dd37eed588f13fb181f5fe307608caa717fa04f541746a56eeab22279",
   "table_count": 0,
-  "tdk": "5159d9feed2ed1e10562bf1189b8f4a786f6d689b72c15886b23eaf8019b7557"
+  "tdk": "07f2ece4255dd1f73fdd1a570cf68ce69c9139b18e5bbf4e036fd4108fa5f261"
  },
  "knowledge/technology/page/3/index.html": {
   "heading_anchors": [],
@@ -41506,9 +43863,9 @@
   "heading_anchors": [],
   "media_count": 0,
   "prose_text": null,
-  "schema": "b4b2845d758890ce2d25c5072fba2079fa434190fddcd273b1c4bdf0ed5a00fa",
+  "schema": "d2f5130eb37eacf1ad7da1e74a34fcaf6435803391f7c39d3652e5a1c3ad4279",
   "table_count": 0,
-  "tdk": "8a05b58558ae9b160cd02e8ec0eabf60b475967044108d1cfb31670da4cf7f26"
+  "tdk": "67d1ea588cf92467b68c1266ba37e062d7d331c37c0806d5a7ac195422fe692e"
  },
  "knowledge/technology/page/4/index.html": {
   "heading_anchors": [],
@@ -41594,7 +43951,7 @@
    ]
   ],
   "media_count": 0,
-  "prose_text": "f075b0c59b053b2a740ab742746a9b3c56a9f9619f076d240f08a74ea8439d16",
+  "prose_text": "fa9849e66977fe360fd7e7d442923c58edfd24041b37928a27076a4a4291a04c",
   "schema": "b53539d4344176e01ae75c78ab0137d3d18781239638070971a0c296d89ee40d",
   "table_count": 0,
   "tdk": "79ae1e77016af3488e04a8d32f0094915de9f1f852d585d0aaf5f212055de470"
